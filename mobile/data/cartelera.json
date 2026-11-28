@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T17:35:02.742176+00:00",
+  "updated_at": "2026-11-28T17:36:23.727235+00:00",
   "categoria_actual": "U13/15",
   "estilo_actual": "FS",
   "mats": [
@@ -50,8 +50,8 @@
           "provincia": "PINAR DEL RÍO",
           "foto": "fotos_atletas/atleta_0170_leo_kezme_machin_frontera.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 1149,
-          "descanso_texto": "19:09"
+          "descanso_segundos": 1068,
+          "descanso_texto": "17:48"
         },
         "stage": 1,
         "ready": true,
