@@ -2834,8 +2834,38 @@
       "club": "",
       "tag": "CUB",
       "photo": ""
+    },
+    {
+      "id": 236,
+      "full_name": "TELIMAY SAMA SANCHEZ",
+      "public_name": "T. SAMA",
+      "sex": "F",
+      "age_group": "U11/12",
+      "weight": "46",
+      "style": "WW",
+      "country": "CUB",
+      "province": "LA HABANA",
+      "municipality": "",
+      "club": "",
+      "tag": "CUB",
+      "photo": ""
+    },
+    {
+      "id": 237,
+      "full_name": "YANIUSKA PEREZ BOORERO",
+      "public_name": "Y. PEREZ",
+      "sex": "F",
+      "age_group": "U13/15",
+      "weight": "55",
+      "style": "WW",
+      "country": "CUB",
+      "province": "LA HABANA",
+      "municipality": "COTORRO",
+      "club": "",
+      "tag": "COTORRO",
+      "photo": ""
     }
   ],
-  "count": 189,
-  "updated_at": "2026-11-28T13:35:46.533086+00:00"
+  "count": 191,
+  "updated_at": "2026-11-28T13:38:16.367256+00:00"
 }
