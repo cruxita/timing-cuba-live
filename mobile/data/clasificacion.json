@@ -3,7 +3,7 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-11-28T22:04:30.046136+00:00",
+  "updated_at": "2026-11-28T22:07:16.762304+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
@@ -118,6 +118,21 @@
       "equipos": [
         {
           "lugar": 1,
+          "equipo_key": "SANTIAGO DE CUBA",
+          "equipo": "SANTIAGO DE CUBA",
+          "puntos_combate": 137,
+          "puntos_uww_posicion": 0,
+          "puntos_infantil_posicion": 0,
+          "total_uww": 137,
+          "total_infantil": 137,
+          "oro": 0,
+          "plata": 0,
+          "bronce": 0,
+          "ganados": 28,
+          "perdidos": 12
+        },
+        {
+          "lugar": 2,
           "equipo_key": "LA HABANA",
           "equipo": "LA HABANA",
           "puntos_combate": 133,
@@ -130,21 +145,6 @@
           "bronce": 0,
           "ganados": 31,
           "perdidos": 23
-        },
-        {
-          "lugar": 2,
-          "equipo_key": "SANTIAGO DE CUBA",
-          "equipo": "SANTIAGO DE CUBA",
-          "puntos_combate": 132,
-          "puntos_uww_posicion": 0,
-          "puntos_infantil_posicion": 0,
-          "total_uww": 132,
-          "total_infantil": 132,
-          "oro": 0,
-          "plata": 0,
-          "bronce": 0,
-          "ganados": 27,
-          "perdidos": 12
         },
         {
           "lugar": 3,
@@ -189,7 +189,7 @@
           "plata": 0,
           "bronce": 0,
           "ganados": 2,
-          "perdidos": 4
+          "perdidos": 5
         },
         {
           "lugar": 6,
