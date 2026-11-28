@@ -2,16 +2,16 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T17:27:18.628849+00:00",
+  "updated_at": "2026-11-28T17:28:38.132775+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
-    "total_atletas": 22,
+    "total_atletas": 24,
     "conteos": {
       "Timing": 0,
       "Round Robin": 8,
       "Champions": 0,
-      "Llaves UWW": 3
+      "Llaves UWW": 4
     },
     "ranking": [
       {
@@ -271,6 +271,33 @@
       },
       {
         "posicion": 10,
+        "nombre": "JHON EDI MATOS JORGE",
+        "tag": "MATANZAS",
+        "club": "",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 1,
+        "derrotas": 0,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 3,
+        "pf": 11,
+        "pc": 8,
+        "dif": 3,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|32"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0199_jhon_edi_matos_jorge.png",
+        "tiene_foto": true,
+        "record": "1-0",
+        "points": 3
+      },
+      {
+        "posicion": 11,
         "nombre": "JHOSTIN DIAZ PORTU",
         "tag": "CERRO",
         "club": "",
@@ -297,7 +324,7 @@
         "points": 3
       },
       {
-        "posicion": 11,
+        "posicion": 12,
         "nombre": "JOSE LUIS ARIAS HERDANDEZ",
         "tag": "CUB",
         "club": "",
@@ -324,7 +351,34 @@
         "points": 3
       },
       {
-        "posicion": 12,
+        "posicion": 13,
+        "nombre": "RONMY PANIS HERNANDEZ",
+        "tag": "CUB",
+        "club": "",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 0,
+        "derrotas": 1,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 1,
+        "pf": 8,
+        "pc": 11,
+        "dif": -3,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|32"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "",
+        "tiene_foto": false,
+        "record": "0-1",
+        "points": 1
+      },
+      {
+        "posicion": 14,
         "nombre": "DYLAN ALE GONZALEZ CAUSA",
         "tag": "10O",
         "club": "LA HABANA",
@@ -351,7 +405,7 @@
         "points": 1
       },
       {
-        "posicion": 13,
+        "posicion": 15,
         "nombre": "ALAIN PEREZ PITA",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -378,7 +432,7 @@
         "points": 1
       },
       {
-        "posicion": 14,
+        "posicion": 16,
         "nombre": "YESANDER CASTILLO BORRERO",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -405,7 +459,7 @@
         "points": 1
       },
       {
-        "posicion": 15,
+        "posicion": 17,
         "nombre": "FRANK MARTINEZ LABRADA",
         "tag": "CH",
         "club": "LA HABANA",
@@ -432,7 +486,7 @@
         "points": 1
       },
       {
-        "posicion": 16,
+        "posicion": 18,
         "nombre": "OSNIEL MACIAS ARIAS",
         "tag": "MATANZAS",
         "club": "",
@@ -459,7 +513,7 @@
         "points": 1
       },
       {
-        "posicion": 17,
+        "posicion": 19,
         "nombre": "ARIEDNA LEYVA FROMETA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -486,7 +540,7 @@
         "points": 0
       },
       {
-        "posicion": 18,
+        "posicion": 20,
         "nombre": "YEREN ELIAS COLL",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -513,7 +567,7 @@
         "points": 0
       },
       {
-        "posicion": 19,
+        "posicion": 21,
         "nombre": "MATTEO ORTIZ ARRIETE",
         "tag": "CH",
         "club": "LA HABANA",
@@ -540,7 +594,7 @@
         "points": 0
       },
       {
-        "posicion": 20,
+        "posicion": 22,
         "nombre": "HADE BIRJEN HERNANDEZ SILVEIRA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -567,7 +621,7 @@
         "points": 0
       },
       {
-        "posicion": 21,
+        "posicion": 23,
         "nombre": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
         "tag": "PINAR DEL RÍO",
         "club": "PINAR DEL RÍO",
@@ -594,7 +648,7 @@
         "points": 0
       },
       {
-        "posicion": 22,
+        "posicion": 24,
         "nombre": "YOSUAN SAEZ MENA",
         "tag": "PINAR DEL RÍO",
         "club": "",
