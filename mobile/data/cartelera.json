@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T15:10:11.471003+00:00",
+  "updated_at": "2026-11-28T15:10:52.515770+00:00",
   "categoria_actual": "U9/10",
   "estilo_actual": "FS",
   "mats": [
@@ -15,18 +15,18 @@
   "pendientes": 94,
   "live_activo": true,
   "live": {
-    "timer": "7",
-    "red_pts": 6,
+    "timer": "01:36",
+    "red_pts": 12,
     "blue_pts": 7,
     "red_badges": "",
     "blue_badges": "",
-    "highlight_win": "BLUE",
+    "highlight_win": "RED",
     "highlight_adv": "",
     "highlight_tied": false,
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795878610.4494157
+    "updated_at": 1795878650.6949606
   },
   "por_mat": {
     "MAT A": [
@@ -72,18 +72,18 @@
         "orden": 5,
         "public_bout_number": 44,
         "live": {
-          "timer": "7",
-          "red_pts": 6,
+          "timer": "01:36",
+          "red_pts": 12,
           "blue_pts": 7,
           "red_badges": "",
           "blue_badges": "",
-          "highlight_win": "BLUE",
+          "highlight_win": "RED",
           "highlight_adv": "",
           "highlight_tied": false,
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795878610.4494157
+          "updated_at": 1795878650.6949606
         },
         "display_status": "EN COLCHON"
       },
