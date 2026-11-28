@@ -2,16 +2,16 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T17:03:40.960780+00:00",
+  "updated_at": "2026-11-28T17:04:03.281368+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
-    "total_atletas": 16,
+    "total_atletas": 18,
     "conteos": {
       "Timing": 0,
       "Round Robin": 8,
       "Champions": 0,
-      "Llaves UWW": 0
+      "Llaves UWW": 1
     },
     "ranking": [
       {
@@ -217,6 +217,33 @@
       },
       {
         "posicion": 8,
+        "nombre": "LEDUAR GONZALEZ HERRERA",
+        "tag": "CAMAGÜEY",
+        "club": "",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 1,
+        "derrotas": 0,
+        "falls": 0,
+        "techs": 1,
+        "clasif": 4,
+        "pf": 12,
+        "pc": 0,
+        "dif": 12,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|28"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0216_leduar_gonzalez_herrera.png",
+        "tiene_foto": true,
+        "record": "1-0",
+        "points": 4
+      },
+      {
+        "posicion": 9,
         "nombre": "ARELIS ABIGAIL DUARTE BONNES",
         "tag": "COTORRO",
         "club": "LA HABANA",
@@ -243,7 +270,7 @@
         "points": 4
       },
       {
-        "posicion": 9,
+        "posicion": 10,
         "nombre": "DYLAN ALE GONZALEZ CAUSA",
         "tag": "10O",
         "club": "LA HABANA",
@@ -270,7 +297,7 @@
         "points": 1
       },
       {
-        "posicion": 10,
+        "posicion": 11,
         "nombre": "YESANDER CASTILLO BORRERO",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -297,7 +324,7 @@
         "points": 1
       },
       {
-        "posicion": 11,
+        "posicion": 12,
         "nombre": "FRANK MARTINEZ LABRADA",
         "tag": "CH",
         "club": "LA HABANA",
@@ -324,7 +351,7 @@
         "points": 1
       },
       {
-        "posicion": 12,
+        "posicion": 13,
         "nombre": "ARIEDNA LEYVA FROMETA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -351,7 +378,7 @@
         "points": 0
       },
       {
-        "posicion": 13,
+        "posicion": 14,
         "nombre": "YEREN ELIAS COLL",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -378,7 +405,7 @@
         "points": 0
       },
       {
-        "posicion": 14,
+        "posicion": 15,
         "nombre": "MATTEO ORTIZ ARRIETE",
         "tag": "CH",
         "club": "LA HABANA",
@@ -405,7 +432,7 @@
         "points": 0
       },
       {
-        "posicion": 15,
+        "posicion": 16,
         "nombre": "HADE BIRJEN HERNANDEZ SILVEIRA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -432,7 +459,7 @@
         "points": 0
       },
       {
-        "posicion": 16,
+        "posicion": 17,
         "nombre": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
         "tag": "PINAR DEL RÍO",
         "club": "PINAR DEL RÍO",
@@ -454,6 +481,33 @@
         "division_principal": "",
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0165_merlin_de_la_caridad_chamizo_delgado.png",
+        "tiene_foto": true,
+        "record": "0-1",
+        "points": 0
+      },
+      {
+        "posicion": 18,
+        "nombre": "YOSUAN SAEZ MENA",
+        "tag": "PINAR DEL RÍO",
+        "club": "",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 0,
+        "derrotas": 1,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 0,
+        "pf": 0,
+        "pc": 12,
+        "dif": -12,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|28"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0168_yosuan_saez_mena.png",
         "tiene_foto": true,
         "record": "0-1",
         "points": 0
