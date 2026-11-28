@@ -2,14 +2,14 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T15:31:51.609794+00:00",
+  "updated_at": "2026-11-28T15:32:52.414386+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
-    "total_atletas": 8,
+    "total_atletas": 10,
     "conteos": {
       "Timing": 0,
-      "Round Robin": 4,
+      "Round Robin": 5,
       "Champions": 0,
       "Llaves UWW": 0
     },
@@ -45,6 +45,35 @@
       },
       {
         "posicion": 2,
+        "nombre": "ADNELIS PAOLA JAY TORRES",
+        "tag": "SANTIAGO DE CUBA",
+        "club": "SANTIAGO DE CUBA",
+        "campeon": true,
+        "combates": 1,
+        "victorias": 1,
+        "derrotas": 0,
+        "falls": 1,
+        "techs": 0,
+        "clasif": 5,
+        "pf": 2,
+        "pc": 0,
+        "dif": 2,
+        "estilo": "WW",
+        "peso": "28",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 28 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [
+          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 28 kg"
+        ],
+        "foto": "/fotos_atletas/atleta_0148_adnelis_paola_jay_torres.png",
+        "tiene_foto": true,
+        "record": "1-0",
+        "points": 5
+      },
+      {
+        "posicion": 3,
         "nombre": "JEISHON ANTUAN MIRANDA GONZALEZ",
         "tag": "CH",
         "club": "LA HABANA",
@@ -73,7 +102,7 @@
         "points": 4
       },
       {
-        "posicion": 3,
+        "posicion": 4,
         "nombre": "ALES ALEJANDRO RODRIGUEZ MENENDEZ",
         "tag": "CH",
         "club": "LA HABANA",
@@ -102,7 +131,7 @@
         "points": 3
       },
       {
-        "posicion": 4,
+        "posicion": 5,
         "nombre": "ANTONI LAZARO RODRIGUEZ GOMEZ",
         "tag": "10O",
         "club": "LA HABANA",
@@ -131,7 +160,7 @@
         "points": 3
       },
       {
-        "posicion": 5,
+        "posicion": 6,
         "nombre": "DYLAN ALE GONZALEZ CAUSA",
         "tag": "10O",
         "club": "LA HABANA",
@@ -158,7 +187,7 @@
         "points": 1
       },
       {
-        "posicion": 6,
+        "posicion": 7,
         "nombre": "YESANDER CASTILLO BORRERO",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -185,7 +214,7 @@
         "points": 1
       },
       {
-        "posicion": 7,
+        "posicion": 8,
         "nombre": "FRANK MARTINEZ LABRADA",
         "tag": "CH",
         "club": "LA HABANA",
@@ -212,7 +241,34 @@
         "points": 1
       },
       {
-        "posicion": 8,
+        "posicion": 9,
+        "nombre": "YEREN ELIAS COLL",
+        "tag": "MATANZAS",
+        "club": "MATANZAS",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 0,
+        "derrotas": 1,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 0,
+        "pf": 0,
+        "pc": 2,
+        "dif": -2,
+        "estilo": "WW",
+        "peso": "28",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 28 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0198_yeren_elias_coll.png",
+        "tiene_foto": true,
+        "record": "0-1",
+        "points": 0
+      },
+      {
+        "posicion": 10,
         "nombre": "MATTEO ORTIZ ARRIETE",
         "tag": "CH",
         "club": "LA HABANA",
