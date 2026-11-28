@@ -2864,8 +2864,23 @@
       "club": "",
       "tag": "COTORRO",
       "photo": ""
+    },
+    {
+      "id": 238,
+      "full_name": "RONMY PANIS HERNANDEZ",
+      "public_name": "R. PANIS",
+      "sex": "",
+      "age_group": "U13/15",
+      "weight": "32",
+      "style": "FS",
+      "country": "CUB",
+      "province": "LA HABANA",
+      "municipality": "",
+      "club": "",
+      "tag": "CUB",
+      "photo": ""
     }
   ],
-  "count": 191,
-  "updated_at": "2026-11-28T13:48:48.262933+00:00"
+  "count": 192,
+  "updated_at": "2026-11-28T13:49:30.277323+00:00"
 }
