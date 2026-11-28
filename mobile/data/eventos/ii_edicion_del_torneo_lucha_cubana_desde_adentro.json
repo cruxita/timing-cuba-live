@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 38,
+    "finished_bouts": 39,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -1331,7 +1331,7 @@
           "round": 2,
           "phase": "1/2",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10012,
             "name": "DAVID LOPEZ LUJO",
@@ -1368,13 +1368,13 @@
             "public_name": "B. PERES",
             "photo": "/fotos_atletas/atleta_0167_brian_peres_corrales.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10012,
+          "winner_name": "DAVID LOPEZ LUJO",
+          "victory_type": "PTS",
+          "red_score": 16,
+          "blue_score": 8,
           "criterion": "MAIN",
-          "winner_master_id": null
+          "winner_master_id": 136
         },
         {
           "id": 9,
@@ -1432,7 +1432,24 @@
           "phase": "FINAL",
           "group": "",
           "status": "pendiente",
-          "red": null,
+          "red": {
+            "id": 10012,
+            "name": "DAVID LOPEZ LUJO",
+            "full_name": "DAVID LOPEZ LUJO",
+            "club": "SANTIAGO DE CUBA",
+            "tag": "SANTIAGO DE CUBA",
+            "draw": 1,
+            "group": "",
+            "athlete_db_id": 136,
+            "country": "CUB",
+            "province": "SANTIAGO DE CUBA",
+            "municipality": "SANTIAGO DE CUBA",
+            "original_event_name": "DAVID LOPEZ LUJO",
+            "identity_method": "atleta_db_id",
+            "master_id": 136,
+            "public_name": "D. LOPEZ",
+            "photo": "/fotos_atletas/atleta_0136_david_lopez_lujo.png"
+          },
           "blue": null,
           "winner_id": null,
           "winner_name": "",
@@ -4717,9 +4734,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T20:24:12.243195+00:00",
+  "updated_at": "2026-11-28T20:26:15.730364+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T20:24:11.333489+00:00",
+  "athlete_identity_updated_at": "2026-11-28T20:26:15.054697+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T20:24:12.305081+00:00"
+  "publisher_updated_at": "2026-11-28T20:26:15.784571+00:00"
 }
