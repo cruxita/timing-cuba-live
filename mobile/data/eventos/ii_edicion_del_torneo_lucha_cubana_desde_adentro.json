@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 2,
+    "finished_bouts": 3,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -2435,7 +2435,7 @@
           "round": 1,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 316,
             "name": "FRANK MARTINEZ LABRADA",
@@ -2472,13 +2472,13 @@
             "public_name": "A. RODRIGUEZ",
             "photo": ""
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "winner_id": 317,
+          "winner_name": "ANTONI LAZARO RODRIGUEZ GOMEZ",
+          "victory_type": "PTS",
+          "red_score": 2,
+          "blue_score": 6,
+          "criterion": "PTS",
+          "winner_master_id": 232
         }
       ],
       "group_bouts": [],
@@ -4377,9 +4377,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T15:26:07.277813+00:00",
+  "updated_at": "2026-11-28T15:27:07.453431+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T15:26:06.647468+00:00",
+  "athlete_identity_updated_at": "2026-11-28T15:27:06.270375+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T15:26:07.322395+00:00"
+  "publisher_updated_at": "2026-11-28T15:27:07.568096+00:00"
 }
