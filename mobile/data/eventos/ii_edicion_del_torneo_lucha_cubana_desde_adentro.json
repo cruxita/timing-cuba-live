@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 54,
+    "finished_bouts": 55,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -799,7 +799,7 @@
           "round": 200,
           "phase": "BRONCE-A",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10007,
             "name": "JHOSTIN DIAZ PORTU",
@@ -836,13 +836,13 @@
             "public_name": "A. GOVEA",
             "photo": "/fotos_atletas/atleta_0130_abel_govea_gomez.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 10000,
+          "winner_name": "ABEL GOVEA GOMEZ",
+          "victory_type": "FALL",
           "red_score": 0,
-          "blue_score": 0,
+          "blue_score": 2,
           "criterion": "BRONCE",
-          "winner_master_id": null
+          "winner_master_id": 130
         },
         {
           "id": 13,
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T22:25:30.144440+00:00",
+  "updated_at": "2026-11-28T22:27:11.699823+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T22:25:29.567080+00:00",
+  "athlete_identity_updated_at": "2026-11-28T22:27:10.954267+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T22:25:30.180854+00:00"
+  "publisher_updated_at": "2026-11-28T22:27:11.748817+00:00"
 }
