@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 23,
+    "finished_bouts": 24,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -449,7 +449,7 @@
           "round": 1,
           "phase": "1/4",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10000,
             "name": "ABEL GOVEA GOMEZ",
@@ -486,13 +486,13 @@
             "public_name": "L. GONZALEZ",
             "photo": "/fotos_atletas/atleta_0216_leduar_gonzalez_herrera.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10000,
+          "winner_name": "ABEL GOVEA GOMEZ",
+          "victory_type": "TECH",
+          "red_score": 17,
+          "blue_score": 6,
           "criterion": "MAIN",
-          "winner_master_id": null
+          "winner_master_id": 130
         },
         {
           "id": 6,
@@ -650,7 +650,24 @@
           "phase": "1/2",
           "group": "",
           "status": "pendiente",
-          "red": null,
+          "red": {
+            "id": 10000,
+            "name": "ABEL GOVEA GOMEZ",
+            "full_name": "ABEL GOVEA GOMEZ",
+            "club": "SANTIAGO DE CUBA",
+            "tag": "STGO",
+            "draw": 1,
+            "group": "",
+            "athlete_db_id": 130,
+            "country": "CUB",
+            "province": "SANTIAGO DE CUBA",
+            "municipality": "SANTIAGO DE CUBA",
+            "original_event_name": "ABEL GOVEA GOMEZ",
+            "identity_method": "atleta_db_id",
+            "master_id": 130,
+            "public_name": "A. GOVEA",
+            "photo": "/fotos_atletas/atleta_0130_abel_govea_gomez.png"
+          },
           "blue": null,
           "winner_id": null,
           "winner_name": "",
@@ -4513,9 +4530,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T19:19:54.343019+00:00",
+  "updated_at": "2026-11-28T19:20:55.598076+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T19:19:53.473958+00:00",
+  "athlete_identity_updated_at": "2026-11-28T19:20:54.300612+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T19:19:54.403138+00:00"
+  "publisher_updated_at": "2026-11-28T19:20:55.689086+00:00"
 }
