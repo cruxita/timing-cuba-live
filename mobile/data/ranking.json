@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T22:46:30.752938+00:00",
+  "updated_at": "2026-11-28T22:47:30.878581+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
@@ -11,7 +11,7 @@
       "Timing": 0,
       "Round Robin": 27,
       "Champions": 0,
-      "Llaves UWW": 30
+      "Llaves UWW": 31
     },
     "ranking": [
       {
@@ -605,6 +605,33 @@
       },
       {
         "posicion": 22,
+        "nombre": "ANYELO FABIAN BOSQUE SANCHEZ",
+        "tag": "SANTIAGO DE CUBA",
+        "club": "",
+        "campeon": false,
+        "combates": 3,
+        "victorias": 2,
+        "derrotas": 1,
+        "falls": 0,
+        "techs": 2,
+        "clasif": 9,
+        "pf": 22,
+        "pc": 12,
+        "dif": 10,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|32"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0140_anyelo_fabian_bosque_sanchez.png",
+        "tiene_foto": true,
+        "record": "2-1",
+        "points": 9
+      },
+      {
+        "posicion": 23,
         "nombre": "MAICOL YORDAN DESTRADES OLIVA",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -631,7 +658,7 @@
         "points": 8
       },
       {
-        "posicion": 23,
+        "posicion": 24,
         "nombre": "MICHAEL KIM LOPEZ",
         "tag": "CH",
         "club": "",
@@ -658,7 +685,7 @@
         "points": 8
       },
       {
-        "posicion": 24,
+        "posicion": 25,
         "nombre": "LEONID JESUS RODRIGUEZ HERNANDEZ",
         "tag": "CUB",
         "club": "",
@@ -685,7 +712,7 @@
         "points": 6
       },
       {
-        "posicion": 25,
+        "posicion": 26,
         "nombre": "YULEMA SANCHEZ GUTIERREZ",
         "tag": "CAMAGÜEY",
         "club": "CAMAGÜEY",
@@ -709,33 +736,6 @@
         "foto": "/fotos_atletas/atleta_0215_yulema_sanchez_gutierrez.png",
         "tiene_foto": true,
         "record": "1-2",
-        "points": 5
-      },
-      {
-        "posicion": 26,
-        "nombre": "YOSUAN MICHEL ARTEAGA HERNANDEZ",
-        "tag": "MATANZAS",
-        "club": "",
-        "campeon": false,
-        "combates": 2,
-        "victorias": 1,
-        "derrotas": 1,
-        "falls": 1,
-        "techs": 0,
-        "clasif": 5,
-        "pf": 13,
-        "pc": 11,
-        "dif": 2,
-        "estilo": "FS",
-        "peso": "",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|32"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0209_yosuan_michel_arteaga_hernandez.png",
-        "tiene_foto": true,
-        "record": "1-1",
         "points": 5
       },
       {
@@ -767,6 +767,33 @@
       },
       {
         "posicion": 28,
+        "nombre": "YOSUAN MICHEL ARTEAGA HERNANDEZ",
+        "tag": "MATANZAS",
+        "club": "",
+        "campeon": false,
+        "combates": 3,
+        "victorias": 1,
+        "derrotas": 2,
+        "falls": 1,
+        "techs": 0,
+        "clasif": 5,
+        "pf": 13,
+        "pc": 21,
+        "dif": -8,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|32"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0209_yosuan_michel_arteaga_hernandez.png",
+        "tiene_foto": true,
+        "record": "1-2",
+        "points": 5
+      },
+      {
+        "posicion": 29,
         "nombre": "HADE BIRJEN HERNANDEZ SILVEIRA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -793,7 +820,7 @@
         "points": 5
       },
       {
-        "posicion": 29,
+        "posicion": 30,
         "nombre": "PAOLA DE LA CARIDAD MARTINEZ MARTINEZ",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -820,7 +847,7 @@
         "points": 5
       },
       {
-        "posicion": 30,
+        "posicion": 31,
         "nombre": "NAHIA C. AGRAMONTE MARTINEZ",
         "tag": "PROY EL HUESO",
         "club": "LA HABANA",
@@ -847,7 +874,7 @@
         "points": 5
       },
       {
-        "posicion": 31,
+        "posicion": 32,
         "nombre": "ERIC BRAYAN MESA MONTERREY",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -874,7 +901,7 @@
         "points": 5
       },
       {
-        "posicion": 32,
+        "posicion": 33,
         "nombre": "LEDUAR GONZALEZ HERRERA",
         "tag": "CAMAGÜEY",
         "club": "",
@@ -896,33 +923,6 @@
         "division_principal": "",
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0216_leduar_gonzalez_herrera.png",
-        "tiene_foto": true,
-        "record": "1-1",
-        "points": 5
-      },
-      {
-        "posicion": 33,
-        "nombre": "ANYELO FABIAN BOSQUE SANCHEZ",
-        "tag": "SANTIAGO DE CUBA",
-        "club": "",
-        "campeon": false,
-        "combates": 2,
-        "victorias": 1,
-        "derrotas": 1,
-        "falls": 0,
-        "techs": 1,
-        "clasif": 5,
-        "pf": 12,
-        "pc": 12,
-        "dif": 0,
-        "estilo": "FS",
-        "peso": "",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|32"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0140_anyelo_fabian_bosque_sanchez.png",
         "tiene_foto": true,
         "record": "1-1",
         "points": 5
