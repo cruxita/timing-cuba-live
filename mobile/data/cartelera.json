@@ -5,14 +5,14 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T14:29:59.973240+00:00",
+  "updated_at": "2026-11-28T14:31:49.117349+00:00",
   "categoria_actual": "U13/15",
   "estilo_actual": "FS",
   "mats": [
     "MAT A"
   ],
-  "total_combates": 78,
-  "pendientes": 78,
+  "total_combates": 93,
+  "pendientes": 93,
   "live_activo": false,
   "live": {},
   "por_mat": {
