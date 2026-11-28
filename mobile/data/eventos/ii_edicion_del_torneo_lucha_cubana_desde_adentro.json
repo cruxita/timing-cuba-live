@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 7,
+    "finished_bouts": 8,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -3697,7 +3697,7 @@
           "round": 1,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 344,
             "name": "YULEMA SANCHEZ GUTIERREZ",
@@ -3734,13 +3734,13 @@
             "public_name": "A. LEYVA",
             "photo": "/fotos_atletas/atleta_0207_ariedna_leyva_frometa.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "winner_id": 344,
+          "winner_name": "YULEMA SANCHEZ GUTIERREZ",
+          "victory_type": "FALL",
+          "red_score": 11,
+          "blue_score": 2,
+          "criterion": "DIRECT",
+          "winner_master_id": 215
         },
         {
           "id": 440,
@@ -4377,9 +4377,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T15:59:25.817975+00:00",
+  "updated_at": "2026-11-28T16:00:28.381560+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T15:59:24.588658+00:00",
+  "athlete_identity_updated_at": "2026-11-28T16:00:27.418346+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T15:59:25.942924+00:00"
+  "publisher_updated_at": "2026-11-28T16:00:28.451648+00:00"
 }
