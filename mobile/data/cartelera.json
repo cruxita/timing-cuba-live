@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T15:32:52.664274+00:00",
+  "updated_at": "2026-11-28T15:33:14.650315+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "WW",
   "mats": [
@@ -15,7 +15,7 @@
   "pendientes": 89,
   "live_activo": true,
   "live": {
-    "timer": "04:00",
+    "timer": "03:58",
     "red_pts": 0,
     "blue_pts": 0,
     "red_badges": "",
@@ -26,7 +26,7 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795879962.704012
+    "updated_at": 1795879994.0064166
   },
   "por_mat": {
     "MAT A": [
@@ -72,7 +72,7 @@
         "orden": 20,
         "public_bout_number": 47,
         "live": {
-          "timer": "04:00",
+          "timer": "03:58",
           "red_pts": 0,
           "blue_pts": 0,
           "red_badges": "",
@@ -83,7 +83,7 @@
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795879962.704012
+          "updated_at": 1795879994.0064166
         },
         "display_status": "EN COLCHON"
       },
@@ -108,8 +108,8 @@
           "provincia": "SANTIAGO DE CUBA",
           "foto": "fotos_atletas/atleta_0148_adnelis_paola_jay_torres.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 1158,
-          "descanso_texto": "19:18"
+          "descanso_segundos": 1136,
+          "descanso_texto": "18:56"
         },
         "blue": {
           "atleta_db_id": 194,
