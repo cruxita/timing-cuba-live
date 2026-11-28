@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T22:25:52.583199+00:00",
+  "updated_at": "2026-11-28T22:27:11.247513+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
@@ -11,7 +11,7 @@
       "Timing": 0,
       "Round Robin": 27,
       "Champions": 0,
-      "Llaves UWW": 27
+      "Llaves UWW": 28
     },
     "ranking": [
       {
@@ -443,6 +443,33 @@
       },
       {
         "posicion": 16,
+        "nombre": "ABEL GOVEA GOMEZ",
+        "tag": "STGO",
+        "club": "",
+        "campeon": false,
+        "combates": 3,
+        "victorias": 2,
+        "derrotas": 1,
+        "falls": 1,
+        "techs": 1,
+        "clasif": 9,
+        "pf": 19,
+        "pc": 10,
+        "dif": 9,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|28"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0130_abel_govea_gomez.png",
+        "tiene_foto": true,
+        "record": "2-1",
+        "points": 9
+      },
+      {
+        "posicion": 17,
         "nombre": "ANTHONY ARAMBURU",
         "tag": "CH",
         "club": "",
@@ -469,7 +496,7 @@
         "points": 9
       },
       {
-        "posicion": 17,
+        "posicion": 18,
         "nombre": "DAVID LOPEZ LUJO",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -496,7 +523,7 @@
         "points": 8
       },
       {
-        "posicion": 18,
+        "posicion": 19,
         "nombre": "YURIANDRYS JOSUE LOPEZ MESA",
         "tag": "10O",
         "club": "",
@@ -523,7 +550,7 @@
         "points": 8
       },
       {
-        "posicion": 19,
+        "posicion": 20,
         "nombre": "ABRAHEM ARROYO CRUZ",
         "tag": "CH",
         "club": "",
@@ -550,7 +577,7 @@
         "points": 8
       },
       {
-        "posicion": 20,
+        "posicion": 21,
         "nombre": "MAICOL YORDAN DESTRADES OLIVA",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -577,7 +604,7 @@
         "points": 8
       },
       {
-        "posicion": 21,
+        "posicion": 22,
         "nombre": "LEONID JESUS RODRIGUEZ HERNANDEZ",
         "tag": "CUB",
         "club": "",
@@ -604,7 +631,7 @@
         "points": 6
       },
       {
-        "posicion": 22,
+        "posicion": 23,
         "nombre": "YULEMA SANCHEZ GUTIERREZ",
         "tag": "CAMAGÜEY",
         "club": "CAMAGÜEY",
@@ -631,7 +658,7 @@
         "points": 5
       },
       {
-        "posicion": 23,
+        "posicion": 24,
         "nombre": "YORDAN RODRIGUEZ TURRO",
         "tag": "MATANZAS",
         "club": "",
@@ -658,7 +685,7 @@
         "points": 5
       },
       {
-        "posicion": 24,
+        "posicion": 25,
         "nombre": "YOSUAN MICHEL ARTEAGA HERNANDEZ",
         "tag": "MATANZAS",
         "club": "",
@@ -685,7 +712,7 @@
         "points": 5
       },
       {
-        "posicion": 25,
+        "posicion": 26,
         "nombre": "HADE BIRJEN HERNANDEZ SILVEIRA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -712,7 +739,7 @@
         "points": 5
       },
       {
-        "posicion": 26,
+        "posicion": 27,
         "nombre": "PAOLA DE LA CARIDAD MARTINEZ MARTINEZ",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -739,7 +766,7 @@
         "points": 5
       },
       {
-        "posicion": 27,
+        "posicion": 28,
         "nombre": "NAHIA C. AGRAMONTE MARTINEZ",
         "tag": "PROY EL HUESO",
         "club": "LA HABANA",
@@ -766,7 +793,7 @@
         "points": 5
       },
       {
-        "posicion": 28,
+        "posicion": 29,
         "nombre": "ERIC BRAYAN MESA MONTERREY",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -793,7 +820,7 @@
         "points": 5
       },
       {
-        "posicion": 29,
+        "posicion": 30,
         "nombre": "LEDUAR GONZALEZ HERRERA",
         "tag": "CAMAGÜEY",
         "club": "",
@@ -820,7 +847,7 @@
         "points": 5
       },
       {
-        "posicion": 30,
+        "posicion": 31,
         "nombre": "ANYELO FABIAN BOSQUE SANCHEZ",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -845,33 +872,6 @@
         "tiene_foto": true,
         "record": "1-1",
         "points": 5
-      },
-      {
-        "posicion": 31,
-        "nombre": "ABEL GOVEA GOMEZ",
-        "tag": "STGO",
-        "club": "",
-        "campeon": false,
-        "combates": 2,
-        "victorias": 1,
-        "derrotas": 1,
-        "falls": 0,
-        "techs": 1,
-        "clasif": 4,
-        "pf": 17,
-        "pc": 10,
-        "dif": 7,
-        "estilo": "FS",
-        "peso": "",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|28"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0130_abel_govea_gomez.png",
-        "tiene_foto": true,
-        "record": "1-1",
-        "points": 4
       },
       {
         "posicion": 32,
@@ -1068,15 +1068,15 @@
         "tag": "CERRO",
         "club": "",
         "campeon": false,
-        "combates": 2,
+        "combates": 3,
         "victorias": 1,
-        "derrotas": 1,
+        "derrotas": 2,
         "falls": 0,
         "techs": 0,
         "clasif": 3,
         "pf": 9,
-        "pc": 12,
-        "dif": -3,
+        "pc": 14,
+        "dif": -5,
         "estilo": "FS",
         "peso": "",
         "divisiones": [
@@ -1086,7 +1086,7 @@
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0225_jhostin_diaz_portu.png",
         "tiene_foto": true,
-        "record": "1-1",
+        "record": "1-2",
         "points": 3
       },
       {
