@@ -5,88 +5,18 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T15:59:25.528653+00:00",
-  "categoria_actual": "U11/12",
-  "estilo_actual": "WW",
+  "updated_at": "2026-11-28T16:00:28.145767+00:00",
+  "categoria_actual": "U13/15",
+  "estilo_actual": "FS",
   "mats": [
     "MAT A"
   ],
   "total_combates": 94,
-  "pendientes": 84,
-  "live_activo": true,
-  "live": {
-    "timer": "01:30",
-    "red_pts": 5,
-    "blue_pts": 2,
-    "red_badges": "",
-    "blue_badges": "",
-    "highlight_win": "RED",
-    "highlight_adv": "",
-    "highlight_tied": false,
-    "activity_side": "",
-    "activity_left": null,
-    "mode": "fight",
-    "updated_at": 1795881563.8756337
-  },
+  "pendientes": 83,
+  "live_activo": false,
+  "live": {},
   "por_mat": {
     "MAT A": [
-      {
-        "sistema": "Round Robin",
-        "division_key": "rr:105",
-        "bout_key": "fight:439",
-        "source_key": "Round Robin|rr:105|fight:439",
-        "estilo": "WW",
-        "categoria": "U11/12",
-        "peso": "33",
-        "fase": "Ronda 1",
-        "source_status": "pendiente",
-        "finalizado": false,
-        "activo": true,
-        "red": {
-          "atleta_db_id": 215,
-          "nombre": "Y. SANCHEZ",
-          "nombre_descanso": "YULEMA SANCHEZ GUTIERREZ",
-          "tag": "CAMAGÜEY",
-          "pais": "CUB",
-          "provincia": "CAMAGÜEY",
-          "foto": "fotos_atletas/atleta_0215_yulema_sanchez_gutierrez.png",
-          "descanso_en_curso": false,
-          "descanso_segundos": 0,
-          "descanso_texto": ""
-        },
-        "blue": {
-          "atleta_db_id": 207,
-          "nombre": "A. LEYVA",
-          "nombre_descanso": "ARIEDNA LEYVA FROMETA",
-          "tag": "MATANZAS",
-          "pais": "CUB",
-          "provincia": "MATANZAS",
-          "foto": "fotos_atletas/atleta_0207_ariedna_leyva_frometa.png",
-          "descanso_en_curso": false,
-          "descanso_segundos": 0,
-          "descanso_texto": ""
-        },
-        "stage": 1,
-        "ready": true,
-        "mat": "MAT A",
-        "orden": 45,
-        "public_bout_number": 53,
-        "live": {
-          "timer": "01:30",
-          "red_pts": 5,
-          "blue_pts": 2,
-          "red_badges": "",
-          "blue_badges": "",
-          "highlight_win": "RED",
-          "highlight_adv": "",
-          "highlight_tied": false,
-          "activity_side": "",
-          "activity_left": null,
-          "mode": "fight",
-          "updated_at": 1795881563.8756337
-        },
-        "display_status": "EN COLCHON"
-      },
       {
         "sistema": "Round Robin",
         "division_key": "rr:105",
@@ -108,8 +38,8 @@
           "provincia": "PINAR DEL RÍO",
           "foto": "fotos_atletas/atleta_0165_merlin_de_la_caridad_chamizo_delgado.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 923,
-          "descanso_texto": "15:23"
+          "descanso_segundos": 861,
+          "descanso_texto": "14:21"
         },
         "blue": {
           "atleta_db_id": 228,
@@ -300,6 +230,49 @@
         "mat": "MAT A",
         "orden": 15,
         "public_bout_number": 32,
+        "display_status": "EN ESPERA"
+      },
+      {
+        "sistema": "Round Robin",
+        "division_key": "rr:104",
+        "bout_key": "fight:434",
+        "source_key": "Round Robin|rr:104|fight:434",
+        "estilo": "WW",
+        "categoria": "U11/12",
+        "peso": "28",
+        "fase": "Ronda 2",
+        "source_status": "pendiente",
+        "finalizado": false,
+        "activo": false,
+        "red": {
+          "atleta_db_id": 148,
+          "nombre": "A. JAY",
+          "nombre_descanso": "ADNELIS PAOLA JAY TORRES",
+          "tag": "SANTIAGO DE CUBA",
+          "pais": "CUB",
+          "provincia": "SANTIAGO DE CUBA",
+          "foto": "fotos_atletas/atleta_0148_adnelis_paola_jay_torres.png",
+          "descanso_en_curso": false,
+          "descanso_segundos": 0,
+          "descanso_texto": ""
+        },
+        "blue": {
+          "atleta_db_id": 194,
+          "nombre": "B. MACEO",
+          "nombre_descanso": "BARBARA NAYELI MACEO REYES",
+          "tag": "MATANZAS",
+          "pais": "CUB",
+          "provincia": "MATANZAS",
+          "foto": "fotos_atletas/atleta_0194_barbara_nayeli_maceo_reyes.png",
+          "descanso_en_curso": false,
+          "descanso_segundos": 0,
+          "descanso_texto": ""
+        },
+        "stage": 2,
+        "ready": true,
+        "mat": "MAT A",
+        "orden": 21,
+        "public_bout_number": 48,
         "display_status": "EN ESPERA"
       }
     ]
