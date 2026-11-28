@@ -3,7 +3,7 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-11-28T17:03:41.102830+00:00",
+  "updated_at": "2026-11-28T17:04:03.454878+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
@@ -163,23 +163,23 @@
         },
         {
           "lugar": 4,
-          "equipo_key": "10O",
-          "equipo": "10O",
-          "puntos_combate": 5,
+          "equipo_key": "CAMAGUEY",
+          "equipo": "CAMAGÜEY",
+          "puntos_combate": 9,
           "puntos_uww_posicion": 0,
           "puntos_infantil_posicion": 0,
-          "total_uww": 5,
-          "total_infantil": 5,
+          "total_uww": 9,
+          "total_infantil": 9,
           "oro": 0,
           "plata": 0,
           "bronce": 0,
-          "ganados": 1,
+          "ganados": 2,
           "perdidos": 0
         },
         {
           "lugar": 5,
-          "equipo_key": "CAMAGUEY",
-          "equipo": "CAMAGÜEY",
+          "equipo_key": "10O",
+          "equipo": "10O",
           "puntos_combate": 5,
           "puntos_uww_posicion": 0,
           "puntos_infantil_posicion": 0,
@@ -204,7 +204,7 @@
           "plata": 0,
           "bronce": 0,
           "ganados": 1,
-          "perdidos": 1
+          "perdidos": 2
         }
       ]
     }
