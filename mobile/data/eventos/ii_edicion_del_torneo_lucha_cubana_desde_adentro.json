@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 4,
+    "finished_bouts": 5,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -3234,7 +3234,7 @@
           "round": 1,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 336,
             "name": "ADNELIS PAOLA JAY TORRES",
@@ -3271,13 +3271,13 @@
             "public_name": "Y. ELIAS",
             "photo": "/fotos_atletas/atleta_0198_yeren_elias_coll.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 336,
+          "winner_name": "ADNELIS PAOLA JAY TORRES",
+          "victory_type": "FALL",
+          "red_score": 2,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "DIRECT",
+          "winner_master_id": 148
         },
         {
           "id": 433,
@@ -4377,9 +4377,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T15:31:29.735819+00:00",
+  "updated_at": "2026-11-28T15:32:52.852313+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T15:31:29.113016+00:00",
+  "athlete_identity_updated_at": "2026-11-28T15:32:52.130993+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T15:31:29.778927+00:00"
+  "publisher_updated_at": "2026-11-28T15:32:52.909456+00:00"
 }
