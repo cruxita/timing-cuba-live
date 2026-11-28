@@ -8,7 +8,7 @@
   "summary": {
     "divisions": 12,
     "athlete_registrations": 53,
-    "bouts": 41,
+    "bouts": 43,
     "finished_bouts": 0,
     "systems": [
       "llaves_uww",
@@ -2211,11 +2211,62 @@
         "silver": [],
         "bronze": []
       },
-      "bouts": [],
+      "bouts": [
+        {
+          "id": 428,
+          "round": 1,
+          "phase": "",
+          "group": "",
+          "status": "pendiente",
+          "red": {
+            "id": 326,
+            "name": "YAN CARLOS CORREA DOMINGUEZ",
+            "full_name": "YAN CARLOS CORREA DOMINGUEZ",
+            "club": "SANTIAGO DE CUBA",
+            "tag": "SANTIAGO DE CUBA",
+            "draw": 1,
+            "group": "",
+            "athlete_db_id": 131,
+            "country": "CUB",
+            "province": "SANTIAGO DE CUBA",
+            "municipality": "SANTIAGO DE CUBA",
+            "original_event_name": "YAN CARLOS CORREA DOMINGUEZ",
+            "identity_method": "atleta_db_id",
+            "master_id": 131,
+            "public_name": "Y. CORREA",
+            "photo": "/fotos_atletas/atleta_0131_yan_carlos_correa_dominguez.png"
+          },
+          "blue": {
+            "id": 327,
+            "name": "MAYKOL MACHADO ZUÑIGA",
+            "full_name": "MAYKOL MACHADO ZUÑIGA",
+            "club": "LA HABANA",
+            "tag": "CH",
+            "draw": 2,
+            "group": "",
+            "athlete_db_id": 67,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "CH",
+            "original_event_name": "MAYKOL MACHADO ZUÑIGA",
+            "identity_method": "atleta_db_id",
+            "master_id": 67,
+            "public_name": "M. MACHADO",
+            "photo": "/fotos_atletas/atleta_0067_maykol_machado_zuniga.png"
+          },
+          "winner_id": null,
+          "winner_name": "",
+          "victory_type": "",
+          "red_score": 0,
+          "blue_score": 0,
+          "criterion": "",
+          "winner_master_id": null
+        }
+      ],
       "group_bouts": [],
       "playoffs": [],
       "athlete_count": 2,
-      "bout_count": 0
+      "bout_count": 1
     },
     {
       "id": "rr-102",
@@ -2269,11 +2320,62 @@
         "silver": [],
         "bronze": []
       },
-      "bouts": [],
+      "bouts": [
+        {
+          "id": 429,
+          "round": 1,
+          "phase": "",
+          "group": "",
+          "status": "pendiente",
+          "red": {
+            "id": 328,
+            "name": "ANDERSON OLIVA RAMIREZ",
+            "full_name": "ANDERSON OLIVA RAMIREZ",
+            "club": "PINAR DEL RÍO",
+            "tag": "PINAR DEL RÍO",
+            "draw": 1,
+            "group": "",
+            "athlete_db_id": 176,
+            "country": "CUB",
+            "province": "PINAR DEL RÍO",
+            "municipality": "PINAR DEL RÍO",
+            "original_event_name": "ANDERSON OLIVA RAMIREZ",
+            "identity_method": "atleta_db_id",
+            "master_id": 176,
+            "public_name": "A. OLIVA",
+            "photo": "/fotos_atletas/atleta_0176_anderson_oliva_ramirez.png"
+          },
+          "blue": {
+            "id": 329,
+            "name": "ANGELO VERANES KASESE",
+            "full_name": "ANGELO VERANES KASESE",
+            "club": "SANTIAGO DE CUBA",
+            "tag": "SANTIAGO DE CUBA",
+            "draw": 2,
+            "group": "",
+            "athlete_db_id": 149,
+            "country": "CUB",
+            "province": "SANTIAGO DE CUBA",
+            "municipality": "SANTIAGO DE CUBA",
+            "original_event_name": "ANGELO VERANES KASESE",
+            "identity_method": "atleta_db_id",
+            "master_id": 149,
+            "public_name": "A. VERANES",
+            "photo": "/fotos_atletas/atleta_0149_angelo_veranes_kasese.png"
+          },
+          "winner_id": null,
+          "winner_name": "",
+          "victory_type": "",
+          "red_score": 0,
+          "blue_score": 0,
+          "criterion": "",
+          "winner_master_id": null
+        }
+      ],
       "group_bouts": [],
       "playoffs": [],
       "athlete_count": 2,
-      "bout_count": 0
+      "bout_count": 1
     },
     {
       "id": "rr-97",
@@ -2613,7 +2715,7 @@
       "status": "abierta",
       "athletes": [
         {
-          "id": 310,
+          "id": 330,
           "name": "ALES ALEJANDRO RODRIGUEZ MENENDEZ",
           "full_name": "ALES ALEJANDRO RODRIGUEZ MENENDEZ",
           "club": "LA HABANA",
@@ -2631,7 +2733,7 @@
           "photo": "/fotos_atletas/atleta_0066_ales_alejandro_rodriguez_menendez.png"
         },
         {
-          "id": 311,
+          "id": 331,
           "name": "DYLAN ALE GONZALEZ CAUSA",
           "full_name": "DYLAN ALE GONZALEZ CAUSA",
           "club": "LA HABANA",
@@ -2661,42 +2763,8 @@
           "phase": "",
           "group": "",
           "status": "pendiente",
-          "red": {
-            "id": 310,
-            "name": "ALES ALEJANDRO RODRIGUEZ MENENDEZ",
-            "full_name": "ALES ALEJANDRO RODRIGUEZ MENENDEZ",
-            "club": "LA HABANA",
-            "tag": "CH",
-            "draw": 1,
-            "group": "",
-            "athlete_db_id": 66,
-            "country": "CUB",
-            "province": "LA HABANA",
-            "municipality": "CH",
-            "original_event_name": "ALES ALEJANDRO RODRIGUEZ MENENDEZ",
-            "identity_method": "atleta_db_id",
-            "master_id": 66,
-            "public_name": "A. RODRIGUEZ",
-            "photo": "/fotos_atletas/atleta_0066_ales_alejandro_rodriguez_menendez.png"
-          },
-          "blue": {
-            "id": 311,
-            "name": "DYLAN ALE GONZALEZ CAUSA",
-            "full_name": "DYLAN ALE GONZALEZ CAUSA",
-            "club": "LA HABANA",
-            "tag": "10O",
-            "draw": 2,
-            "group": "",
-            "athlete_db_id": 100,
-            "country": "CUB",
-            "province": "LA HABANA",
-            "municipality": "10O",
-            "original_event_name": "DYLAN ALE GONZALEZ CAUSA",
-            "identity_method": "atleta_db_id",
-            "master_id": 100,
-            "public_name": "D. GONZALEZ",
-            "photo": ""
-          },
+          "red": null,
+          "blue": null,
           "winner_id": null,
           "winner_name": "",
           "victory_type": "",
@@ -2822,9 +2890,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T14:21:25.609796+00:00",
+  "updated_at": "2026-11-28T14:22:27.539243+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T14:21:24.451015+00:00",
+  "athlete_identity_updated_at": "2026-11-28T14:22:26.339766+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T14:21:25.674762+00:00"
+  "publisher_updated_at": "2026-11-28T14:22:27.616781+00:00"
 }
