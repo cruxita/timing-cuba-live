@@ -3,7 +3,7 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-11-28T15:11:13.507258+00:00",
+  "updated_at": "2026-11-28T15:16:14.658040+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
@@ -114,8 +114,24 @@
     },
     "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO": {
       "evento": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO",
-      "total_equipos": 0,
-      "equipos": []
+      "total_equipos": 1,
+      "equipos": [
+        {
+          "lugar": 1,
+          "equipo_key": "LA HABANA",
+          "equipo": "LA HABANA",
+          "puntos_combate": 4,
+          "puntos_uww_posicion": 0,
+          "puntos_infantil_posicion": 0,
+          "total_uww": 4,
+          "total_infantil": 4,
+          "oro": 0,
+          "plata": 0,
+          "bronce": 0,
+          "ganados": 1,
+          "perdidos": 1
+        }
+      ]
     }
   }
 }
