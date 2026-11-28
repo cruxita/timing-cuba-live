@@ -5,19 +5,19 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T23:15:31.895952+00:00",
+  "updated_at": "2026-11-28T23:18:01.381297+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "WW",
   "mats": [
     "MAT A"
   ],
-  "total_combates": 110,
-  "pendientes": 15,
+  "total_combates": 112,
+  "pendientes": 17,
   "live_activo": true,
   "live": {
-    "timer": "02:57",
+    "timer": "3",
     "red_pts": 2,
-    "blue_pts": 3,
+    "blue_pts": 7,
     "red_badges": "",
     "blue_badges": "",
     "highlight_win": "BLUE",
@@ -26,7 +26,7 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795907729.06909
+    "updated_at": 1795907879.5735345
   },
   "por_mat": {
     "MAT A": [
@@ -69,12 +69,12 @@
         "stage": 152,
         "ready": true,
         "mat": "MAT A",
-        "orden": 84,
+        "orden": 86,
         "public_bout_number": 108,
         "live": {
-          "timer": "02:57",
+          "timer": "3",
           "red_pts": 2,
-          "blue_pts": 3,
+          "blue_pts": 7,
           "red_badges": "",
           "blue_badges": "",
           "highlight_win": "BLUE",
@@ -83,7 +83,7 @@
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795907729.06909
+          "updated_at": 1795907879.5735345
         },
         "display_status": "EN COLCHON"
       },
@@ -260,46 +260,46 @@
         "display_status": "EN ESPERA"
       },
       {
-        "sistema": "Llaves UWW",
-        "division_key": "ll:39:FS|U11/12|32",
-        "bout_key": "bout:10",
-        "source_key": "Llaves UWW|ll:39:FS|U11/12|32|bout:10",
-        "estilo": "FS",
+        "sistema": "Nórdico UWW",
+        "division_key": "nu:21",
+        "bout_key": "playoff:40",
+        "source_key": "Nórdico UWW|nu:21|playoff:40",
+        "estilo": "WW",
         "categoria": "U11/12",
-        "peso": "32",
-        "fase": "FINAL",
+        "peso": "31",
+        "fase": "BRONCE",
         "source_status": "pendiente",
         "finalizado": false,
         "activo": false,
         "red": {
-          "atleta_db_id": 136,
-          "nombre": "D. LOPEZ",
-          "nombre_descanso": "DAVID LOPEZ LUJO",
+          "atleta_db_id": 147,
+          "nombre": "D. CASTILLO",
+          "nombre_descanso": "DIANELIS CASTILLO ALVAREZ",
           "tag": "SANTIAGO DE CUBA",
           "pais": "CUB",
           "provincia": "SANTIAGO DE CUBA",
-          "foto": "fotos_atletas/atleta_0136_david_lopez_lujo.png",
+          "foto": "fotos_atletas/atleta_0147_dianelis_castillo_alvarez.png",
           "descanso_en_curso": false,
           "descanso_segundos": 0,
           "descanso_texto": ""
         },
         "blue": {
-          "atleta_db_id": 58,
-          "nombre": "A. ARAMBURU",
-          "nombre_descanso": "ANTHONY ARAMBURU",
-          "tag": "CH",
+          "atleta_db_id": 163,
+          "nombre": "S. ALONZO",
+          "nombre_descanso": "SABRINA ALONZO HERNANDEZ",
+          "tag": "PINAR DEL RÍO",
           "pais": "CUB",
-          "provincia": "LA HABANA",
-          "foto": "fotos_atletas/atleta_0058_anthony_aramburu.png",
+          "provincia": "PINAR DEL RÍO",
+          "foto": "fotos_atletas/atleta_0163_sabrina_alonzo_hernandez.png",
           "descanso_en_curso": false,
           "descanso_segundos": 0,
           "descanso_texto": ""
         },
-        "stage": 3,
+        "stage": 171,
         "ready": true,
         "mat": "MAT A",
-        "orden": 44,
-        "public_bout_number": 21,
+        "orden": 38,
+        "public_bout_number": 115,
         "display_status": "EN ESPERA"
       }
     ]
