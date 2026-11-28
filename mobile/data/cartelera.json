@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T20:28:46.954393+00:00",
+  "updated_at": "2026-11-28T20:29:29.138439+00:00",
   "categoria_actual": "U13/15",
   "estilo_actual": "FS",
   "mats": [
@@ -38,8 +38,8 @@
           "provincia": "SANTIAGO DE CUBA",
           "foto": "fotos_atletas/atleta_0140_anyelo_fabian_bosque_sanchez.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 247,
-          "descanso_texto": "04:07"
+          "descanso_segundos": 206,
+          "descanso_texto": "03:26"
         },
         "blue": {
           "atleta_db_id": 58,
@@ -50,8 +50,8 @@
           "provincia": "LA HABANA",
           "foto": "fotos_atletas/atleta_0058_anthony_aramburu.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 351,
-          "descanso_texto": "05:51"
+          "descanso_segundos": 309,
+          "descanso_texto": "05:09"
         },
         "stage": 2,
         "ready": true,
