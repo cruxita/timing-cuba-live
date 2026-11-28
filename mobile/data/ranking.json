@@ -2,16 +2,16 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T20:12:16.164956+00:00",
+  "updated_at": "2026-11-28T20:13:19.037414+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
-    "total_atletas": 54,
+    "total_atletas": 55,
     "conteos": {
       "Timing": 0,
       "Round Robin": 18,
       "Champions": 0,
-      "Llaves UWW": 18
+      "Llaves UWW": 19
     },
     "ranking": [
       {
@@ -682,6 +682,33 @@
       },
       {
         "posicion": 25,
+        "nombre": "ANYELO FABIAN BOSQUE SANCHEZ",
+        "tag": "SANTIAGO DE CUBA",
+        "club": "",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 1,
+        "derrotas": 0,
+        "falls": 0,
+        "techs": 1,
+        "clasif": 4,
+        "pf": 10,
+        "pc": 0,
+        "dif": 10,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|32"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0140_anyelo_fabian_bosque_sanchez.png",
+        "tiene_foto": true,
+        "record": "1-0",
+        "points": 4
+      },
+      {
+        "posicion": 26,
         "nombre": "MAICOL YORDAN DESTRADES OLIVA",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -708,7 +735,7 @@
         "points": 4
       },
       {
-        "posicion": 26,
+        "posicion": 27,
         "nombre": "MICHAEL KIM LOPEZ",
         "tag": "CH",
         "club": "",
@@ -735,7 +762,7 @@
         "points": 4
       },
       {
-        "posicion": 27,
+        "posicion": 28,
         "nombre": "LEO KEZME MACHIN FRONTERA",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -762,20 +789,20 @@
         "points": 3
       },
       {
-        "posicion": 28,
+        "posicion": 29,
         "nombre": "JHON EDI MATOS JORGE",
         "tag": "MATANZAS",
         "club": "",
         "campeon": false,
-        "combates": 1,
+        "combates": 2,
         "victorias": 1,
-        "derrotas": 0,
+        "derrotas": 1,
         "falls": 0,
         "techs": 0,
         "clasif": 3,
         "pf": 11,
-        "pc": 8,
-        "dif": 3,
+        "pc": 18,
+        "dif": -7,
         "estilo": "FS",
         "peso": "",
         "divisiones": [
@@ -785,11 +812,11 @@
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0199_jhon_edi_matos_jorge.png",
         "tiene_foto": true,
-        "record": "1-0",
+        "record": "1-1",
         "points": 3
       },
       {
-        "posicion": 29,
+        "posicion": 30,
         "nombre": "KEISEL PEREZ GRACIAL",
         "tag": "MATANZAS",
         "club": "",
@@ -816,7 +843,7 @@
         "points": 3
       },
       {
-        "posicion": 30,
+        "posicion": 31,
         "nombre": "JHOSTIN DIAZ PORTU",
         "tag": "CERRO",
         "club": "",
@@ -843,7 +870,7 @@
         "points": 3
       },
       {
-        "posicion": 31,
+        "posicion": 32,
         "nombre": "JOSE LUIS ARIAS HERDANDEZ",
         "tag": "CUB",
         "club": "",
@@ -870,7 +897,7 @@
         "points": 3
       },
       {
-        "posicion": 32,
+        "posicion": 33,
         "nombre": "BRIAN PERES CORRALES",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -897,7 +924,7 @@
         "points": 3
       },
       {
-        "posicion": 33,
+        "posicion": 34,
         "nombre": "RONMY PANIS HERNANDEZ",
         "tag": "CUB",
         "club": "",
@@ -924,7 +951,7 @@
         "points": 1
       },
       {
-        "posicion": 34,
+        "posicion": 35,
         "nombre": "MAIKOL FABIAN GUILLEN AGUERO",
         "tag": "CUB",
         "club": "",
@@ -951,7 +978,7 @@
         "points": 1
       },
       {
-        "posicion": 35,
+        "posicion": 36,
         "nombre": "DANIEL",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -978,7 +1005,7 @@
         "points": 1
       },
       {
-        "posicion": 36,
+        "posicion": 37,
         "nombre": "DYLAN ALE GONZALEZ CAUSA",
         "tag": "10O",
         "club": "LA HABANA",
@@ -1005,7 +1032,7 @@
         "points": 1
       },
       {
-        "posicion": 37,
+        "posicion": 38,
         "nombre": "ALAIN PEREZ PITA",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -1032,7 +1059,7 @@
         "points": 1
       },
       {
-        "posicion": 38,
+        "posicion": 39,
         "nombre": "YESANDER CASTILLO BORRERO",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -1059,7 +1086,7 @@
         "points": 1
       },
       {
-        "posicion": 39,
+        "posicion": 40,
         "nombre": "LEOSBEL BLANCO ALVAREZ",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -1086,7 +1113,7 @@
         "points": 1
       },
       {
-        "posicion": 40,
+        "posicion": 41,
         "nombre": "FRANK MARTINEZ LABRADA",
         "tag": "CH",
         "club": "LA HABANA",
@@ -1113,7 +1140,7 @@
         "points": 1
       },
       {
-        "posicion": 41,
+        "posicion": 42,
         "nombre": "OSNIEL MACIAS ARIAS",
         "tag": "MATANZAS",
         "club": "",
@@ -1140,7 +1167,7 @@
         "points": 1
       },
       {
-        "posicion": 42,
+        "posicion": 43,
         "nombre": "ANYEL AMET MARTINEZ CORDOBA",
         "tag": "MATANZAS",
         "club": "",
@@ -1167,7 +1194,7 @@
         "points": 1
       },
       {
-        "posicion": 43,
+        "posicion": 44,
         "nombre": "AMAURY PEREZ PITA",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -1194,7 +1221,7 @@
         "points": 1
       },
       {
-        "posicion": 44,
+        "posicion": 45,
         "nombre": "DAVIS RAMON MONTERO HERNANDEZ",
         "tag": "MATANZAS",
         "club": "",
@@ -1221,7 +1248,7 @@
         "points": 0
       },
       {
-        "posicion": 45,
+        "posicion": 46,
         "nombre": "YEREN ELIAS COLL",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -1248,7 +1275,7 @@
         "points": 0
       },
       {
-        "posicion": 46,
+        "posicion": 47,
         "nombre": "DIOSBEL PEREZ HERRERA",
         "tag": "MATANZAS",
         "club": "",
@@ -1275,7 +1302,7 @@
         "points": 0
       },
       {
-        "posicion": 47,
+        "posicion": 48,
         "nombre": "ARIEDNA LEYVA FROMETA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -1302,7 +1329,7 @@
         "points": 0
       },
       {
-        "posicion": 48,
+        "posicion": 49,
         "nombre": "BALDIEL ERNESTO IZQUIERDO PITERS",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -1329,7 +1356,7 @@
         "points": 0
       },
       {
-        "posicion": 49,
+        "posicion": 50,
         "nombre": "ARIEL AMAURY GARCIA MARCHENA",
         "tag": "CH",
         "club": "",
@@ -1356,7 +1383,7 @@
         "points": 0
       },
       {
-        "posicion": 50,
+        "posicion": 51,
         "nombre": "EIMY EMILY PARIS HERNANDEZ",
         "tag": "CUB",
         "club": "LA HABANA",
@@ -1383,7 +1410,7 @@
         "points": 0
       },
       {
-        "posicion": 51,
+        "posicion": 52,
         "nombre": "MATTEO ORTIZ ARRIETE",
         "tag": "CH",
         "club": "LA HABANA",
@@ -1410,7 +1437,7 @@
         "points": 0
       },
       {
-        "posicion": 52,
+        "posicion": 53,
         "nombre": "ANDRIU DISNEY LOPEZ GARCIA",
         "tag": "CH",
         "club": "LA HABANA",
@@ -1437,7 +1464,7 @@
         "points": 0
       },
       {
-        "posicion": 53,
+        "posicion": 54,
         "nombre": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
         "tag": "PINAR DEL RÍO",
         "club": "PINAR DEL RÍO",
@@ -1464,7 +1491,7 @@
         "points": 0
       },
       {
-        "posicion": 54,
+        "posicion": 55,
         "nombre": "YOSUAN SAEZ MENA",
         "tag": "PINAR DEL RÍO",
         "club": "",
