@@ -8,7 +8,7 @@
   "summary": {
     "divisions": 16,
     "athlete_registrations": 67,
-    "bouts": 62,
+    "bouts": 63,
     "finished_bouts": 0,
     "systems": [
       "llaves_uww",
@@ -2974,11 +2974,62 @@
         "silver": [],
         "bronze": []
       },
-      "bouts": [],
+      "bouts": [
+        {
+          "id": 451,
+          "round": 1,
+          "phase": "",
+          "group": "",
+          "status": "pendiente",
+          "red": {
+            "id": 334,
+            "name": "RANDY MARCO RODRIGUES RIBEAUX",
+            "full_name": "RANDY MARCO RODRIGUES RIBEAUX",
+            "club": "SANTIAGO DE CUBA",
+            "tag": "SANTIAGO DE CUBA",
+            "draw": 1,
+            "group": "",
+            "athlete_db_id": 134,
+            "country": "CUB",
+            "province": "SANTIAGO DE CUBA",
+            "municipality": "SANTIAGO DE CUBA",
+            "original_event_name": "RANDY MARCO RODRIGUES RIBEAUX",
+            "identity_method": "atleta_db_id",
+            "master_id": 134,
+            "public_name": "R. RODRIGUES",
+            "photo": "/fotos_atletas/atleta_0134_randy_marco_rodrigues_ribeaux.png"
+          },
+          "blue": {
+            "id": 335,
+            "name": "ALEJANDRO ALVAREZ RAMIREZ",
+            "full_name": "ALEJANDRO ALVAREZ RAMIREZ",
+            "club": "PINAR DEL RÍO",
+            "tag": "PINAR DEL RÍO",
+            "draw": 2,
+            "group": "",
+            "athlete_db_id": 164,
+            "country": "CUB",
+            "province": "PINAR DEL RÍO",
+            "municipality": "PINAR DEL RÍO",
+            "original_event_name": "ALEJANDRO ALVAREZ RAMIREZ",
+            "identity_method": "atleta_db_id",
+            "master_id": 164,
+            "public_name": "A. ALVAREZ",
+            "photo": "/fotos_atletas/atleta_0164_alejandro_alvarez_ramirez.png"
+          },
+          "winner_id": null,
+          "winner_name": "",
+          "victory_type": "",
+          "red_score": 0,
+          "blue_score": 0,
+          "criterion": "",
+          "winner_master_id": null
+        }
+      ],
       "group_bouts": [],
       "playoffs": [],
       "athlete_count": 2,
-      "bout_count": 0
+      "bout_count": 1
     },
     {
       "id": "rr-104",
@@ -4217,9 +4268,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T14:25:53.248813+00:00",
+  "updated_at": "2026-11-28T14:27:34.613994+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T14:25:51.949784+00:00",
+  "athlete_identity_updated_at": "2026-11-28T14:27:33.408672+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T14:25:53.359872+00:00"
+  "publisher_updated_at": "2026-11-28T14:27:34.702588+00:00"
 }
