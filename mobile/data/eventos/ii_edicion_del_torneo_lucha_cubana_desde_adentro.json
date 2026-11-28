@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 28,
+    "finished_bouts": 29,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -1710,7 +1710,7 @@
           "round": 1,
           "phase": "1/4",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10028,
             "name": "ERIC BRAYAN MESA MONTERREY",
@@ -1747,13 +1747,13 @@
             "public_name": "B. IZQUIERDO",
             "photo": "/fotos_atletas/atleta_0173_baldiel_ernesto_izquierdo_piters.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10028,
+          "winner_name": "ERIC BRAYAN MESA MONTERREY",
+          "victory_type": "FALL",
+          "red_score": 4,
+          "blue_score": 1,
           "criterion": "MAIN",
-          "winner_master_id": null
+          "winner_master_id": 177
         },
         {
           "id": 5,
@@ -1879,7 +1879,24 @@
             "public_name": "M. DESTRADES",
             "photo": "/fotos_atletas/atleta_0135_maicol_yordan_destrades_oliva.png"
           },
-          "blue": null,
+          "blue": {
+            "id": 10028,
+            "name": "ERIC BRAYAN MESA MONTERREY",
+            "full_name": "ERIC BRAYAN MESA MONTERREY",
+            "club": "PINAR DEL RÍO",
+            "tag": "PINAR DEL RÍO",
+            "draw": 6,
+            "group": "",
+            "athlete_db_id": 177,
+            "country": "CUB",
+            "province": "PINAR DEL RÍO",
+            "municipality": "PINAR DEL RÍO",
+            "original_event_name": "ERIC BRAYAN MESA MONTERREY",
+            "identity_method": "atleta_db_id",
+            "master_id": 177,
+            "public_name": "E. MESA",
+            "photo": "/fotos_atletas/atleta_0177_eric_brayan_mesa_monterrey.png"
+          },
           "winner_id": null,
           "winner_name": "",
           "victory_type": "",
@@ -4598,9 +4615,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T19:38:41.386361+00:00",
+  "updated_at": "2026-11-28T19:39:41.902015+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T19:38:40.709179+00:00",
+  "athlete_identity_updated_at": "2026-11-28T19:39:41.142305+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T19:38:41.433362+00:00"
+  "publisher_updated_at": "2026-11-28T19:39:41.947078+00:00"
 }
