@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 17,
+    "finished_bouts": 18,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -3486,7 +3486,7 @@
           "round": 2,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 339,
             "name": "HADE BIRJEN HERNANDEZ SILVEIRA",
@@ -3523,13 +3523,13 @@
             "public_name": "Y. ELIAS",
             "photo": "/fotos_atletas/atleta_0198_yeren_elias_coll.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "winner_id": 339,
+          "winner_name": "HADE BIRJEN HERNANDEZ SILVEIRA",
+          "victory_type": "FALL",
+          "red_score": 6,
+          "blue_score": 2,
+          "criterion": "DIRECT",
+          "winner_master_id": 197
         },
         {
           "id": 436,
@@ -4479,9 +4479,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T18:06:10.886051+00:00",
+  "updated_at": "2026-11-28T18:06:33.997070+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T18:06:09.891806+00:00",
+  "athlete_identity_updated_at": "2026-11-28T18:06:33.239432+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T18:06:10.947011+00:00"
+  "publisher_updated_at": "2026-11-28T18:06:34.063321+00:00"
 }
