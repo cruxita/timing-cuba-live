@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T17:23:08.411659+00:00",
+  "updated_at": "2026-11-28T17:23:30.362313+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
@@ -120,8 +120,8 @@
           "provincia": "LA HABANA",
           "foto": "fotos_atletas/atleta_0075_jose_luis_arias_herdandez.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 919,
-          "descanso_texto": "15:19"
+          "descanso_segundos": 897,
+          "descanso_texto": "14:57"
         },
         "stage": 1,
         "ready": true,
@@ -292,8 +292,8 @@
           "provincia": "CAMAGÜEY",
           "foto": "fotos_atletas/atleta_0216_leduar_gonzalez_herrera.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 48,
-          "descanso_texto": "00:48"
+          "descanso_segundos": 25,
+          "descanso_texto": "00:25"
         },
         "stage": 1,
         "ready": true,
