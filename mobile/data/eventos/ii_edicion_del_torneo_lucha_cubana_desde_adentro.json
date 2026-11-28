@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 18,
+    "finished_bouts": 19,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -3849,7 +3849,7 @@
           "round": 2,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 340,
             "name": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
@@ -3886,13 +3886,13 @@
             "public_name": "D. ROJA",
             "photo": "/fotos_atletas/atleta_0228_daicelin_roja_rodriguez.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 342,
+          "winner_name": "DAICELIN ROJA RODRIGUEZ",
+          "victory_type": "FALL",
           "red_score": 0,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "DIRECT",
+          "winner_master_id": 228
         },
         {
           "id": 441,
@@ -4479,9 +4479,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T18:20:14.229506+00:00",
+  "updated_at": "2026-11-28T18:21:14.126452+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T18:20:13.002634+00:00",
+  "athlete_identity_updated_at": "2026-11-28T18:21:13.512804+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T18:20:14.382473+00:00"
+  "publisher_updated_at": "2026-11-28T18:21:14.159479+00:00"
 }
