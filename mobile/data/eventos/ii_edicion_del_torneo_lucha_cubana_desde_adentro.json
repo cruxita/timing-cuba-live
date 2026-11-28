@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 32,
+    "finished_bouts": 33,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -549,7 +549,7 @@
           "round": 1,
           "phase": "1/4",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10002,
             "name": "YURIANDRYS JOSUE LOPEZ MESA",
@@ -586,13 +586,13 @@
             "public_name": "Y. RODRIGUEZ",
             "photo": "/fotos_atletas/atleta_0200_yordan_rodriguez_turro.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 10002,
+          "winner_name": "YURIANDRYS JOSUE LOPEZ MESA",
+          "victory_type": "FALL",
+          "red_score": 2,
           "blue_score": 0,
           "criterion": "MAIN",
-          "winner_master_id": null
+          "winner_master_id": 91
         },
         {
           "id": 8,
@@ -700,7 +700,24 @@
           "phase": "1/2",
           "group": "",
           "status": "pendiente",
-          "red": null,
+          "red": {
+            "id": 10002,
+            "name": "YURIANDRYS JOSUE LOPEZ MESA",
+            "full_name": "YURIANDRYS JOSUE LOPEZ MESA",
+            "club": "LA HABANA",
+            "tag": "10O",
+            "draw": 3,
+            "group": "",
+            "athlete_db_id": 91,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "10O",
+            "original_event_name": "YURIANDRYS JOSUE LOPEZ MESA",
+            "identity_method": "atleta_db_id",
+            "master_id": 91,
+            "public_name": "Y. LOPEZ",
+            "photo": "/fotos_atletas/atleta_0091_yuriandy_josue_lopez_mesa.png"
+          },
           "blue": null,
           "winner_id": null,
           "winner_name": "",
@@ -4649,9 +4666,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T19:54:26.165387+00:00",
+  "updated_at": "2026-11-28T19:54:47.499578+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T19:54:25.470655+00:00",
+  "athlete_identity_updated_at": "2026-11-28T19:54:46.776043+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T19:54:26.206664+00:00"
+  "publisher_updated_at": "2026-11-28T19:54:47.541361+00:00"
 }
