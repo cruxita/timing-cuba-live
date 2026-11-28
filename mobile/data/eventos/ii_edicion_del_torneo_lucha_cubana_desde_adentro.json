@@ -6,9 +6,9 @@
     "real": true
   },
   "summary": {
-    "divisions": 16,
-    "athlete_registrations": 67,
-    "bouts": 63,
+    "divisions": 17,
+    "athlete_registrations": 69,
+    "bouts": 64,
     "finished_bouts": 0,
     "systems": [
       "llaves_uww",
@@ -2487,6 +2487,115 @@
       "bout_count": 1
     },
     {
+      "id": "rr-107",
+      "database_id": 107,
+      "system": "round_robin",
+      "system_label": "Round Robin",
+      "style": "FS",
+      "age_group": "U13/15",
+      "weight": "37",
+      "status": "abierta",
+      "athletes": [
+        {
+          "id": 348,
+          "name": "ALAIN ESTEFANO ZAPATA SPECK",
+          "full_name": "ALAIN ESTEFANO ZAPATA SPECK",
+          "club": "LA HABANA",
+          "tag": "CUB",
+          "draw": 1,
+          "group": "",
+          "athlete_db_id": 157,
+          "country": "CUB",
+          "province": "LA HABANA",
+          "municipality": "",
+          "original_event_name": "ALAIN ESTEFANO ZAPATA SPECK",
+          "identity_method": "atleta_db_id",
+          "master_id": 157,
+          "public_name": "A. ZAPATA",
+          "photo": ""
+        },
+        {
+          "id": 349,
+          "name": "HANS",
+          "full_name": "HANS",
+          "club": "LA HABANA",
+          "tag": "10O",
+          "draw": 2,
+          "group": "",
+          "athlete_db_id": 70,
+          "country": "CUB",
+          "province": "LA HABANA",
+          "municipality": "10O",
+          "original_event_name": "HANS",
+          "identity_method": "atleta_db_id",
+          "master_id": 70,
+          "public_name": "H. PEREZ",
+          "photo": "/fotos_atletas/atleta_0070_hans_perez_felico.png"
+        }
+      ],
+      "podium": {
+        "gold": [],
+        "silver": [],
+        "bronze": []
+      },
+      "bouts": [
+        {
+          "id": 452,
+          "round": 1,
+          "phase": "",
+          "group": "",
+          "status": "pendiente",
+          "red": {
+            "id": 348,
+            "name": "ALAIN ESTEFANO ZAPATA SPECK",
+            "full_name": "ALAIN ESTEFANO ZAPATA SPECK",
+            "club": "LA HABANA",
+            "tag": "CUB",
+            "draw": 1,
+            "group": "",
+            "athlete_db_id": 157,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "",
+            "original_event_name": "ALAIN ESTEFANO ZAPATA SPECK",
+            "identity_method": "atleta_db_id",
+            "master_id": 157,
+            "public_name": "A. ZAPATA",
+            "photo": ""
+          },
+          "blue": {
+            "id": 349,
+            "name": "HANS",
+            "full_name": "HANS",
+            "club": "LA HABANA",
+            "tag": "10O",
+            "draw": 2,
+            "group": "",
+            "athlete_db_id": 70,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "10O",
+            "original_event_name": "HANS",
+            "identity_method": "atleta_db_id",
+            "master_id": 70,
+            "public_name": "H. PEREZ",
+            "photo": "/fotos_atletas/atleta_0070_hans_perez_felico.png"
+          },
+          "winner_id": null,
+          "winner_name": "",
+          "victory_type": "",
+          "red_score": 0,
+          "blue_score": 0,
+          "criterion": "",
+          "winner_master_id": null
+        }
+      ],
+      "group_bouts": [],
+      "playoffs": [],
+      "athlete_count": 2,
+      "bout_count": 1
+    },
+    {
       "id": "rr-98",
       "database_id": 98,
       "system": "round_robin",
@@ -4268,9 +4377,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T14:36:50.296319+00:00",
+  "updated_at": "2026-11-28T14:40:13.450566+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T14:36:49.012004+00:00",
+  "athlete_identity_updated_at": "2026-11-28T14:40:12.817125+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T14:36:50.393074+00:00"
+  "publisher_updated_at": "2026-11-28T14:40:13.501358+00:00"
 }
