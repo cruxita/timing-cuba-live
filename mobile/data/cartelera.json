@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T17:25:32.579533+00:00",
+  "updated_at": "2026-11-28T17:25:55.062825+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
@@ -15,8 +15,8 @@
   "pendientes": 76,
   "live_activo": true,
   "live": {
-    "timer": "01:07",
-    "red_pts": 4,
+    "timer": "00:48",
+    "red_pts": 8,
     "blue_pts": 10,
     "red_badges": "",
     "blue_badges": "",
@@ -26,7 +26,7 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795886731.2559376
+    "updated_at": 1795886753.0299637
   },
   "por_mat": {
     "MAT A": [
@@ -72,8 +72,8 @@
         "orden": 42,
         "public_bout_number": 23,
         "live": {
-          "timer": "01:07",
-          "red_pts": 4,
+          "timer": "00:48",
+          "red_pts": 8,
           "blue_pts": 10,
           "red_badges": "",
           "blue_badges": "",
@@ -83,7 +83,7 @@
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795886731.2559376
+          "updated_at": 1795886753.0299637
         },
         "display_status": "EN COLCHON"
       },
@@ -120,8 +120,8 @@
           "provincia": "LA HABANA",
           "foto": "fotos_atletas/atleta_0075_jose_luis_arias_herdandez.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 774,
-          "descanso_texto": "12:54"
+          "descanso_segundos": 751,
+          "descanso_texto": "12:31"
         },
         "stage": 1,
         "ready": true,
