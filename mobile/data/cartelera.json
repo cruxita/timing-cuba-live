@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T20:23:49.012578+00:00",
+  "updated_at": "2026-11-28T20:24:12.014399+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
@@ -15,7 +15,7 @@
   "pendientes": 35,
   "live_activo": true,
   "live": {
-    "timer": "00:20",
+    "timer": "00:03.43",
     "red_pts": 14,
     "blue_pts": 8,
     "red_badges": "",
@@ -26,7 +26,7 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795897427.5512054
+    "updated_at": 1795897450.4698682
   },
   "por_mat": {
     "MAT A": [
@@ -72,7 +72,7 @@
         "orden": 38,
         "public_bout_number": 19,
         "live": {
-          "timer": "00:20",
+          "timer": "00:03.43",
           "red_pts": 14,
           "blue_pts": 8,
           "red_badges": "",
@@ -83,7 +83,7 @@
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795897427.5512054
+          "updated_at": 1795897450.4698682
         },
         "display_status": "EN COLCHON"
       },
@@ -108,8 +108,8 @@
           "provincia": "SANTIAGO DE CUBA",
           "foto": "fotos_atletas/atleta_0140_anyelo_fabian_bosque_sanchez.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 546,
-          "descanso_texto": "09:06"
+          "descanso_segundos": 523,
+          "descanso_texto": "08:43"
         },
         "blue": {
           "atleta_db_id": 58,
@@ -120,8 +120,8 @@
           "provincia": "LA HABANA",
           "foto": "fotos_atletas/atleta_0058_anthony_aramburu.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 650,
-          "descanso_texto": "10:50"
+          "descanso_segundos": 627,
+          "descanso_texto": "10:27"
         },
         "stage": 2,
         "ready": true,
