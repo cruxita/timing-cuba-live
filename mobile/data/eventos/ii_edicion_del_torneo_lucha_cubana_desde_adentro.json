@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 31,
+    "finished_bouts": 32,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -499,7 +499,7 @@
           "round": 1,
           "phase": "1/4",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10007,
             "name": "JHOSTIN DIAZ PORTU",
@@ -536,13 +536,13 @@
             "public_name": "A. BOSQUE",
             "photo": "/fotos_atletas/atleta_0139_anthony_bosque_sanchez.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 10003,
+          "winner_name": "ANTHONY BOSQUE SANCHEZ",
+          "victory_type": "FALL",
           "red_score": 0,
-          "blue_score": 0,
+          "blue_score": 8,
           "criterion": "MAIN",
-          "winner_master_id": null
+          "winner_master_id": 139
         },
         {
           "id": 7,
@@ -668,7 +668,24 @@
             "public_name": "A. GOVEA",
             "photo": "/fotos_atletas/atleta_0130_abel_govea_gomez.png"
           },
-          "blue": null,
+          "blue": {
+            "id": 10003,
+            "name": "ANTHONY BOSQUE SANCHEZ",
+            "full_name": "ANTHONY BOSQUE SANCHEZ",
+            "club": "SANTIAGO DE CUBA",
+            "tag": "CUB",
+            "draw": 4,
+            "group": "",
+            "athlete_db_id": 139,
+            "country": "CUB",
+            "province": "SANTIAGO DE CUBA",
+            "municipality": "",
+            "original_event_name": "ANTHONY BOSQUE SANCHEZ",
+            "identity_method": "atleta_db_id",
+            "master_id": 139,
+            "public_name": "A. BOSQUE",
+            "photo": "/fotos_atletas/atleta_0139_anthony_bosque_sanchez.png"
+          },
           "winner_id": null,
           "winner_name": "",
           "victory_type": "",
@@ -4632,9 +4649,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T19:51:39.270155+00:00",
+  "updated_at": "2026-11-28T19:52:20.264254+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T19:51:38.577085+00:00",
+  "athlete_identity_updated_at": "2026-11-28T19:52:19.256365+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T19:51:39.316151+00:00"
+  "publisher_updated_at": "2026-11-28T19:52:20.326304+00:00"
 }
