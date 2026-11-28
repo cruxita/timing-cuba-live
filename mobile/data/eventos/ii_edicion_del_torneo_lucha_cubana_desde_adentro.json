@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 60,
+    "finished_bouts": 61,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -4806,7 +4806,7 @@
           "round": 5,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 344,
             "name": "YULEMA SANCHEZ GUTIERREZ",
@@ -4843,13 +4843,13 @@
             "public_name": "A. ABIGAIL",
             "photo": "/fotos_atletas/atleta_0222_arelis_abigail_duarte_bonnes.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 341,
+          "winner_name": "ARELIS ABIGAIL DUARTE BONNES",
+          "victory_type": "FALL",
           "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "blue_score": 7,
+          "criterion": "DIRECT",
+          "winner_master_id": 222
         },
         {
           "id": 447,
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T23:31:54.155066+00:00",
+  "updated_at": "2026-11-28T23:32:56.037976+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T23:31:53.287166+00:00",
+  "athlete_identity_updated_at": "2026-11-28T23:32:55.223553+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T23:31:54.225740+00:00"
+  "publisher_updated_at": "2026-11-28T23:32:56.098169+00:00"
 }
