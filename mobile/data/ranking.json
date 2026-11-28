@@ -2,14 +2,14 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T23:33:38.519135+00:00",
+  "updated_at": "2026-11-28T23:34:39.884904+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
     "total_atletas": 63,
     "conteos": {
       "Timing": 0,
-      "Round Robin": 28,
+      "Round Robin": 29,
       "Champions": 0,
       "Llaves UWW": 33
     },
@@ -335,6 +335,33 @@
       },
       {
         "posicion": 12,
+        "nombre": "DAICELIN ROJA RODRIGUEZ",
+        "tag": "PINAR DEL RÍO",
+        "club": "PINAR DEL RÍO",
+        "campeon": false,
+        "combates": 4,
+        "victorias": 3,
+        "derrotas": 1,
+        "falls": 2,
+        "techs": 1,
+        "clasif": 15,
+        "pf": 12,
+        "pc": 8,
+        "dif": 4,
+        "estilo": "WW",
+        "peso": "33",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0228_daicelin_roja_rodriguez.png",
+        "tiene_foto": true,
+        "record": "3-1",
+        "points": 15
+      },
+      {
+        "posicion": 13,
         "nombre": "ERIC BRAYAN MESA MONTERREY",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -361,7 +388,7 @@
         "points": 10
       },
       {
-        "posicion": 13,
+        "posicion": 14,
         "nombre": "ANTHONY BOSQUE SANCHEZ",
         "tag": "CUB",
         "club": "",
@@ -388,7 +415,7 @@
         "points": 10
       },
       {
-        "posicion": 14,
+        "posicion": 15,
         "nombre": "BARBARA NAYELI MACEO REYES",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -415,7 +442,7 @@
         "points": 10
       },
       {
-        "posicion": 15,
+        "posicion": 16,
         "nombre": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
         "tag": "PINAR DEL RÍO",
         "club": "PINAR DEL RÍO",
@@ -442,7 +469,7 @@
         "points": 10
       },
       {
-        "posicion": 16,
+        "posicion": 17,
         "nombre": "LEONID JESUS RODRIGUEZ HERNANDEZ",
         "tag": "CUB",
         "club": "",
@@ -464,33 +491,6 @@
         "division_principal": "",
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0142_leonid_jesus_rodriguez_hernandez.png",
-        "tiene_foto": true,
-        "record": "2-1",
-        "points": 10
-      },
-      {
-        "posicion": 17,
-        "nombre": "DAICELIN ROJA RODRIGUEZ",
-        "tag": "PINAR DEL RÍO",
-        "club": "PINAR DEL RÍO",
-        "campeon": false,
-        "combates": 3,
-        "victorias": 2,
-        "derrotas": 1,
-        "falls": 1,
-        "techs": 1,
-        "clasif": 10,
-        "pf": 12,
-        "pc": 8,
-        "dif": 4,
-        "estilo": "WW",
-        "peso": "33",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0228_daicelin_roja_rodriguez.png",
         "tiene_foto": true,
         "record": "2-1",
         "points": 10
@@ -1500,9 +1500,9 @@
         "tag": "MATANZAS",
         "club": "MATANZAS",
         "campeon": false,
-        "combates": 3,
+        "combates": 4,
         "victorias": 0,
-        "derrotas": 3,
+        "derrotas": 4,
         "falls": 0,
         "techs": 0,
         "clasif": 0,
@@ -1518,7 +1518,7 @@
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0207_ariedna_leyva_frometa.png",
         "tiene_foto": true,
-        "record": "0-3",
+        "record": "0-4",
         "points": 0
       },
       {
