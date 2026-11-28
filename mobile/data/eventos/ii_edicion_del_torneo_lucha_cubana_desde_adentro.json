@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 56,
+    "finished_bouts": 57,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -1615,7 +1615,7 @@
           "round": 200,
           "phase": "BRONCE-A",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10015,
             "name": "JOSE LUIS ARIAS HERDANDEZ",
@@ -1652,13 +1652,13 @@
             "public_name": "B. PERES",
             "photo": "/fotos_atletas/atleta_0167_brian_peres_corrales.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 10017,
+          "winner_name": "BRIAN PERES CORRALES",
+          "victory_type": "FALL",
           "red_score": 0,
-          "blue_score": 0,
+          "blue_score": 4,
           "criterion": "BRONCE",
-          "winner_master_id": null
+          "winner_master_id": 167
         },
         {
           "id": 12,
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T22:42:47.417204+00:00",
+  "updated_at": "2026-11-28T22:43:48.796197+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T22:42:46.479844+00:00",
+  "athlete_identity_updated_at": "2026-11-28T22:43:47.969872+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T22:42:47.531662+00:00"
+  "publisher_updated_at": "2026-11-28T22:43:48.849736+00:00"
 }
