@@ -5,18 +5,88 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T17:04:03.565786+00:00",
-  "categoria_actual": "U13/15",
+  "updated_at": "2026-11-28T17:05:03.985461+00:00",
+  "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
     "MAT A"
   ],
   "total_combates": 94,
   "pendientes": 78,
-  "live_activo": false,
-  "live": {},
+  "live_activo": true,
+  "live": {
+    "timer": "04:00",
+    "red_pts": 0,
+    "blue_pts": 0,
+    "red_badges": "",
+    "blue_badges": "",
+    "highlight_win": "",
+    "highlight_adv": "",
+    "highlight_tied": true,
+    "activity_side": "",
+    "activity_left": null,
+    "mode": "fight",
+    "updated_at": 1795885456.61798
+  },
   "por_mat": {
     "MAT A": [
+      {
+        "sistema": "Llaves UWW",
+        "division_key": "ll:39:FS|U11/12|28",
+        "bout_key": "bout:2",
+        "source_key": "Llaves UWW|ll:39:FS|U11/12|28|bout:2",
+        "estilo": "FS",
+        "categoria": "U11/12",
+        "peso": "28",
+        "fase": "QUAL",
+        "source_status": "pendiente",
+        "finalizado": false,
+        "activo": true,
+        "red": {
+          "atleta_db_id": 171,
+          "nombre": "A. PERES",
+          "nombre_descanso": "ALAIN PEREZ PITA",
+          "tag": "PINAR DEL RÍO",
+          "pais": "CUB",
+          "provincia": "PINAR DEL RÍO",
+          "foto": "fotos_atletas/atleta_0171_alain_peres_pita.png",
+          "descanso_en_curso": false,
+          "descanso_segundos": 0,
+          "descanso_texto": ""
+        },
+        "blue": {
+          "atleta_db_id": 225,
+          "nombre": "J. DIAZ",
+          "nombre_descanso": "JHOSTIN DIAZ PORTU",
+          "tag": "CERRO",
+          "pais": "CUB",
+          "provincia": "LA HABANA",
+          "foto": "fotos_atletas/atleta_0225_jhostin_diaz_portu.png",
+          "descanso_en_curso": false,
+          "descanso_segundos": 0,
+          "descanso_texto": ""
+        },
+        "stage": 10,
+        "ready": true,
+        "mat": "MAT A",
+        "orden": 16,
+        "public_bout_number": 33,
+        "live": {
+          "timer": "04:00",
+          "red_pts": 0,
+          "blue_pts": 0,
+          "red_badges": "",
+          "blue_badges": "",
+          "highlight_win": "",
+          "highlight_adv": "",
+          "highlight_tied": true,
+          "activity_side": "",
+          "activity_left": null,
+          "mode": "fight",
+          "updated_at": 1795885456.61798
+        },
+        "display_status": "EN COLCHON"
+      },
       {
         "sistema": "Llaves UWW",
         "division_key": "ll:39:FS|U11/12|28",
@@ -50,8 +120,8 @@
           "provincia": "CAMAGÜEY",
           "foto": "fotos_atletas/atleta_0216_leduar_gonzalez_herrera.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 1192,
-          "descanso_texto": "19:52"
+          "descanso_segundos": 1132,
+          "descanso_texto": "18:52"
         },
         "stage": 1,
         "ready": true,
@@ -230,49 +300,6 @@
         "mat": "MAT A",
         "orden": 21,
         "public_bout_number": 48,
-        "display_status": "EN ESPERA"
-      },
-      {
-        "sistema": "Nórdico UWW",
-        "division_key": "nu:21",
-        "bout_key": "group:147",
-        "source_key": "Nórdico UWW|nu:21|group:147",
-        "estilo": "WW",
-        "categoria": "U11/12",
-        "peso": "31",
-        "fase": "Grupo A · Ronda 2",
-        "source_status": "pendiente",
-        "finalizado": false,
-        "activo": false,
-        "red": {
-          "atleta_db_id": 147,
-          "nombre": "D. CASTILLO",
-          "nombre_descanso": "DIANELIS CASTILLO ALVAREZ",
-          "tag": "SANTIAGO DE CUBA",
-          "pais": "CUB",
-          "provincia": "SANTIAGO DE CUBA",
-          "foto": "fotos_atletas/atleta_0147_dianelis_castillo_alvarez.png",
-          "descanso_en_curso": false,
-          "descanso_segundos": 0,
-          "descanso_texto": ""
-        },
-        "blue": {
-          "atleta_db_id": 163,
-          "nombre": "S. ALONZO",
-          "nombre_descanso": "SABRINA ALONZO HERNANDEZ",
-          "tag": "PINAR DEL RÍO",
-          "pais": "CUB",
-          "provincia": "PINAR DEL RÍO",
-          "foto": "fotos_atletas/atleta_0163_sabrina_alonzo_hernandez.png",
-          "descanso_en_curso": false,
-          "descanso_segundos": 0,
-          "descanso_texto": ""
-        },
-        "stage": 12,
-        "ready": true,
-        "mat": "MAT A",
-        "orden": 28,
-        "public_bout_number": 75,
         "display_status": "EN ESPERA"
       }
     ]
