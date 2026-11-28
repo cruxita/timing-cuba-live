@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 40,
+    "finished_bouts": 41,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -4221,7 +4221,7 @@
           "round": 3,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 340,
             "name": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
@@ -4258,13 +4258,13 @@
             "public_name": "A. LEYVA",
             "photo": "/fotos_atletas/atleta_0207_ariedna_leyva_frometa.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 340,
+          "winner_name": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
+          "victory_type": "FALL",
+          "red_score": 4,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "DIRECT",
+          "winner_master_id": 165
         },
         {
           "id": 443,
@@ -4751,9 +4751,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T20:41:41.685684+00:00",
+  "updated_at": "2026-11-28T20:43:42.991736+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T20:41:40.980438+00:00",
+  "athlete_identity_updated_at": "2026-11-28T20:43:41.856364+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T20:41:41.739573+00:00"
+  "publisher_updated_at": "2026-11-28T20:43:43.052857+00:00"
 }
