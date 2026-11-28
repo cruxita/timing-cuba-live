@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T22:54:25.551564+00:00",
+  "updated_at": "2026-11-28T22:55:26.605285+00:00",
   "categoria_actual": "U13/15",
   "estilo_actual": "FS",
   "mats": [
@@ -235,8 +235,8 @@
       {
         "sistema": "Nórdico UWW",
         "division_key": "nu:21",
-        "bout_key": "playoff:27",
-        "source_key": "Nórdico UWW|nu:21|playoff:27",
+        "bout_key": "playoff:33",
+        "source_key": "Nórdico UWW|nu:21|playoff:33",
         "estilo": "WW",
         "categoria": "U11/12",
         "peso": "31",
@@ -257,13 +257,13 @@
           "descanso_texto": ""
         },
         "blue": {
-          "atleta_db_id": 224,
-          "nombre": "J. MORAZEN",
-          "nombre_descanso": "JEYDI DE LA CARIDAD MORAZEN",
-          "tag": "COTORRO",
-          "pais": "CUB",
-          "provincia": "LA HABANA",
-          "foto": "fotos_atletas/atleta_0224_jeydi_de_la_caidad_morazen.png",
+          "atleta_db_id": null,
+          "nombre": "D. SOUBLET",
+          "nombre_descanso": "D. SOUBLET",
+          "tag": "MATANZAS",
+          "pais": "",
+          "provincia": "",
+          "foto": "",
           "descanso_en_curso": false,
           "descanso_segundos": 0,
           "descanso_texto": ""
@@ -272,7 +272,7 @@
         "ready": true,
         "mat": "MAT A",
         "orden": 36,
-        "public_bout_number": 97,
+        "public_bout_number": 109,
         "display_status": "EN ESPERA"
       }
     ]
