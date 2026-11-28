@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 9,
+    "finished_bouts": 10,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -299,7 +299,7 @@
           "round": 0,
           "phase": "QUAL",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10006,
             "name": "ALAIN PEREZ PITA",
@@ -336,13 +336,13 @@
             "public_name": "J. DIAZ",
             "photo": "/fotos_atletas/atleta_0225_jhostin_diaz_portu.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10007,
+          "winner_name": "JHOSTIN DIAZ PORTU",
+          "victory_type": "PTS",
+          "red_score": 4,
+          "blue_score": 9,
           "criterion": "QUAL",
-          "winner_master_id": null
+          "winner_master_id": 225
         },
         {
           "id": 3,
@@ -500,7 +500,24 @@
           "phase": "1/4",
           "group": "",
           "status": "pendiente",
-          "red": null,
+          "red": {
+            "id": 10007,
+            "name": "JHOSTIN DIAZ PORTU",
+            "full_name": "JHOSTIN DIAZ PORTU",
+            "club": "LA HABANA",
+            "tag": "CERRO",
+            "draw": 8,
+            "group": "",
+            "athlete_db_id": 225,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "CERRO",
+            "original_event_name": "JHOSTIN DIAZ PORTU",
+            "identity_method": "atleta_db_id",
+            "master_id": 225,
+            "public_name": "J. DIAZ",
+            "photo": "/fotos_atletas/atleta_0225_jhostin_diaz_portu.png"
+          },
           "blue": {
             "id": 10003,
             "name": "ANTHONY BOSQUE SANCHEZ",
@@ -4394,9 +4411,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T17:11:29.671632+00:00",
+  "updated_at": "2026-11-28T17:12:30.495034+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T17:11:29.029992+00:00",
+  "athlete_identity_updated_at": "2026-11-28T17:12:29.816629+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T17:11:29.717684+00:00"
+  "publisher_updated_at": "2026-11-28T17:12:30.540926+00:00"
 }
