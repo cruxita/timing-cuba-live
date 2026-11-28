@@ -3,7 +3,7 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-11-28T20:48:48.903876+00:00",
+  "updated_at": "2026-11-28T22:04:30.046136+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
@@ -118,63 +118,63 @@
       "equipos": [
         {
           "lugar": 1,
-          "equipo_key": "SANTIAGO DE CUBA",
-          "equipo": "SANTIAGO DE CUBA",
-          "puntos_combate": 107,
+          "equipo_key": "LA HABANA",
+          "equipo": "LA HABANA",
+          "puntos_combate": 133,
           "puntos_uww_posicion": 0,
           "puntos_infantil_posicion": 0,
-          "total_uww": 107,
-          "total_infantil": 107,
+          "total_uww": 133,
+          "total_infantil": 133,
           "oro": 0,
           "plata": 0,
           "bronce": 0,
-          "ganados": 22,
-          "perdidos": 9
+          "ganados": 31,
+          "perdidos": 23
         },
         {
           "lugar": 2,
-          "equipo_key": "LA HABANA",
-          "equipo": "LA HABANA",
-          "puntos_combate": 94,
+          "equipo_key": "SANTIAGO DE CUBA",
+          "equipo": "SANTIAGO DE CUBA",
+          "puntos_combate": 132,
           "puntos_uww_posicion": 0,
           "puntos_infantil_posicion": 0,
-          "total_uww": 94,
-          "total_infantil": 94,
+          "total_uww": 132,
+          "total_infantil": 132,
           "oro": 0,
           "plata": 0,
           "bronce": 0,
-          "ganados": 22,
-          "perdidos": 18
+          "ganados": 27,
+          "perdidos": 12
         },
         {
           "lugar": 3,
-          "equipo_key": "MATANZAS",
-          "equipo": "MATANZAS",
-          "puntos_combate": 51,
+          "equipo_key": "PINAR DEL RIO",
+          "equipo": "PINAR DEL RÍO",
+          "puntos_combate": 57,
           "puntos_uww_posicion": 0,
           "puntos_infantil_posicion": 0,
-          "total_uww": 51,
-          "total_infantil": 51,
+          "total_uww": 57,
+          "total_infantil": 57,
+          "oro": 0,
+          "plata": 0,
+          "bronce": 0,
+          "ganados": 12,
+          "perdidos": 17
+        },
+        {
+          "lugar": 4,
+          "equipo_key": "MATANZAS",
+          "equipo": "MATANZAS",
+          "puntos_combate": 52,
+          "puntos_uww_posicion": 0,
+          "puntos_infantil_posicion": 0,
+          "total_uww": 52,
+          "total_infantil": 52,
           "oro": 0,
           "plata": 0,
           "bronce": 0,
           "ganados": 11,
-          "perdidos": 25
-        },
-        {
-          "lugar": 4,
-          "equipo_key": "PINAR DEL RIO",
-          "equipo": "PINAR DEL RÍO",
-          "puntos_combate": 47,
-          "puntos_uww_posicion": 0,
-          "puntos_infantil_posicion": 0,
-          "total_uww": 47,
-          "total_infantil": 47,
-          "oro": 0,
-          "plata": 0,
-          "bronce": 0,
-          "ganados": 10,
-          "perdidos": 13
+          "perdidos": 27
         },
         {
           "lugar": 5,
@@ -189,7 +189,7 @@
           "plata": 0,
           "bronce": 0,
           "ganados": 2,
-          "perdidos": 3
+          "perdidos": 4
         },
         {
           "lugar": 6,
@@ -204,7 +204,7 @@
           "plata": 0,
           "bronce": 0,
           "ganados": 1,
-          "perdidos": 0
+          "perdidos": 1
         }
       ]
     }
