@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T17:23:30.362313+00:00",
+  "updated_at": "2026-11-28T17:24:12.614850+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
@@ -15,7 +15,7 @@
   "pendientes": 76,
   "live_activo": true,
   "live": {
-    "timer": "02:00",
+    "timer": "01:34",
     "red_pts": 0,
     "blue_pts": 6,
     "red_badges": "",
@@ -26,7 +26,7 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795886582.3629725
+    "updated_at": 1795886651.0488453
   },
   "por_mat": {
     "MAT A": [
@@ -72,7 +72,7 @@
         "orden": 42,
         "public_bout_number": 23,
         "live": {
-          "timer": "02:00",
+          "timer": "01:34",
           "red_pts": 0,
           "blue_pts": 6,
           "red_badges": "",
@@ -83,7 +83,7 @@
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795886582.3629725
+          "updated_at": 1795886651.0488453
         },
         "display_status": "EN COLCHON"
       },
@@ -120,8 +120,8 @@
           "provincia": "LA HABANA",
           "foto": "fotos_atletas/atleta_0075_jose_luis_arias_herdandez.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 897,
-          "descanso_texto": "14:57"
+          "descanso_segundos": 854,
+          "descanso_texto": "14:14"
         },
         "stage": 1,
         "ready": true,
@@ -291,9 +291,9 @@
           "pais": "CUB",
           "provincia": "CAMAGÜEY",
           "foto": "fotos_atletas/atleta_0216_leduar_gonzalez_herrera.png",
-          "descanso_en_curso": true,
-          "descanso_segundos": 25,
-          "descanso_texto": "00:25"
+          "descanso_en_curso": false,
+          "descanso_segundos": 0,
+          "descanso_texto": ""
         },
         "stage": 1,
         "ready": true,
