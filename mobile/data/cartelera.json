@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T23:22:08.962301+00:00",
+  "updated_at": "2026-11-28T23:22:30.623640+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "WW",
   "mats": [
@@ -15,7 +15,7 @@
   "pendientes": 17,
   "live_activo": true,
   "live": {
-    "timer": "02:57",
+    "timer": "02:37",
     "red_pts": 2,
     "blue_pts": 0,
     "red_badges": "",
@@ -26,7 +26,7 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795908128.278109
+    "updated_at": 1795908149.9362516
   },
   "por_mat": {
     "MAT A": [
@@ -72,7 +72,7 @@
         "orden": 38,
         "public_bout_number": 115,
         "live": {
-          "timer": "02:57",
+          "timer": "02:37",
           "red_pts": 2,
           "blue_pts": 0,
           "red_badges": "",
@@ -83,7 +83,7 @@
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795908128.278109
+          "updated_at": 1795908149.9362516
         },
         "display_status": "EN COLCHON"
       },
@@ -108,8 +108,8 @@
           "provincia": "",
           "foto": "",
           "descanso_en_curso": true,
-          "descanso_segundos": 103,
-          "descanso_texto": "01:43"
+          "descanso_segundos": 81,
+          "descanso_texto": "01:21"
         },
         "blue": {
           "atleta_db_id": 204,
