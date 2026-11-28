@@ -3,7 +3,7 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-11-28T22:41:22.446884+00:00",
+  "updated_at": "2026-11-28T22:42:04.208067+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
@@ -120,15 +120,15 @@
           "lugar": 1,
           "equipo_key": "LA HABANA",
           "equipo": "LA HABANA",
-          "puntos_combate": 151,
+          "puntos_combate": 156,
           "puntos_uww_posicion": 0,
           "puntos_infantil_posicion": 0,
-          "total_uww": 151,
-          "total_infantil": 151,
+          "total_uww": 156,
+          "total_infantil": 156,
           "oro": 0,
           "plata": 0,
           "bronce": 0,
-          "ganados": 35,
+          "ganados": 36,
           "perdidos": 26
         },
         {
@@ -159,7 +159,7 @@
           "plata": 0,
           "bronce": 0,
           "ganados": 12,
-          "perdidos": 19
+          "perdidos": 20
         },
         {
           "lugar": 4,
