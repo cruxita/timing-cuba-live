@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 59,
+    "finished_bouts": 60,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -2413,7 +2413,7 @@
           "round": 200,
           "phase": "BRONCE-B",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10031,
             "name": "ALEXANDER CASTRO QUINTANA",
@@ -2450,13 +2450,13 @@
             "public_name": "L. RODRIGUEZ",
             "photo": "/fotos_atletas/atleta_0142_leonid_jesus_rodriguez_hernandez.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 10025,
+          "winner_name": "LEONID JESUS RODRIGUEZ HERNANDEZ",
+          "victory_type": "TECH",
           "red_score": 0,
-          "blue_score": 0,
+          "blue_score": 10,
           "criterion": "BRONCE",
-          "winner_master_id": null
+          "winner_master_id": 142
         }
       ],
       "group_bouts": [],
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T23:12:01.981677+00:00",
+  "updated_at": "2026-11-28T23:13:02.551758+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T23:12:01.157837+00:00",
+  "athlete_identity_updated_at": "2026-11-28T23:13:01.910322+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T23:12:02.049608+00:00"
+  "publisher_updated_at": "2026-11-28T23:13:02.593189+00:00"
 }
