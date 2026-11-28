@@ -5,17 +5,17 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T22:25:52.851050+00:00",
+  "updated_at": "2026-11-28T22:27:11.500779+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
     "MAT A"
   ],
   "total_combates": 102,
-  "pendientes": 18,
+  "pendientes": 17,
   "live_activo": true,
   "live": {
-    "timer": "03:36",
+    "timer": "03:53",
     "red_pts": 0,
     "blue_pts": 0,
     "red_badges": "",
@@ -26,42 +26,42 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795904751.3159602
+    "updated_at": 1795904830.214536
   },
   "por_mat": {
     "MAT A": [
       {
         "sistema": "Llaves UWW",
         "division_key": "ll:39:FS|U11/12|28",
-        "bout_key": "bout:12",
-        "source_key": "Llaves UWW|ll:39:FS|U11/12|28|bout:12",
+        "bout_key": "bout:13",
+        "source_key": "Llaves UWW|ll:39:FS|U11/12|28|bout:13",
         "estilo": "FS",
         "categoria": "U11/12",
         "peso": "28",
-        "fase": "BRONCE-A",
+        "fase": "BRONCE-B",
         "source_status": "pendiente",
         "finalizado": false,
         "activo": true,
         "red": {
-          "atleta_db_id": 225,
-          "nombre": "J. DIAZ",
-          "nombre_descanso": "JHOSTIN DIAZ PORTU",
-          "tag": "CERRO",
+          "atleta_db_id": 200,
+          "nombre": "Y. RODRIGUEZ",
+          "nombre_descanso": "YORDAN RODRIGUEZ TURRO",
+          "tag": "MATANZAS",
           "pais": "CUB",
-          "provincia": "LA HABANA",
-          "foto": "fotos_atletas/atleta_0225_jhostin_diaz_portu.png",
+          "provincia": "MATANZAS",
+          "foto": "fotos_atletas/atleta_0200_yordan_rodriguez_turro.png",
           "descanso_en_curso": false,
           "descanso_segundos": 0,
           "descanso_texto": ""
         },
         "blue": {
-          "atleta_db_id": 130,
-          "nombre": "A. GOVEA",
-          "nombre_descanso": "ABEL GOVEA GOMEZ",
-          "tag": "STGO",
+          "atleta_db_id": 59,
+          "nombre": "M. KIM",
+          "nombre_descanso": "MICHAEL KIM LOPEZ",
+          "tag": "CH",
           "pais": "CUB",
-          "provincia": "SANTIAGO DE CUBA",
-          "foto": "fotos_atletas/atleta_0130_abel_govea_gomez.png",
+          "provincia": "LA HABANA",
+          "foto": "fotos_atletas/atleta_0059_michael_kim_lopez.png",
           "descanso_en_curso": false,
           "descanso_segundos": 0,
           "descanso_texto": ""
@@ -69,10 +69,10 @@
         "stage": 200,
         "ready": true,
         "mat": "MAT A",
-        "orden": 19,
-        "public_bout_number": 101,
+        "orden": 20,
+        "public_bout_number": 102,
         "live": {
-          "timer": "03:36",
+          "timer": "03:53",
           "red_pts": 0,
           "blue_pts": 0,
           "red_badges": "",
@@ -83,7 +83,7 @@
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795904751.3159602
+          "updated_at": 1795904830.214536
         },
         "display_status": "EN COLCHON"
       },
