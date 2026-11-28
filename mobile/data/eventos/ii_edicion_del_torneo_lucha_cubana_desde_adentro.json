@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 13,
+    "finished_bouts": 14,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -1508,7 +1508,7 @@
           "round": 0,
           "phase": "QUAL",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10031,
             "name": "ALEXANDER CASTRO QUINTANA",
@@ -1545,13 +1545,13 @@
             "public_name": "A. PEREZ",
             "photo": "/fotos_atletas/atleta_0178_amaury_perez_pita.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10031,
+          "winner_name": "ALEXANDER CASTRO QUINTANA",
+          "victory_type": "TECH",
+          "red_score": 12,
+          "blue_score": 2,
           "criterion": "QUAL",
-          "winner_master_id": null
+          "winner_master_id": 175
         },
         {
           "id": 3,
@@ -1709,7 +1709,24 @@
           "phase": "1/4",
           "group": "",
           "status": "pendiente",
-          "red": null,
+          "red": {
+            "id": 10031,
+            "name": "ALEXANDER CASTRO QUINTANA",
+            "full_name": "ALEXANDER CASTRO QUINTANA",
+            "club": "PINAR DEL RÍO",
+            "tag": "PINAR DEL RÍO",
+            "draw": 9,
+            "group": "",
+            "athlete_db_id": 175,
+            "country": "CUB",
+            "province": "PINAR DEL RÍO",
+            "municipality": "PINAR DEL RÍO",
+            "original_event_name": "ALEXANDER CASTRO QUINTANA",
+            "identity_method": "atleta_db_id",
+            "master_id": 175,
+            "public_name": "A. CASTRO",
+            "photo": "/fotos_atletas/atleta_0175_alexander_castro_quintana.png"
+          },
           "blue": {
             "id": 10024,
             "name": "ABRAHEM ARROYO CRUZ",
@@ -4462,9 +4479,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T17:40:07.660734+00:00",
+  "updated_at": "2026-11-28T17:41:08.867232+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T17:40:07.033737+00:00",
+  "athlete_identity_updated_at": "2026-11-28T17:41:08.159417+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T17:40:07.709856+00:00"
+  "publisher_updated_at": "2026-11-28T17:41:08.913073+00:00"
 }
