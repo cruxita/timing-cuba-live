@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 20,
+    "finished_bouts": 21,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -4326,7 +4326,7 @@
           "round": 1,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 345,
             "name": "PAOLA DE LA CARIDAD MARTINEZ MARTINEZ",
@@ -4363,13 +4363,13 @@
             "public_name": "E. PARIS",
             "photo": ""
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 345,
+          "winner_name": "PAOLA DE LA CARIDAD MARTINEZ MARTINEZ",
+          "victory_type": "FALL",
+          "red_score": 4,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "DIRECT",
+          "winner_master_id": 133
         },
         {
           "id": 449,
@@ -4479,9 +4479,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T18:59:56.967696+00:00",
+  "updated_at": "2026-11-28T19:00:19.232537+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T18:59:56.348187+00:00",
+  "athlete_identity_updated_at": "2026-11-28T19:00:18.222101+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T18:59:57.006506+00:00"
+  "publisher_updated_at": "2026-11-28T19:00:19.286011+00:00"
 }
