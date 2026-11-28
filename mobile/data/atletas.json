@@ -2804,8 +2804,23 @@
       "club": "",
       "tag": "SANTIAGO DE CUBA",
       "photo": "/fotos_atletas/atleta_0233_daniel.png"
+    },
+    {
+      "id": 234,
+      "full_name": "DEYLIANIS SOUBLET FERMIN",
+      "public_name": "D. SOUBLET",
+      "sex": "F",
+      "age_group": "U11/12",
+      "weight": "31",
+      "style": "WW",
+      "country": "CUB",
+      "province": "MATANZAS",
+      "municipality": "MATANZAS",
+      "club": "",
+      "tag": "MATANZAS",
+      "photo": ""
     }
   ],
-  "count": 187,
-  "updated_at": "2026-11-28T13:20:36.116588+00:00"
+  "count": 188,
+  "updated_at": "2026-11-28T13:21:38.436054+00:00"
 }
