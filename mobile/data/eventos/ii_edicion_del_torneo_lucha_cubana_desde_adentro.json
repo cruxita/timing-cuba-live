@@ -8,8 +8,8 @@
   "summary": {
     "divisions": 17,
     "athlete_registrations": 69,
-    "bouts": 64,
-    "finished_bouts": 43,
+    "bouts": 66,
+    "finished_bouts": 53,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -649,7 +649,7 @@
           "round": 2,
           "phase": "1/2",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10000,
             "name": "ABEL GOVEA GOMEZ",
@@ -686,20 +686,20 @@
             "public_name": "A. BOSQUE",
             "photo": "/fotos_atletas/atleta_0139_anthony_bosque_sanchez.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 10003,
+          "winner_name": "ANTHONY BOSQUE SANCHEZ",
+          "victory_type": "FALL",
           "red_score": 0,
-          "blue_score": 0,
+          "blue_score": 4,
           "criterion": "MAIN",
-          "winner_master_id": null
+          "winner_master_id": 139
         },
         {
           "id": 10,
           "round": 2,
           "phase": "1/2",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10002,
             "name": "YURIANDRYS JOSUE LOPEZ MESA",
@@ -736,13 +736,13 @@
             "public_name": "M. KIM",
             "photo": "/fotos_atletas/atleta_0059_michael_kim_lopez.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 10002,
+          "winner_name": "YURIANDRYS JOSUE LOPEZ MESA",
+          "victory_type": "PTS",
+          "red_score": 6,
           "blue_score": 0,
           "criterion": "MAIN",
-          "winner_master_id": null
+          "winner_master_id": 91
         },
         {
           "id": 11,
@@ -750,8 +750,42 @@
           "phase": "FINAL",
           "group": "",
           "status": "pendiente",
-          "red": null,
-          "blue": null,
+          "red": {
+            "id": 10003,
+            "name": "ANTHONY BOSQUE SANCHEZ",
+            "full_name": "ANTHONY BOSQUE SANCHEZ",
+            "club": "SANTIAGO DE CUBA",
+            "tag": "CUB",
+            "draw": 4,
+            "group": "",
+            "athlete_db_id": 139,
+            "country": "CUB",
+            "province": "SANTIAGO DE CUBA",
+            "municipality": "",
+            "original_event_name": "ANTHONY BOSQUE SANCHEZ",
+            "identity_method": "atleta_db_id",
+            "master_id": 139,
+            "public_name": "A. BOSQUE",
+            "photo": "/fotos_atletas/atleta_0139_anthony_bosque_sanchez.png"
+          },
+          "blue": {
+            "id": 10002,
+            "name": "YURIANDRYS JOSUE LOPEZ MESA",
+            "full_name": "YURIANDRYS JOSUE LOPEZ MESA",
+            "club": "LA HABANA",
+            "tag": "10O",
+            "draw": 3,
+            "group": "",
+            "athlete_db_id": 91,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "10O",
+            "original_event_name": "YURIANDRYS JOSUE LOPEZ MESA",
+            "identity_method": "atleta_db_id",
+            "master_id": 91,
+            "public_name": "Y. LOPEZ",
+            "photo": "/fotos_atletas/atleta_0091_yuriandy_josue_lopez_mesa.png"
+          },
           "winner_id": null,
           "winner_name": "",
           "victory_type": "",
@@ -1381,7 +1415,7 @@
           "round": 2,
           "phase": "1/2",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10014,
             "name": "ANYELO FABIAN BOSQUE SANCHEZ",
@@ -1418,13 +1452,13 @@
             "public_name": "A. ARAMBURU",
             "photo": "/fotos_atletas/atleta_0058_anthony_aramburu.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10013,
+          "winner_name": "ANTHONY ARAMBURU",
+          "victory_type": "TECH",
+          "red_score": 2,
+          "blue_score": 12,
           "criterion": "MAIN",
-          "winner_master_id": null
+          "winner_master_id": 58
         },
         {
           "id": 10,
@@ -1450,7 +1484,24 @@
             "public_name": "D. LOPEZ",
             "photo": "/fotos_atletas/atleta_0136_david_lopez_lujo.png"
           },
-          "blue": null,
+          "blue": {
+            "id": 10013,
+            "name": "ANTHONY ARAMBURU",
+            "full_name": "ANTHONY ARAMBURU",
+            "club": "LA HABANA",
+            "tag": "CH",
+            "draw": 2,
+            "group": "",
+            "athlete_db_id": 58,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "CH",
+            "original_event_name": "ANTHONY ARAMBURU",
+            "identity_method": "atleta_db_id",
+            "master_id": 58,
+            "public_name": "A. ARAMBURU",
+            "photo": "/fotos_atletas/atleta_0058_anthony_aramburu.png"
+          },
           "winner_id": null,
           "winner_name": "",
           "victory_type": "",
@@ -1458,12 +1509,112 @@
           "blue_score": 0,
           "criterion": "MAIN",
           "winner_master_id": null
+        },
+        {
+          "id": 11,
+          "round": 200,
+          "phase": "BRONCE-A",
+          "group": "",
+          "status": "pendiente",
+          "red": {
+            "id": 10015,
+            "name": "JOSE LUIS ARIAS HERDANDEZ",
+            "full_name": "JOSE LUIS ARIAS HERDANDEZ",
+            "club": "LA HABANA",
+            "tag": "LA HABANA",
+            "draw": 9,
+            "group": "",
+            "athlete_db_id": 75,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "10O",
+            "original_event_name": "JOSE LUIS ARIAS HERDANDEZ",
+            "identity_method": "atleta_db_id",
+            "master_id": 75,
+            "public_name": "J. ARIAS",
+            "photo": "/fotos_atletas/atleta_0075_jose_luis_arias_herdandez.png"
+          },
+          "blue": {
+            "id": 10017,
+            "name": "BRIAN PERES CORRALES",
+            "full_name": "BRIAN PERES CORRALES",
+            "club": "PINAR DEL RÍO",
+            "tag": "PINAR DEL RÍO",
+            "draw": 11,
+            "group": "",
+            "athlete_db_id": 167,
+            "country": "CUB",
+            "province": "PINAR DEL RÍO",
+            "municipality": "PINAR DEL RÍO",
+            "original_event_name": "BRIAN PERES CORRALES",
+            "identity_method": "atleta_db_id",
+            "master_id": 167,
+            "public_name": "B. PERES",
+            "photo": "/fotos_atletas/atleta_0167_brian_peres_corrales.png"
+          },
+          "winner_id": null,
+          "winner_name": "",
+          "victory_type": "",
+          "red_score": 0,
+          "blue_score": 0,
+          "criterion": "BRONCE",
+          "winner_master_id": null
+        },
+        {
+          "id": 12,
+          "round": 200,
+          "phase": "BRONCE-B",
+          "group": "",
+          "status": "pendiente",
+          "red": {
+            "id": 10022,
+            "name": "YOSUAN MICHEL ARTEAGA HERNANDEZ",
+            "full_name": "YOSUAN MICHEL ARTEAGA HERNANDEZ",
+            "club": "MATANZAS",
+            "tag": "MATANZAS",
+            "draw": 16,
+            "group": "",
+            "athlete_db_id": 209,
+            "country": "CUB",
+            "province": "MATANZAS",
+            "municipality": "MATANZAS",
+            "original_event_name": "YOSUAN MICHEL ARTEAGA HERNANDEZ",
+            "identity_method": "atleta_db_id",
+            "master_id": 209,
+            "public_name": "Y. ARTEAGA",
+            "photo": "/fotos_atletas/atleta_0209_yosuan_michel_arteaga_hernandez.png"
+          },
+          "blue": {
+            "id": 10014,
+            "name": "ANYELO FABIAN BOSQUE SANCHEZ",
+            "full_name": "ANYELO FABIAN BOSQUE SANCHEZ",
+            "club": "SANTIAGO DE CUBA",
+            "tag": "SANTIAGO DE CUBA",
+            "draw": 3,
+            "group": "",
+            "athlete_db_id": 140,
+            "country": "CUB",
+            "province": "SANTIAGO DE CUBA",
+            "municipality": "SANTIAGO DE CUBA",
+            "original_event_name": "ANYELO FABIAN BOSQUE SANCHEZ",
+            "identity_method": "atleta_db_id",
+            "master_id": 140,
+            "public_name": "A. BOSQUE",
+            "photo": "/fotos_atletas/atleta_0140_anyelo_fabian_bosque_sanchez.png"
+          },
+          "winner_id": null,
+          "winner_name": "",
+          "victory_type": "",
+          "red_score": 0,
+          "blue_score": 0,
+          "criterion": "BRONCE",
+          "winner_master_id": null
         }
       ],
       "group_bouts": [],
       "playoffs": [],
       "athlete_count": 11,
-      "bout_count": 10
+      "bout_count": 12
     },
     {
       "id": "ll-39-35",
@@ -1912,7 +2063,7 @@
           "round": 1,
           "phase": "1/4",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10031,
             "name": "ALEXANDER CASTRO QUINTANA",
@@ -1949,13 +2100,13 @@
             "public_name": "A. ARROYO",
             "photo": "/fotos_atletas/atleta_0001_abrahem_arroyo_cruz.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 10024,
+          "winner_name": "ABRAHEM ARROYO CRUZ",
+          "victory_type": "FALL",
           "red_score": 0,
-          "blue_score": 0,
+          "blue_score": 4,
           "criterion": "MAIN",
-          "winner_master_id": null
+          "winner_master_id": 1
         },
         {
           "id": 7,
@@ -2031,7 +2182,24 @@
             "public_name": "L. RODRIGUEZ",
             "photo": "/fotos_atletas/atleta_0142_leonid_jesus_rodriguez_hernandez.png"
           },
-          "blue": null,
+          "blue": {
+            "id": 10024,
+            "name": "ABRAHEM ARROYO CRUZ",
+            "full_name": "ABRAHEM ARROYO CRUZ",
+            "club": "LA HABANA",
+            "tag": "CH",
+            "draw": 2,
+            "group": "",
+            "athlete_db_id": 1,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "CH",
+            "original_event_name": "ABRAHEM ARROYO CRUZ",
+            "identity_method": "atleta_db_id",
+            "master_id": 1,
+            "public_name": "A. ARROYO",
+            "photo": "/fotos_atletas/atleta_0001_abrahem_arroyo_cruz.png"
+          },
           "winner_id": null,
           "winner_name": "",
           "victory_type": "",
@@ -2432,7 +2600,7 @@
           "round": 2,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 323,
             "name": "YEFREE R. PRIOR CARMENATE",
@@ -2469,13 +2637,13 @@
             "public_name": "N. TAMARIT",
             "photo": "/fotos_atletas/atleta_0078_neymar_andres_tamarit_gonzalez.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 323,
+          "winner_name": "YEFREE R. PRIOR CARMENATE",
+          "victory_type": "TECH",
+          "red_score": 10,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "PTS",
+          "winner_master_id": 144
         },
         {
           "id": 427,
@@ -2591,7 +2759,7 @@
           "round": 1,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 326,
             "name": "YAN CARLOS CORREA DOMINGUEZ",
@@ -2628,13 +2796,13 @@
             "public_name": "M. MACHADO",
             "photo": "/fotos_atletas/atleta_0067_maykol_machado_zuniga.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 326,
+          "winner_name": "YAN CARLOS CORREA DOMINGUEZ",
+          "victory_type": "FALL",
+          "red_score": 10,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "DIRECT",
+          "winner_master_id": 131
         }
       ],
       "group_bouts": [],
@@ -2700,7 +2868,7 @@
           "round": 1,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 328,
             "name": "ANDERSON OLIVA RAMIREZ",
@@ -2737,13 +2905,13 @@
             "public_name": "A. VERANES",
             "photo": "/fotos_atletas/atleta_0149_angelo_veranes_kasese.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 328,
+          "winner_name": "ANDERSON OLIVA RAMIREZ",
+          "victory_type": "TECH",
+          "red_score": 10,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "PTS",
+          "winner_master_id": 176
         }
       ],
       "group_bouts": [],
@@ -4321,7 +4489,7 @@
           "round": 4,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 340,
             "name": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
@@ -4358,20 +4526,20 @@
             "public_name": "Y. SANCHEZ",
             "photo": "/fotos_atletas/atleta_0215_yulema_sanchez_gutierrez.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "winner_id": 340,
+          "winner_name": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
+          "victory_type": "FALL",
+          "red_score": 4,
+          "blue_score": 4,
+          "criterion": "DIRECT",
+          "winner_master_id": 165
         },
         {
           "id": 445,
           "round": 4,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 342,
             "name": "DAICELIN ROJA RODRIGUEZ",
@@ -4408,13 +4576,13 @@
             "public_name": "A. ABIGAIL",
             "photo": "/fotos_atletas/atleta_0222_arelis_abigail_duarte_bonnes.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "winner_id": 341,
+          "winner_name": "ARELIS ABIGAIL DUARTE BONNES",
+          "victory_type": "PTS",
+          "red_score": 2,
+          "blue_score": 8,
+          "criterion": "PTS",
+          "winner_master_id": 222
         },
         {
           "id": 446,
@@ -4698,7 +4866,7 @@
           "round": 3,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 347,
             "name": "NAHIA C. AGRAMONTE MARTINEZ",
@@ -4735,13 +4903,13 @@
             "public_name": "E. PARIS",
             "photo": ""
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 346,
+          "winner_name": "EIMY EMILY PARIS HERNANDEZ",
+          "victory_type": "FALL",
           "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "blue_score": 8,
+          "criterion": "DIRECT",
+          "winner_master_id": 235
         }
       ],
       "group_bouts": [],
@@ -4751,9 +4919,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T20:48:49.330903+00:00",
+  "updated_at": "2026-11-28T22:06:16.324868+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T20:48:48.131418+00:00",
+  "athlete_identity_updated_at": "2026-11-28T22:06:15.590080+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T20:48:49.432600+00:00"
+  "publisher_updated_at": "2026-11-28T22:06:16.369796+00:00"
 }
