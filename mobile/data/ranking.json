@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T22:23:44.470792+00:00",
+  "updated_at": "2026-11-28T22:24:06.198683+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
@@ -11,7 +11,7 @@
       "Timing": 0,
       "Round Robin": 27,
       "Champions": 0,
-      "Llaves UWW": 26
+      "Llaves UWW": 27
     },
     "ranking": [
       {
@@ -524,6 +524,33 @@
       },
       {
         "posicion": 19,
+        "nombre": "ABRAHEM ARROYO CRUZ",
+        "tag": "CH",
+        "club": "",
+        "campeon": false,
+        "combates": 2,
+        "victorias": 2,
+        "derrotas": 0,
+        "falls": 1,
+        "techs": 0,
+        "clasif": 8,
+        "pf": 6,
+        "pc": 2,
+        "dif": 4,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|35"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0001_abrahem_arroyo_cruz.png",
+        "tiene_foto": true,
+        "record": "2-0",
+        "points": 8
+      },
+      {
+        "posicion": 20,
         "nombre": "MAICOL YORDAN DESTRADES OLIVA",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -550,7 +577,34 @@
         "points": 8
       },
       {
-        "posicion": 20,
+        "posicion": 21,
+        "nombre": "LEONID JESUS RODRIGUEZ HERNANDEZ",
+        "tag": "CUB",
+        "club": "",
+        "campeon": false,
+        "combates": 2,
+        "victorias": 1,
+        "derrotas": 1,
+        "falls": 1,
+        "techs": 0,
+        "clasif": 6,
+        "pf": 6,
+        "pc": 2,
+        "dif": 4,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|35"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0142_leonid_jesus_rodriguez_hernandez.png",
+        "tiene_foto": true,
+        "record": "1-1",
+        "points": 6
+      },
+      {
+        "posicion": 22,
         "nombre": "YULEMA SANCHEZ GUTIERREZ",
         "tag": "CAMAGÜEY",
         "club": "CAMAGÜEY",
@@ -577,7 +631,7 @@
         "points": 5
       },
       {
-        "posicion": 21,
+        "posicion": 23,
         "nombre": "YORDAN RODRIGUEZ TURRO",
         "tag": "MATANZAS",
         "club": "",
@@ -604,7 +658,7 @@
         "points": 5
       },
       {
-        "posicion": 22,
+        "posicion": 24,
         "nombre": "YOSUAN MICHEL ARTEAGA HERNANDEZ",
         "tag": "MATANZAS",
         "club": "",
@@ -631,7 +685,7 @@
         "points": 5
       },
       {
-        "posicion": 23,
+        "posicion": 25,
         "nombre": "HADE BIRJEN HERNANDEZ SILVEIRA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -655,60 +709,6 @@
         "foto": "/fotos_atletas/atleta_0197_hade_birjen_hernandez_silveira.png",
         "tiene_foto": true,
         "record": "1-2",
-        "points": 5
-      },
-      {
-        "posicion": 24,
-        "nombre": "ABRAHEM ARROYO CRUZ",
-        "tag": "CH",
-        "club": "",
-        "campeon": false,
-        "combates": 1,
-        "victorias": 1,
-        "derrotas": 0,
-        "falls": 1,
-        "techs": 0,
-        "clasif": 5,
-        "pf": 4,
-        "pc": 0,
-        "dif": 4,
-        "estilo": "FS",
-        "peso": "",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|35"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0001_abrahem_arroyo_cruz.png",
-        "tiene_foto": true,
-        "record": "1-0",
-        "points": 5
-      },
-      {
-        "posicion": 25,
-        "nombre": "LEONID JESUS RODRIGUEZ HERNANDEZ",
-        "tag": "CUB",
-        "club": "",
-        "campeon": false,
-        "combates": 1,
-        "victorias": 1,
-        "derrotas": 0,
-        "falls": 1,
-        "techs": 0,
-        "clasif": 5,
-        "pf": 4,
-        "pc": 0,
-        "dif": 4,
-        "estilo": "FS",
-        "peso": "",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|35"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0142_leonid_jesus_rodriguez_hernandez.png",
-        "tiene_foto": true,
-        "record": "1-0",
         "points": 5
       },
       {
