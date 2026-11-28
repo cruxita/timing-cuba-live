@@ -2,20 +2,49 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T15:59:24.959607+00:00",
+  "updated_at": "2026-11-28T16:01:30.026174+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
-    "total_atletas": 14,
+    "total_atletas": 16,
     "conteos": {
       "Timing": 0,
-      "Round Robin": 7,
+      "Round Robin": 8,
       "Champions": 0,
       "Llaves UWW": 0
     },
     "ranking": [
       {
         "posicion": 1,
+        "nombre": "YULEMA SANCHEZ GUTIERREZ",
+        "tag": "CAMAGÜEY",
+        "club": "CAMAGÜEY",
+        "campeon": true,
+        "combates": 1,
+        "victorias": 1,
+        "derrotas": 0,
+        "falls": 1,
+        "techs": 0,
+        "clasif": 5,
+        "pf": 11,
+        "pc": 2,
+        "dif": 9,
+        "estilo": "WW",
+        "peso": "33",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [
+          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
+        ],
+        "foto": "/fotos_atletas/atleta_0215_yulema_sanchez_gutierrez.png",
+        "tiene_foto": true,
+        "record": "1-0",
+        "points": 5
+      },
+      {
+        "posicion": 2,
         "nombre": "BARBARA NAYELI MACEO REYES",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -44,7 +73,7 @@
         "points": 5
       },
       {
-        "posicion": 2,
+        "posicion": 3,
         "nombre": "LESMAILIE",
         "tag": "10O",
         "club": "LA HABANA",
@@ -73,7 +102,7 @@
         "points": 5
       },
       {
-        "posicion": 3,
+        "posicion": 4,
         "nombre": "JEISHON ANTUAN MIRANDA GONZALEZ",
         "tag": "CH",
         "club": "LA HABANA",
@@ -97,35 +126,6 @@
           "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U9/10 32 kg"
         ],
         "foto": "/fotos_atletas/atleta_0050_jeishon_antuan_miranda_gonzalez.png",
-        "tiene_foto": true,
-        "record": "1-0",
-        "points": 4
-      },
-      {
-        "posicion": 4,
-        "nombre": "ARELIS ABIGAIL DUARTE BONNES",
-        "tag": "COTORRO",
-        "club": "LA HABANA",
-        "campeon": true,
-        "combates": 1,
-        "victorias": 1,
-        "derrotas": 0,
-        "falls": 0,
-        "techs": 1,
-        "clasif": 4,
-        "pf": 10,
-        "pc": 0,
-        "dif": 10,
-        "estilo": "WW",
-        "peso": "33",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
-        ],
-        "division_principal": "",
-        "campeon_en": [
-          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
-        ],
-        "foto": "/fotos_atletas/atleta_0222_arelis_abigail_duarte_bonnes.png",
         "tiene_foto": true,
         "record": "1-0",
         "points": 4
@@ -217,6 +217,33 @@
       },
       {
         "posicion": 8,
+        "nombre": "ARELIS ABIGAIL DUARTE BONNES",
+        "tag": "COTORRO",
+        "club": "LA HABANA",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 1,
+        "derrotas": 0,
+        "falls": 0,
+        "techs": 1,
+        "clasif": 4,
+        "pf": 10,
+        "pc": 0,
+        "dif": 10,
+        "estilo": "WW",
+        "peso": "33",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0222_arelis_abigail_duarte_bonnes.png",
+        "tiene_foto": true,
+        "record": "1-0",
+        "points": 4
+      },
+      {
+        "posicion": 9,
         "nombre": "DYLAN ALE GONZALEZ CAUSA",
         "tag": "10O",
         "club": "LA HABANA",
@@ -243,7 +270,7 @@
         "points": 1
       },
       {
-        "posicion": 9,
+        "posicion": 10,
         "nombre": "YESANDER CASTILLO BORRERO",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -270,7 +297,7 @@
         "points": 1
       },
       {
-        "posicion": 10,
+        "posicion": 11,
         "nombre": "FRANK MARTINEZ LABRADA",
         "tag": "CH",
         "club": "LA HABANA",
@@ -297,7 +324,34 @@
         "points": 1
       },
       {
-        "posicion": 11,
+        "posicion": 12,
+        "nombre": "ARIEDNA LEYVA FROMETA",
+        "tag": "MATANZAS",
+        "club": "MATANZAS",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 0,
+        "derrotas": 1,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 0,
+        "pf": 2,
+        "pc": 11,
+        "dif": -9,
+        "estilo": "WW",
+        "peso": "33",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0207_ariedna_leyva_frometa.png",
+        "tiene_foto": true,
+        "record": "0-1",
+        "points": 0
+      },
+      {
+        "posicion": 13,
         "nombre": "YEREN ELIAS COLL",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -324,7 +378,7 @@
         "points": 0
       },
       {
-        "posicion": 12,
+        "posicion": 14,
         "nombre": "MATTEO ORTIZ ARRIETE",
         "tag": "CH",
         "club": "LA HABANA",
@@ -351,7 +405,7 @@
         "points": 0
       },
       {
-        "posicion": 13,
+        "posicion": 15,
         "nombre": "HADE BIRJEN HERNANDEZ SILVEIRA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -378,7 +432,7 @@
         "points": 0
       },
       {
-        "posicion": 14,
+        "posicion": 16,
         "nombre": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
         "tag": "PINAR DEL RÍO",
         "club": "PINAR DEL RÍO",
