@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T22:18:09.945725+00:00",
+  "updated_at": "2026-11-28T22:19:30.766331+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
@@ -15,7 +15,7 @@
   "pendientes": 17,
   "live_activo": true,
   "live": {
-    "timer": "01:43",
+    "timer": "00:28",
     "red_pts": 2,
     "blue_pts": 2,
     "red_badges": "",
@@ -26,7 +26,7 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795904288.9160397
+    "updated_at": 1795904369.3411498
   },
   "por_mat": {
     "MAT A": [
@@ -62,9 +62,9 @@
           "pais": "CUB",
           "provincia": "LA HABANA",
           "foto": "fotos_atletas/atleta_0001_abrahem_arroyo_cruz.png",
-          "descanso_en_curso": true,
-          "descanso_segundos": 42,
-          "descanso_texto": "00:42"
+          "descanso_en_curso": false,
+          "descanso_segundos": 0,
+          "descanso_texto": ""
         },
         "stage": 2,
         "ready": true,
@@ -72,7 +72,7 @@
         "orden": 65,
         "public_bout_number": 11,
         "live": {
-          "timer": "01:43",
+          "timer": "00:28",
           "red_pts": 2,
           "blue_pts": 2,
           "red_badges": "",
@@ -83,7 +83,7 @@
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795904288.9160397
+          "updated_at": 1795904369.3411498
         },
         "display_status": "EN COLCHON"
       },
