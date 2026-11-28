@@ -6,9 +6,9 @@
     "real": true
   },
   "summary": {
-    "divisions": 4,
-    "athlete_registrations": 8,
-    "bouts": 4,
+    "divisions": 5,
+    "athlete_registrations": 10,
+    "bouts": 5,
     "finished_bouts": 0,
     "systems": [
       "round_robin"
@@ -109,6 +109,115 @@
             "master_id": 232,
             "public_name": "A. RODRIGUEZ",
             "photo": ""
+          },
+          "winner_id": null,
+          "winner_name": "",
+          "victory_type": "",
+          "red_score": 0,
+          "blue_score": 0,
+          "criterion": "",
+          "winner_master_id": null
+        }
+      ],
+      "group_bouts": [],
+      "playoffs": [],
+      "athlete_count": 2,
+      "bout_count": 1
+    },
+    {
+      "id": "rr-98",
+      "database_id": 98,
+      "system": "round_robin",
+      "system_label": "Round Robin",
+      "style": "FS",
+      "age_group": "U13/15",
+      "weight": "38",
+      "status": "abierta",
+      "athletes": [
+        {
+          "id": 318,
+          "name": "MATTEO ORTIZ ARRIETE",
+          "full_name": "MATTEO ORTIZ ARRIETE",
+          "club": "LA HABANA",
+          "tag": "CH",
+          "draw": 1,
+          "group": "",
+          "athlete_db_id": 52,
+          "country": "CUB",
+          "province": "LA HABANA",
+          "municipality": "CH",
+          "original_event_name": "MATTEO ORTIZ ARRIETE",
+          "identity_method": "atleta_db_id",
+          "master_id": 52,
+          "public_name": "M. ORTIZ",
+          "photo": "/fotos_atletas/atleta_0052_matteo_ortiz_arriete.png"
+        },
+        {
+          "id": 319,
+          "name": "LESMAILIE",
+          "full_name": "LESMAILIE",
+          "club": "LA HABANA",
+          "tag": "10O",
+          "draw": 2,
+          "group": "",
+          "athlete_db_id": 77,
+          "country": "CUB",
+          "province": "LA HABANA",
+          "municipality": "10O",
+          "original_event_name": "LESMAILIE",
+          "identity_method": "atleta_db_id",
+          "master_id": 77,
+          "public_name": "L. COCA",
+          "photo": "/fotos_atletas/atleta_0077_lesmailie_coca_danger.png"
+        }
+      ],
+      "podium": {
+        "gold": [],
+        "silver": [],
+        "bronze": []
+      },
+      "bouts": [
+        {
+          "id": 421,
+          "round": 1,
+          "phase": "",
+          "group": "",
+          "status": "pendiente",
+          "red": {
+            "id": 318,
+            "name": "MATTEO ORTIZ ARRIETE",
+            "full_name": "MATTEO ORTIZ ARRIETE",
+            "club": "LA HABANA",
+            "tag": "CH",
+            "draw": 1,
+            "group": "",
+            "athlete_db_id": 52,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "CH",
+            "original_event_name": "MATTEO ORTIZ ARRIETE",
+            "identity_method": "atleta_db_id",
+            "master_id": 52,
+            "public_name": "M. ORTIZ",
+            "photo": "/fotos_atletas/atleta_0052_matteo_ortiz_arriete.png"
+          },
+          "blue": {
+            "id": 319,
+            "name": "LESMAILIE",
+            "full_name": "LESMAILIE",
+            "club": "LA HABANA",
+            "tag": "10O",
+            "draw": 2,
+            "group": "",
+            "athlete_db_id": 77,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "10O",
+            "original_event_name": "LESMAILIE",
+            "identity_method": "atleta_db_id",
+            "master_id": 77,
+            "public_name": "L. COCA",
+            "photo": "/fotos_atletas/atleta_0077_lesmailie_coca_danger.png"
           },
           "winner_id": null,
           "winner_name": "",
@@ -453,9 +562,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T12:56:20.142094+00:00",
+  "updated_at": "2026-11-28T13:11:08.377215+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T12:56:16.807276+00:00",
+  "athlete_identity_updated_at": "2026-11-28T13:11:05.306979+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T12:56:20.192402+00:00"
+  "publisher_updated_at": "2026-11-28T13:11:08.551831+00:00"
 }
