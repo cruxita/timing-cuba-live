@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 6,
+    "finished_bouts": 7,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -3647,7 +3647,7 @@
           "round": 1,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 340,
             "name": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
@@ -3684,13 +3684,13 @@
             "public_name": "A. ABIGAIL",
             "photo": "/fotos_atletas/atleta_0222_arelis_abigail_duarte_bonnes.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 341,
+          "winner_name": "ARELIS ABIGAIL DUARTE BONNES",
+          "victory_type": "TECH",
           "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "blue_score": 10,
+          "criterion": "PTS",
+          "winner_master_id": 222
         },
         {
           "id": 439,
@@ -4377,9 +4377,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T15:53:14.467234+00:00",
+  "updated_at": "2026-11-28T15:54:55.845028+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T15:53:13.804115+00:00",
+  "athlete_identity_updated_at": "2026-11-28T15:54:55.086274+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T15:53:14.537573+00:00"
+  "publisher_updated_at": "2026-11-28T15:54:55.931591+00:00"
 }
