@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T15:43:00.840706+00:00",
+  "updated_at": "2026-11-28T15:43:43.235972+00:00",
   "categoria_actual": "U13/15",
   "estilo_actual": "FS",
   "mats": [
@@ -253,8 +253,8 @@
           "provincia": "SANTIAGO DE CUBA",
           "foto": "fotos_atletas/atleta_0148_adnelis_paola_jay_torres.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 550,
-          "descanso_texto": "09:10"
+          "descanso_segundos": 508,
+          "descanso_texto": "08:28"
         },
         "blue": {
           "atleta_db_id": 194,
@@ -265,8 +265,8 @@
           "provincia": "MATANZAS",
           "foto": "fotos_atletas/atleta_0194_barbara_nayeli_maceo_reyes.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 671,
-          "descanso_texto": "11:11"
+          "descanso_segundos": 630,
+          "descanso_texto": "10:30"
         },
         "stage": 2,
         "ready": true,
