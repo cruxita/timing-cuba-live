@@ -2,14 +2,14 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T15:26:06.891413+00:00",
+  "updated_at": "2026-11-28T15:27:06.669795+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
-    "total_atletas": 4,
+    "total_atletas": 6,
     "conteos": {
       "Timing": 0,
-      "Round Robin": 2,
+      "Round Robin": 3,
       "Champions": 0,
       "Llaves UWW": 0
     },
@@ -74,6 +74,35 @@
       },
       {
         "posicion": 3,
+        "nombre": "ANTONI LAZARO RODRIGUEZ GOMEZ",
+        "tag": "10O",
+        "club": "LA HABANA",
+        "campeon": true,
+        "combates": 1,
+        "victorias": 1,
+        "derrotas": 0,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 3,
+        "pf": 6,
+        "pc": 2,
+        "dif": 4,
+        "estilo": "FS",
+        "peso": "35",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U13/15 35 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [
+          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U13/15 35 kg"
+        ],
+        "foto": "",
+        "tiene_foto": false,
+        "record": "1-0",
+        "points": 3
+      },
+      {
+        "posicion": 4,
         "nombre": "DYLAN ALE GONZALEZ CAUSA",
         "tag": "10O",
         "club": "LA HABANA",
@@ -100,7 +129,7 @@
         "points": 1
       },
       {
-        "posicion": 4,
+        "posicion": 5,
         "nombre": "YESANDER CASTILLO BORRERO",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -122,6 +151,33 @@
         "division_principal": "",
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0160_yesander_castillo_borrero.png",
+        "tiene_foto": true,
+        "record": "0-1",
+        "points": 1
+      },
+      {
+        "posicion": 6,
+        "nombre": "FRANK MARTINEZ LABRADA",
+        "tag": "CH",
+        "club": "LA HABANA",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 0,
+        "derrotas": 1,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 1,
+        "pf": 2,
+        "pc": 6,
+        "dif": -4,
+        "estilo": "FS",
+        "peso": "35",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U13/15 35 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0053_frank_martinez_labrada.png",
         "tiene_foto": true,
         "record": "0-1",
         "points": 1
