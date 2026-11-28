@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T23:09:07.561603+00:00",
+  "updated_at": "2026-11-28T23:09:50.100921+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
@@ -11,7 +11,7 @@
       "Timing": 0,
       "Round Robin": 27,
       "Champions": 0,
-      "Llaves UWW": 31
+      "Llaves UWW": 32
     },
     "ranking": [
       {
@@ -335,6 +335,33 @@
       },
       {
         "posicion": 12,
+        "nombre": "ERIC BRAYAN MESA MONTERREY",
+        "tag": "PINAR DEL RÍO",
+        "club": "",
+        "campeon": false,
+        "combates": 3,
+        "victorias": 2,
+        "derrotas": 1,
+        "falls": 2,
+        "techs": 0,
+        "clasif": 10,
+        "pf": 15,
+        "pc": 25,
+        "dif": -10,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|35"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0177_eric_brayan_mesa_monterrey.png",
+        "tiene_foto": true,
+        "record": "2-1",
+        "points": 10
+      },
+      {
+        "posicion": 13,
         "nombre": "ANTHONY BOSQUE SANCHEZ",
         "tag": "CUB",
         "club": "",
@@ -361,7 +388,7 @@
         "points": 10
       },
       {
-        "posicion": 13,
+        "posicion": 14,
         "nombre": "BARBARA NAYELI MACEO REYES",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -388,7 +415,7 @@
         "points": 10
       },
       {
-        "posicion": 14,
+        "posicion": 15,
         "nombre": "MERLIN DE LA CARIDAD CHAMIZO DELGADO",
         "tag": "PINAR DEL RÍO",
         "club": "PINAR DEL RÍO",
@@ -415,7 +442,7 @@
         "points": 10
       },
       {
-        "posicion": 15,
+        "posicion": 16,
         "nombre": "DAICELIN ROJA RODRIGUEZ",
         "tag": "PINAR DEL RÍO",
         "club": "PINAR DEL RÍO",
@@ -442,7 +469,7 @@
         "points": 10
       },
       {
-        "posicion": 16,
+        "posicion": 17,
         "nombre": "ABEL GOVEA GOMEZ",
         "tag": "STGO",
         "club": "",
@@ -469,7 +496,7 @@
         "points": 9
       },
       {
-        "posicion": 17,
+        "posicion": 18,
         "nombre": "ANTHONY ARAMBURU",
         "tag": "CH",
         "club": "",
@@ -496,7 +523,7 @@
         "points": 9
       },
       {
-        "posicion": 18,
+        "posicion": 19,
         "nombre": "BRIAN PERES CORRALES",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -523,7 +550,7 @@
         "points": 9
       },
       {
-        "posicion": 19,
+        "posicion": 20,
         "nombre": "DAVID LOPEZ LUJO",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -550,7 +577,7 @@
         "points": 8
       },
       {
-        "posicion": 20,
+        "posicion": 21,
         "nombre": "YURIANDRYS JOSUE LOPEZ MESA",
         "tag": "10O",
         "club": "",
@@ -577,7 +604,7 @@
         "points": 8
       },
       {
-        "posicion": 21,
+        "posicion": 22,
         "nombre": "ABRAHEM ARROYO CRUZ",
         "tag": "CH",
         "club": "",
@@ -604,7 +631,7 @@
         "points": 8
       },
       {
-        "posicion": 22,
+        "posicion": 23,
         "nombre": "ANYELO FABIAN BOSQUE SANCHEZ",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -631,7 +658,7 @@
         "points": 9
       },
       {
-        "posicion": 23,
+        "posicion": 24,
         "nombre": "MAICOL YORDAN DESTRADES OLIVA",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -658,7 +685,7 @@
         "points": 8
       },
       {
-        "posicion": 24,
+        "posicion": 25,
         "nombre": "MICHAEL KIM LOPEZ",
         "tag": "CH",
         "club": "",
@@ -685,7 +712,7 @@
         "points": 8
       },
       {
-        "posicion": 25,
+        "posicion": 26,
         "nombre": "LEONID JESUS RODRIGUEZ HERNANDEZ",
         "tag": "CUB",
         "club": "",
@@ -712,7 +739,7 @@
         "points": 6
       },
       {
-        "posicion": 26,
+        "posicion": 27,
         "nombre": "YULEMA SANCHEZ GUTIERREZ",
         "tag": "CAMAGÜEY",
         "club": "CAMAGÜEY",
@@ -739,7 +766,7 @@
         "points": 5
       },
       {
-        "posicion": 27,
+        "posicion": 28,
         "nombre": "YORDAN RODRIGUEZ TURRO",
         "tag": "MATANZAS",
         "club": "",
@@ -766,7 +793,7 @@
         "points": 5
       },
       {
-        "posicion": 28,
+        "posicion": 29,
         "nombre": "YOSUAN MICHEL ARTEAGA HERNANDEZ",
         "tag": "MATANZAS",
         "club": "",
@@ -793,7 +820,7 @@
         "points": 5
       },
       {
-        "posicion": 29,
+        "posicion": 30,
         "nombre": "HADE BIRJEN HERNANDEZ SILVEIRA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -820,7 +847,7 @@
         "points": 5
       },
       {
-        "posicion": 30,
+        "posicion": 31,
         "nombre": "PAOLA DE LA CARIDAD MARTINEZ MARTINEZ",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -847,7 +874,7 @@
         "points": 5
       },
       {
-        "posicion": 31,
+        "posicion": 32,
         "nombre": "NAHIA C. AGRAMONTE MARTINEZ",
         "tag": "PROY EL HUESO",
         "club": "LA HABANA",
@@ -869,33 +896,6 @@
         "division_principal": "",
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0190_nahia_c_agramonte_martinez.png",
-        "tiene_foto": true,
-        "record": "1-1",
-        "points": 5
-      },
-      {
-        "posicion": 32,
-        "nombre": "ERIC BRAYAN MESA MONTERREY",
-        "tag": "PINAR DEL RÍO",
-        "club": "",
-        "campeon": false,
-        "combates": 2,
-        "victorias": 1,
-        "derrotas": 1,
-        "falls": 1,
-        "techs": 0,
-        "clasif": 5,
-        "pf": 4,
-        "pc": 11,
-        "dif": -7,
-        "estilo": "FS",
-        "peso": "",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|35"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0177_eric_brayan_mesa_monterrey.png",
         "tiene_foto": true,
         "record": "1-1",
         "points": 5
@@ -987,15 +987,15 @@
         "tag": "PINAR DEL RÍO",
         "club": "",
         "campeon": false,
-        "combates": 2,
+        "combates": 3,
         "victorias": 1,
-        "derrotas": 1,
+        "derrotas": 2,
         "falls": 0,
         "techs": 0,
         "clasif": 3,
-        "pf": 13,
-        "pc": 18,
-        "dif": -5,
+        "pf": 27,
+        "pc": 29,
+        "dif": -2,
         "estilo": "FS",
         "peso": "",
         "divisiones": [
@@ -1005,7 +1005,7 @@
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0170_leo_kezme_machin_frontera.png",
         "tiene_foto": true,
-        "record": "1-1",
+        "record": "1-2",
         "points": 3
       },
       {
