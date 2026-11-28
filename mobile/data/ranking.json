@@ -2,20 +2,49 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T23:31:53.608563+00:00",
+  "updated_at": "2026-11-28T23:32:55.558891+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
     "total_atletas": 63,
     "conteos": {
       "Timing": 0,
-      "Round Robin": 27,
+      "Round Robin": 28,
       "Champions": 0,
       "Llaves UWW": 33
     },
     "ranking": [
       {
         "posicion": 1,
+        "nombre": "ARELIS ABIGAIL DUARTE BONNES",
+        "tag": "COTORRO",
+        "club": "LA HABANA",
+        "campeon": true,
+        "combates": 4,
+        "victorias": 4,
+        "derrotas": 0,
+        "falls": 2,
+        "techs": 1,
+        "clasif": 17,
+        "pf": 31,
+        "pc": 2,
+        "dif": 29,
+        "estilo": "WW",
+        "peso": "33",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [
+          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
+        ],
+        "foto": "/fotos_atletas/atleta_0222_arelis_abigail_duarte_bonnes.png",
+        "tiene_foto": true,
+        "record": "4-0",
+        "points": 17
+      },
+      {
+        "posicion": 2,
         "nombre": "ADNELIS PAOLA JAY TORRES",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -42,35 +71,6 @@
         "tiene_foto": true,
         "record": "3-0",
         "points": 15
-      },
-      {
-        "posicion": 2,
-        "nombre": "ARELIS ABIGAIL DUARTE BONNES",
-        "tag": "COTORRO",
-        "club": "LA HABANA",
-        "campeon": true,
-        "combates": 3,
-        "victorias": 3,
-        "derrotas": 0,
-        "falls": 1,
-        "techs": 1,
-        "clasif": 12,
-        "pf": 24,
-        "pc": 2,
-        "dif": 22,
-        "estilo": "WW",
-        "peso": "33",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
-        ],
-        "division_principal": "",
-        "campeon_en": [
-          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 33 kg"
-        ],
-        "foto": "/fotos_atletas/atleta_0222_arelis_abigail_duarte_bonnes.png",
-        "tiene_foto": true,
-        "record": "3-0",
-        "points": 12
       },
       {
         "posicion": 3,
@@ -744,15 +744,15 @@
         "tag": "CAMAGÜEY",
         "club": "CAMAGÜEY",
         "campeon": false,
-        "combates": 3,
+        "combates": 4,
         "victorias": 1,
-        "derrotas": 2,
+        "derrotas": 3,
         "falls": 1,
         "techs": 0,
         "clasif": 5,
         "pf": 15,
-        "pc": 16,
-        "dif": -1,
+        "pc": 23,
+        "dif": -8,
         "estilo": "WW",
         "peso": "33",
         "divisiones": [
@@ -762,7 +762,7 @@
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0215_yulema_sanchez_gutierrez.png",
         "tiene_foto": true,
-        "record": "1-2",
+        "record": "1-3",
         "points": 5
       },
       {
