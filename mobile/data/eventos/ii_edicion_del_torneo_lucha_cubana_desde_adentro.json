@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 21,
+    "finished_bouts": 22,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -349,7 +349,7 @@
           "round": 0,
           "phase": "QUAL",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10008,
             "name": "YORDAN RODRIGUEZ TURRO",
@@ -386,13 +386,13 @@
             "public_name": "D. PEREZ",
             "photo": ""
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10008,
+          "winner_name": "YORDAN RODRIGUEZ TURRO",
+          "victory_type": "FALL",
+          "red_score": 13,
+          "blue_score": 2,
           "criterion": "QUAL",
-          "winner_master_id": null
+          "winner_master_id": 200
         },
         {
           "id": 4,
@@ -568,7 +568,24 @@
             "public_name": "Y. LOPEZ",
             "photo": "/fotos_atletas/atleta_0091_yuriandy_josue_lopez_mesa.png"
           },
-          "blue": null,
+          "blue": {
+            "id": 10008,
+            "name": "YORDAN RODRIGUEZ TURRO",
+            "full_name": "YORDAN RODRIGUEZ TURRO",
+            "club": "MATANZAS",
+            "tag": "MATANZAS",
+            "draw": 9,
+            "group": "",
+            "athlete_db_id": 200,
+            "country": "CUB",
+            "province": "MATANZAS",
+            "municipality": "MATANZAS",
+            "original_event_name": "YORDAN RODRIGUEZ TURRO",
+            "identity_method": "atleta_db_id",
+            "master_id": 200,
+            "public_name": "Y. RODRIGUEZ",
+            "photo": "/fotos_atletas/atleta_0200_yordan_rodriguez_turro.png"
+          },
           "winner_id": null,
           "winner_name": "",
           "victory_type": "",
@@ -4479,9 +4496,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T19:05:42.596496+00:00",
+  "updated_at": "2026-11-28T19:06:43.489561+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T19:05:41.941353+00:00",
+  "athlete_identity_updated_at": "2026-11-28T19:06:42.831582+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T19:05:42.650697+00:00"
+  "publisher_updated_at": "2026-11-28T19:06:43.534776+00:00"
 }
