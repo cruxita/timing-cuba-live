@@ -3,7 +3,7 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-11-28T22:41:01.094828+00:00",
+  "updated_at": "2026-11-28T22:41:22.446884+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
@@ -118,6 +118,21 @@
       "equipos": [
         {
           "lugar": 1,
+          "equipo_key": "LA HABANA",
+          "equipo": "LA HABANA",
+          "puntos_combate": 151,
+          "puntos_uww_posicion": 0,
+          "puntos_infantil_posicion": 0,
+          "total_uww": 151,
+          "total_infantil": 151,
+          "oro": 0,
+          "plata": 0,
+          "bronce": 0,
+          "ganados": 35,
+          "perdidos": 26
+        },
+        {
+          "lugar": 2,
           "equipo_key": "SANTIAGO DE CUBA",
           "equipo": "SANTIAGO DE CUBA",
           "puntos_combate": 150,
@@ -132,21 +147,6 @@
           "perdidos": 13
         },
         {
-          "lugar": 2,
-          "equipo_key": "LA HABANA",
-          "equipo": "LA HABANA",
-          "puntos_combate": 146,
-          "puntos_uww_posicion": 0,
-          "puntos_infantil_posicion": 0,
-          "total_uww": 146,
-          "total_infantil": 146,
-          "oro": 0,
-          "plata": 0,
-          "bronce": 0,
-          "ganados": 34,
-          "perdidos": 26
-        },
-        {
           "lugar": 3,
           "equipo_key": "PINAR DEL RIO",
           "equipo": "PINAR DEL RÍO",
@@ -159,7 +159,7 @@
           "plata": 0,
           "bronce": 0,
           "ganados": 12,
-          "perdidos": 18
+          "perdidos": 19
         },
         {
           "lugar": 4,
