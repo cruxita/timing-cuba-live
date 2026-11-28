@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 57,
+    "finished_bouts": 58,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -1665,7 +1665,7 @@
           "round": 200,
           "phase": "BRONCE-B",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10022,
             "name": "YOSUAN MICHEL ARTEAGA HERNANDEZ",
@@ -1702,13 +1702,13 @@
             "public_name": "A. BOSQUE",
             "photo": "/fotos_atletas/atleta_0140_anyelo_fabian_bosque_sanchez.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 10014,
+          "winner_name": "ANYELO FABIAN BOSQUE SANCHEZ",
+          "victory_type": "TECH",
           "red_score": 0,
-          "blue_score": 0,
+          "blue_score": 10,
           "criterion": "BRONCE",
-          "winner_master_id": null
+          "winner_master_id": 140
         }
       ],
       "group_bouts": [],
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T22:46:31.205196+00:00",
+  "updated_at": "2026-11-28T22:47:31.427678+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T22:46:30.464276+00:00",
+  "athlete_identity_updated_at": "2026-11-28T22:47:30.380332+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T22:46:31.243380+00:00"
+  "publisher_updated_at": "2026-11-28T22:47:31.494354+00:00"
 }
