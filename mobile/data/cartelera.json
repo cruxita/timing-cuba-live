@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T20:02:53.188738+00:00",
+  "updated_at": "2026-11-28T20:03:16.088467+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "WW",
   "mats": [
@@ -15,7 +15,7 @@
   "pendientes": 39,
   "live_activo": true,
   "live": {
-    "timer": "03:42",
+    "timer": "03:28",
     "red_pts": 8,
     "blue_pts": 0,
     "red_badges": "",
@@ -26,7 +26,7 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795896164.2061794
+    "updated_at": 1795896194.561639
   },
   "por_mat": {
     "MAT A": [
@@ -72,7 +72,7 @@
         "orden": 31,
         "public_bout_number": 78,
         "live": {
-          "timer": "03:42",
+          "timer": "03:28",
           "red_pts": 8,
           "blue_pts": 0,
           "red_badges": "",
@@ -83,7 +83,7 @@
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795896164.2061794
+          "updated_at": 1795896194.561639
         },
         "display_status": "EN COLCHON"
       },
@@ -292,8 +292,8 @@
           "provincia": "SANTIAGO DE CUBA",
           "foto": "fotos_atletas/atleta_0139_anthony_bosque_sanchez.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 562,
-          "descanso_texto": "09:22"
+          "descanso_segundos": 539,
+          "descanso_texto": "08:59"
         },
         "stage": 2,
         "ready": true,
