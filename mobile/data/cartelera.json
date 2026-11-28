@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T20:10:30.435855+00:00",
+  "updated_at": "2026-11-28T20:10:53.788880+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
@@ -292,8 +292,8 @@
           "provincia": "SANTIAGO DE CUBA",
           "foto": "fotos_atletas/atleta_0139_anthony_bosque_sanchez.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 104,
-          "descanso_texto": "01:44"
+          "descanso_segundos": 81,
+          "descanso_texto": "01:21"
         },
         "stage": 2,
         "ready": true,
