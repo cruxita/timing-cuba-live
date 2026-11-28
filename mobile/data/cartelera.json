@@ -5,17 +5,17 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T19:27:02.347552+00:00",
+  "updated_at": "2026-11-28T19:27:44.316652+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
     "MAT A"
   ],
   "total_combates": 94,
-  "pendientes": 52,
+  "pendientes": 51,
   "live_activo": true,
   "live": {
-    "timer": "03:40",
+    "timer": "04:00",
     "red_pts": 0,
     "blue_pts": 0,
     "red_badges": "",
@@ -26,67 +26,10 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795894021.7707825
+    "updated_at": 1795894052.6384747
   },
   "por_mat": {
     "MAT A": [
-      {
-        "sistema": "Llaves UWW",
-        "division_key": "ll:39:FS|U11/12|32",
-        "bout_key": "bout:4",
-        "source_key": "Llaves UWW|ll:39:FS|U11/12|32|bout:4",
-        "estilo": "FS",
-        "categoria": "U11/12",
-        "peso": "32",
-        "fase": "1/4",
-        "source_status": "pendiente",
-        "finalizado": false,
-        "activo": true,
-        "red": {
-          "atleta_db_id": 136,
-          "nombre": "D. LOPEZ",
-          "nombre_descanso": "DAVID LOPEZ LUJO",
-          "tag": "SANTIAGO DE CUBA",
-          "pais": "CUB",
-          "provincia": "SANTIAGO DE CUBA",
-          "foto": "fotos_atletas/atleta_0136_david_lopez_lujo.png",
-          "descanso_en_curso": false,
-          "descanso_segundos": 0,
-          "descanso_texto": ""
-        },
-        "blue": {
-          "atleta_db_id": 75,
-          "nombre": "J. ARIAS",
-          "nombre_descanso": "JOSE LUIS ARIAS HERDANDEZ",
-          "tag": "CUB",
-          "pais": "CUB",
-          "provincia": "LA HABANA",
-          "foto": "fotos_atletas/atleta_0075_jose_luis_arias_herdandez.png",
-          "descanso_en_curso": false,
-          "descanso_segundos": 0,
-          "descanso_texto": ""
-        },
-        "stage": 1,
-        "ready": true,
-        "mat": "MAT A",
-        "orden": 34,
-        "public_bout_number": 15,
-        "live": {
-          "timer": "03:40",
-          "red_pts": 0,
-          "blue_pts": 0,
-          "red_badges": "",
-          "blue_badges": "",
-          "highlight_win": "",
-          "highlight_adv": "",
-          "highlight_tied": true,
-          "activity_side": "",
-          "activity_left": null,
-          "mode": "fight",
-          "updated_at": 1795894021.7707825
-        },
-        "display_status": "EN COLCHON"
-      },
       {
         "sistema": "Llaves UWW",
         "division_key": "ll:39:FS|U11/12|32",
@@ -98,7 +41,7 @@
         "fase": "1/4",
         "source_status": "pendiente",
         "finalizado": false,
-        "activo": false,
+        "activo": true,
         "red": {
           "atleta_db_id": 167,
           "nombre": "B. PERES",
@@ -128,6 +71,63 @@
         "mat": "MAT A",
         "orden": 35,
         "public_bout_number": 16,
+        "live": {
+          "timer": "04:00",
+          "red_pts": 0,
+          "blue_pts": 0,
+          "red_badges": "",
+          "blue_badges": "",
+          "highlight_win": "",
+          "highlight_adv": "",
+          "highlight_tied": true,
+          "activity_side": "",
+          "activity_left": null,
+          "mode": "fight",
+          "updated_at": 1795894052.6384747
+        },
+        "display_status": "EN COLCHON"
+      },
+      {
+        "sistema": "Llaves UWW",
+        "division_key": "ll:39:FS|U11/12|32",
+        "bout_key": "bout:6",
+        "source_key": "Llaves UWW|ll:39:FS|U11/12|32|bout:6",
+        "estilo": "FS",
+        "categoria": "U11/12",
+        "peso": "32",
+        "fase": "1/4",
+        "source_status": "pendiente",
+        "finalizado": false,
+        "activo": false,
+        "red": {
+          "atleta_db_id": 140,
+          "nombre": "A. BOSQUE",
+          "nombre_descanso": "ANYELO FABIAN BOSQUE SANCHEZ",
+          "tag": "SANTIAGO DE CUBA",
+          "pais": "CUB",
+          "provincia": "SANTIAGO DE CUBA",
+          "foto": "fotos_atletas/atleta_0140_anyelo_fabian_bosque_sanchez.png",
+          "descanso_en_curso": false,
+          "descanso_segundos": 0,
+          "descanso_texto": ""
+        },
+        "blue": {
+          "atleta_db_id": 199,
+          "nombre": "J. MATOS",
+          "nombre_descanso": "JHON EDI MATOS JORGE",
+          "tag": "MATANZAS",
+          "pais": "CUB",
+          "provincia": "MATANZAS",
+          "foto": "fotos_atletas/atleta_0199_jhon_edi_matos_jorge.png",
+          "descanso_en_curso": false,
+          "descanso_segundos": 0,
+          "descanso_texto": ""
+        },
+        "stage": 1,
+        "ready": true,
+        "mat": "MAT A",
+        "orden": 36,
+        "public_bout_number": 17,
         "display_status": "SIGUIENTE"
       },
       {
