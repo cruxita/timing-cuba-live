@@ -2,20 +2,49 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T18:02:45.785939+00:00",
+  "updated_at": "2026-11-28T18:03:47.010328+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
     "total_atletas": 32,
     "conteos": {
       "Timing": 0,
-      "Round Robin": 10,
+      "Round Robin": 11,
       "Champions": 0,
       "Llaves UWW": 6
     },
     "ranking": [
       {
         "posicion": 1,
+        "nombre": "ADNELIS PAOLA JAY TORRES",
+        "tag": "SANTIAGO DE CUBA",
+        "club": "SANTIAGO DE CUBA",
+        "campeon": true,
+        "combates": 2,
+        "victorias": 2,
+        "derrotas": 0,
+        "falls": 2,
+        "techs": 0,
+        "clasif": 10,
+        "pf": 6,
+        "pc": 0,
+        "dif": 6,
+        "estilo": "WW",
+        "peso": "28",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 28 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [
+          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 28 kg"
+        ],
+        "foto": "/fotos_atletas/atleta_0148_adnelis_paola_jay_torres.png",
+        "tiene_foto": true,
+        "record": "2-0",
+        "points": 10
+      },
+      {
+        "posicion": 2,
         "nombre": "YULEMA SANCHEZ GUTIERREZ",
         "tag": "CAMAGÜEY",
         "club": "CAMAGÜEY",
@@ -44,7 +73,7 @@
         "points": 5
       },
       {
-        "posicion": 2,
+        "posicion": 3,
         "nombre": "YEFREE R. PRIOR CARMENATE",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -68,35 +97,6 @@
           "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U11/12 46 kg"
         ],
         "foto": "/fotos_atletas/atleta_0144_yefree_r_prior_carmenate.png",
-        "tiene_foto": true,
-        "record": "1-0",
-        "points": 5
-      },
-      {
-        "posicion": 3,
-        "nombre": "BARBARA NAYELI MACEO REYES",
-        "tag": "MATANZAS",
-        "club": "MATANZAS",
-        "campeon": true,
-        "combates": 1,
-        "victorias": 1,
-        "derrotas": 0,
-        "falls": 1,
-        "techs": 0,
-        "clasif": 5,
-        "pf": 6,
-        "pc": 0,
-        "dif": 6,
-        "estilo": "WW",
-        "peso": "28",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 28 kg"
-        ],
-        "division_principal": "",
-        "campeon_en": [
-          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 28 kg"
-        ],
-        "foto": "/fotos_atletas/atleta_0194_barbara_nayeli_maceo_reyes.png",
         "tiene_foto": true,
         "record": "1-0",
         "points": 5
@@ -248,18 +248,18 @@
       },
       {
         "posicion": 9,
-        "nombre": "ADNELIS PAOLA JAY TORRES",
-        "tag": "SANTIAGO DE CUBA",
-        "club": "SANTIAGO DE CUBA",
+        "nombre": "BARBARA NAYELI MACEO REYES",
+        "tag": "MATANZAS",
+        "club": "MATANZAS",
         "campeon": false,
-        "combates": 1,
+        "combates": 2,
         "victorias": 1,
-        "derrotas": 0,
+        "derrotas": 1,
         "falls": 1,
         "techs": 0,
         "clasif": 5,
-        "pf": 2,
-        "pc": 0,
+        "pf": 6,
+        "pc": 4,
         "dif": 2,
         "estilo": "WW",
         "peso": "28",
@@ -268,9 +268,9 @@
         ],
         "division_principal": "",
         "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0148_adnelis_paola_jay_torres.png",
+        "foto": "/fotos_atletas/atleta_0194_barbara_nayeli_maceo_reyes.png",
         "tiene_foto": true,
-        "record": "1-0",
+        "record": "1-1",
         "points": 5
       },
       {
