@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T14:22:27.266262+00:00",
+  "updated_at": "2026-11-28T14:23:10.627603+00:00",
   "categoria_actual": "U13/15",
   "estilo_actual": "FS",
   "mats": [
@@ -196,35 +196,29 @@
         "finalizado": false,
         "activo": false,
         "red": {
-          "atleta_db_id": 50,
-          "nombre": "J. MIRANDA",
-          "nombre_descanso": "JEISHON ANTUAN MIRANDA GONZALEZ",
-          "tag": "CH",
-          "pais": "CUB",
-          "provincia": "LA HABANA",
-          "foto": "fotos_atletas/atleta_0050_jeishon_antuan_miranda_gonzalez.png",
-          "descanso_en_curso": false,
-          "descanso_segundos": 0,
-          "descanso_texto": ""
+          "atleta_db_id": null,
+          "nombre": "POR DEFINIR",
+          "nombre_descanso": "POR DEFINIR",
+          "tag": "",
+          "pais": "",
+          "provincia": "",
+          "foto": ""
         },
         "blue": {
-          "atleta_db_id": 160,
-          "nombre": "Y. CASTILLO",
-          "nombre_descanso": "YESANDER CASTILLO BORRERO",
-          "tag": "SANTIAGO DE CUBA",
-          "pais": "CUB",
-          "provincia": "SANTIAGO DE CUBA",
-          "foto": "fotos_atletas/atleta_0160_yesander_castillo_borrero.png",
-          "descanso_en_curso": false,
-          "descanso_segundos": 0,
-          "descanso_texto": ""
+          "atleta_db_id": null,
+          "nombre": "POR DEFINIR",
+          "nombre_descanso": "POR DEFINIR",
+          "tag": "",
+          "pais": "",
+          "provincia": "",
+          "foto": ""
         },
         "stage": 1,
-        "ready": true,
+        "ready": false,
         "mat": "MAT A",
         "orden": 5,
         "public_bout_number": 2,
-        "display_status": "EN ESPERA"
+        "display_status": "POR DEFINIR"
       },
       {
         "sistema": "Llaves UWW",
