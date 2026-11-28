@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T20:37:41.788565+00:00",
+  "updated_at": "2026-11-28T20:38:24.531237+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "WW",
   "mats": [
@@ -15,9 +15,9 @@
   "pendientes": 33,
   "live_activo": true,
   "live": {
-    "timer": "01:44",
+    "timer": "01:02",
     "red_pts": 0,
-    "blue_pts": 6,
+    "blue_pts": 8,
     "red_badges": "",
     "blue_badges": "",
     "highlight_win": "BLUE",
@@ -26,7 +26,7 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795898260.9538672
+    "updated_at": 1795898303.118255
   },
   "por_mat": {
     "MAT A": [
@@ -72,9 +72,9 @@
         "orden": 32,
         "public_bout_number": 79,
         "live": {
-          "timer": "01:44",
+          "timer": "01:02",
           "red_pts": 0,
-          "blue_pts": 6,
+          "blue_pts": 8,
           "red_badges": "",
           "blue_badges": "",
           "highlight_win": "BLUE",
@@ -83,7 +83,7 @@
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795898260.9538672
+          "updated_at": 1795898303.118255
         },
         "display_status": "EN COLCHON"
       },
