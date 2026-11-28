@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 58,
+    "finished_bouts": 59,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -2363,7 +2363,7 @@
           "round": 200,
           "phase": "BRONCE-A",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10027,
             "name": "LEO KEZME MACHIN FRONTERA",
@@ -2400,13 +2400,13 @@
             "public_name": "E. MESA",
             "photo": "/fotos_atletas/atleta_0177_eric_brayan_mesa_monterrey.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10028,
+          "winner_name": "ERIC BRAYAN MESA MONTERREY",
+          "victory_type": "FALL",
+          "red_score": 14,
+          "blue_score": 11,
           "criterion": "BRONCE",
-          "winner_master_id": null
+          "winner_master_id": 177
         },
         {
           "id": 11,
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T23:09:08.083319+00:00",
+  "updated_at": "2026-11-28T23:09:50.479191+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T23:09:07.209352+00:00",
+  "athlete_identity_updated_at": "2026-11-28T23:09:49.821398+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T23:09:08.164223+00:00"
+  "publisher_updated_at": "2026-11-28T23:09:50.531854+00:00"
 }
