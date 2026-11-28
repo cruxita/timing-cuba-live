@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 34,
+    "finished_bouts": 35,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -3740,7 +3740,7 @@
           "round": 3,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 336,
             "name": "ADNELIS PAOLA JAY TORRES",
@@ -3777,13 +3777,13 @@
             "public_name": "H. HERNANDEZ",
             "photo": "/fotos_atletas/atleta_0197_hade_birjen_hernandez_silveira.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 336,
+          "winner_name": "ADNELIS PAOLA JAY TORRES",
+          "victory_type": "FALL",
+          "red_score": 2,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "DIRECT",
+          "winner_master_id": 148
         },
         {
           "id": 437,
@@ -4683,9 +4683,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T19:58:35.650234+00:00",
+  "updated_at": "2026-11-28T19:59:40.178768+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T19:58:34.709449+00:00",
+  "athlete_identity_updated_at": "2026-11-28T19:59:39.392705+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T19:58:35.710369+00:00"
+  "publisher_updated_at": "2026-11-28T19:59:40.226067+00:00"
 }
