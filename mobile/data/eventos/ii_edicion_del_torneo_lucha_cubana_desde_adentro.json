@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 55,
+    "finished_bouts": 56,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -849,7 +849,7 @@
           "round": 200,
           "phase": "BRONCE-B",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10008,
             "name": "YORDAN RODRIGUEZ TURRO",
@@ -886,13 +886,13 @@
             "public_name": "M. KIM",
             "photo": "/fotos_atletas/atleta_0059_michael_kim_lopez.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 10001,
+          "winner_name": "MICHAEL KIM LOPEZ",
+          "victory_type": "TECH",
           "red_score": 0,
-          "blue_score": 0,
+          "blue_score": 10,
           "criterion": "BRONCE",
-          "winner_master_id": null
+          "winner_master_id": 59
         }
       ],
       "group_bouts": [],
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T22:30:38.088309+00:00",
+  "updated_at": "2026-11-28T22:33:16.861041+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T22:30:37.223392+00:00",
+  "athlete_identity_updated_at": "2026-11-28T22:33:16.082012+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T22:30:38.153277+00:00"
+  "publisher_updated_at": "2026-11-28T22:33:16.923173+00:00"
 }
