@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 15,
+    "finished_bouts": 16,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -2110,7 +2110,7 @@
           "round": 1,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 323,
             "name": "YEFREE R. PRIOR CARMENATE",
@@ -2147,13 +2147,13 @@
             "public_name": "A. LOPEZ",
             "photo": "/fotos_atletas/atleta_0152_andriu_disney_lopez_garcia.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 323,
+          "winner_name": "YEFREE R. PRIOR CARMENATE",
+          "victory_type": "FALL",
+          "red_score": 8,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "DIRECT",
+          "winner_master_id": 144
         },
         {
           "id": 426,
@@ -4479,9 +4479,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T18:00:21.217085+00:00",
+  "updated_at": "2026-11-28T18:01:02.508750+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T18:00:20.445795+00:00",
+  "athlete_identity_updated_at": "2026-11-28T18:01:01.827785+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T18:00:21.275670+00:00"
+  "publisher_updated_at": "2026-11-28T18:01:02.552779+00:00"
 }
