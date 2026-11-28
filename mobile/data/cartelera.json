@@ -5,16 +5,29 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T14:40:13.294008+00:00",
-  "categoria_actual": "U13/15",
+  "updated_at": "2026-11-28T14:41:46.429609+00:00",
+  "categoria_actual": "U9/10",
   "estilo_actual": "FS",
   "mats": [
     "MAT A"
   ],
   "total_combates": 94,
   "pendientes": 94,
-  "live_activo": false,
-  "live": {},
+  "live_activo": true,
+  "live": {
+    "timer": "04:00",
+    "red_pts": 0,
+    "blue_pts": 0,
+    "red_badges": "",
+    "blue_badges": "",
+    "highlight_win": "",
+    "highlight_adv": "",
+    "highlight_tied": true,
+    "activity_side": "",
+    "activity_left": null,
+    "mode": "fight",
+    "updated_at": 1795876889.2660556
+  },
   "por_mat": {
     "MAT A": [
       {
@@ -28,7 +41,7 @@
         "fase": "Ronda 1",
         "source_status": "pendiente",
         "finalizado": false,
-        "activo": false,
+        "activo": true,
         "red": {
           "atleta_db_id": 66,
           "nombre": "A. RODRIGUEZ",
@@ -58,7 +71,21 @@
         "mat": "MAT A",
         "orden": 5,
         "public_bout_number": 44,
-        "display_status": "SIGUIENTE"
+        "live": {
+          "timer": "04:00",
+          "red_pts": 0,
+          "blue_pts": 0,
+          "red_badges": "",
+          "blue_badges": "",
+          "highlight_win": "",
+          "highlight_adv": "",
+          "highlight_tied": true,
+          "activity_side": "",
+          "activity_left": null,
+          "mode": "fight",
+          "updated_at": 1795876889.2660556
+        },
+        "display_status": "EN COLCHON"
       },
       {
         "sistema": "Round Robin",
@@ -101,7 +128,7 @@
         "mat": "MAT A",
         "orden": 1,
         "public_bout_number": 4,
-        "display_status": "EN ESPERA"
+        "display_status": "SIGUIENTE"
       },
       {
         "sistema": "Round Robin",
