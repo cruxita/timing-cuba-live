@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T17:19:20.775658+00:00",
+  "updated_at": "2026-11-28T17:20:21.598547+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
@@ -15,18 +15,18 @@
   "pendientes": 76,
   "live_activo": true,
   "live": {
-    "timer": "04:00",
+    "timer": "03:16",
     "red_pts": 0,
-    "blue_pts": 0,
+    "blue_pts": 2,
     "red_badges": "",
     "blue_badges": "",
-    "highlight_win": "",
+    "highlight_win": "BLUE",
     "highlight_adv": "",
-    "highlight_tied": true,
+    "highlight_tied": false,
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795886348.1923263
+    "updated_at": 1795886420.4909415
   },
   "por_mat": {
     "MAT A": [
@@ -72,18 +72,18 @@
         "orden": 42,
         "public_bout_number": 23,
         "live": {
-          "timer": "04:00",
+          "timer": "03:16",
           "red_pts": 0,
-          "blue_pts": 0,
+          "blue_pts": 2,
           "red_badges": "",
           "blue_badges": "",
-          "highlight_win": "",
+          "highlight_win": "BLUE",
           "highlight_adv": "",
-          "highlight_tied": true,
+          "highlight_tied": false,
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795886348.1923263
+          "updated_at": 1795886420.4909415
         },
         "display_status": "EN COLCHON"
       },
@@ -120,8 +120,8 @@
           "provincia": "LA HABANA",
           "foto": "fotos_atletas/atleta_0075_jose_luis_arias_herdandez.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 1146,
-          "descanso_texto": "19:06"
+          "descanso_segundos": 1085,
+          "descanso_texto": "18:05"
         },
         "stage": 1,
         "ready": true,
@@ -292,8 +292,8 @@
           "provincia": "CAMAGÜEY",
           "foto": "fotos_atletas/atleta_0216_leduar_gonzalez_herrera.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 275,
-          "descanso_texto": "04:35"
+          "descanso_segundos": 214,
+          "descanso_texto": "03:34"
         },
         "stage": 1,
         "ready": true,
