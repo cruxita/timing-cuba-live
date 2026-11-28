@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 8,
+    "finished_bouts": 9,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -249,7 +249,7 @@
           "round": 0,
           "phase": "QUAL",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10004,
             "name": "YOSUAN SAEZ MENA",
@@ -286,13 +286,13 @@
             "public_name": "L. GONZALEZ",
             "photo": "/fotos_atletas/atleta_0216_leduar_gonzalez_herrera.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 10005,
+          "winner_name": "LEDUAR GONZALEZ HERRERA",
+          "victory_type": "TECH",
           "red_score": 0,
-          "blue_score": 0,
+          "blue_score": 12,
           "criterion": "QUAL",
-          "winner_master_id": null
+          "winner_master_id": 216
         },
         {
           "id": 2,
@@ -468,7 +468,24 @@
             "public_name": "A. GOVEA",
             "photo": "/fotos_atletas/atleta_0130_abel_govea_gomez.png"
           },
-          "blue": null,
+          "blue": {
+            "id": 10005,
+            "name": "LEDUAR GONZALEZ HERRERA",
+            "full_name": "LEDUAR GONZALEZ HERRERA",
+            "club": "CAMAGÜEY",
+            "tag": "CAMAGÜEY",
+            "draw": 6,
+            "group": "",
+            "athlete_db_id": 216,
+            "country": "CUB",
+            "province": "CAMAGÜEY",
+            "municipality": "CAMAGÜEY",
+            "original_event_name": "LEDUAR GONZALEZ HERRERA",
+            "identity_method": "atleta_db_id",
+            "master_id": 216,
+            "public_name": "L. GONZALEZ",
+            "photo": "/fotos_atletas/atleta_0216_leduar_gonzalez_herrera.png"
+          },
           "winner_id": null,
           "winner_name": "",
           "victory_type": "",
@@ -4377,9 +4394,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T17:03:41.356724+00:00",
+  "updated_at": "2026-11-28T17:04:03.728074+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T17:03:40.732646+00:00",
+  "athlete_identity_updated_at": "2026-11-28T17:04:03.008625+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T17:03:41.405143+00:00"
+  "publisher_updated_at": "2026-11-28T17:04:03.767432+00:00"
 }
