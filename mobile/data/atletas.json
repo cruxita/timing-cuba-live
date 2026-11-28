@@ -2819,8 +2819,23 @@
       "club": "",
       "tag": "MATANZAS",
       "photo": ""
+    },
+    {
+      "id": 235,
+      "full_name": "EIMY EMILY PARIS HERNANDEZ",
+      "public_name": "E. PARIS",
+      "sex": "F",
+      "age_group": "U11/12",
+      "weight": "46",
+      "style": "WW",
+      "country": "CUB",
+      "province": "LA HABANA",
+      "municipality": "",
+      "club": "",
+      "tag": "CUB",
+      "photo": ""
     }
   ],
-  "count": 188,
-  "updated_at": "2026-11-28T13:33:14.318283+00:00"
+  "count": 189,
+  "updated_at": "2026-11-28T13:33:59.109099+00:00"
 }
