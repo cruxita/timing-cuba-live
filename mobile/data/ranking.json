@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T22:42:46.817804+00:00",
+  "updated_at": "2026-11-28T22:45:27.934312+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
@@ -11,7 +11,7 @@
       "Timing": 0,
       "Round Robin": 27,
       "Champions": 0,
-      "Llaves UWW": 29
+      "Llaves UWW": 30
     },
     "ranking": [
       {
@@ -497,6 +497,33 @@
       },
       {
         "posicion": 18,
+        "nombre": "BRIAN PERES CORRALES",
+        "tag": "PINAR DEL RÍO",
+        "club": "",
+        "campeon": false,
+        "combates": 3,
+        "victorias": 2,
+        "derrotas": 1,
+        "falls": 1,
+        "techs": 0,
+        "clasif": 9,
+        "pf": 16,
+        "pc": 18,
+        "dif": -2,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|32"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0167_brian_peres_corrales.png",
+        "tiene_foto": true,
+        "record": "2-1",
+        "points": 9
+      },
+      {
+        "posicion": 19,
         "nombre": "DAVID LOPEZ LUJO",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -523,7 +550,7 @@
         "points": 8
       },
       {
-        "posicion": 19,
+        "posicion": 20,
         "nombre": "YURIANDRYS JOSUE LOPEZ MESA",
         "tag": "10O",
         "club": "",
@@ -550,7 +577,7 @@
         "points": 8
       },
       {
-        "posicion": 20,
+        "posicion": 21,
         "nombre": "ABRAHEM ARROYO CRUZ",
         "tag": "CH",
         "club": "",
@@ -577,7 +604,7 @@
         "points": 8
       },
       {
-        "posicion": 21,
+        "posicion": 22,
         "nombre": "MAICOL YORDAN DESTRADES OLIVA",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -604,7 +631,7 @@
         "points": 8
       },
       {
-        "posicion": 22,
+        "posicion": 23,
         "nombre": "MICHAEL KIM LOPEZ",
         "tag": "CH",
         "club": "",
@@ -631,7 +658,7 @@
         "points": 8
       },
       {
-        "posicion": 23,
+        "posicion": 24,
         "nombre": "LEONID JESUS RODRIGUEZ HERNANDEZ",
         "tag": "CUB",
         "club": "",
@@ -658,7 +685,7 @@
         "points": 6
       },
       {
-        "posicion": 24,
+        "posicion": 25,
         "nombre": "YULEMA SANCHEZ GUTIERREZ",
         "tag": "CAMAGÜEY",
         "club": "CAMAGÜEY",
@@ -685,7 +712,7 @@
         "points": 5
       },
       {
-        "posicion": 25,
+        "posicion": 26,
         "nombre": "YOSUAN MICHEL ARTEAGA HERNANDEZ",
         "tag": "MATANZAS",
         "club": "",
@@ -712,7 +739,7 @@
         "points": 5
       },
       {
-        "posicion": 26,
+        "posicion": 27,
         "nombre": "YORDAN RODRIGUEZ TURRO",
         "tag": "MATANZAS",
         "club": "",
@@ -739,7 +766,7 @@
         "points": 5
       },
       {
-        "posicion": 27,
+        "posicion": 28,
         "nombre": "HADE BIRJEN HERNANDEZ SILVEIRA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -766,7 +793,7 @@
         "points": 5
       },
       {
-        "posicion": 28,
+        "posicion": 29,
         "nombre": "PAOLA DE LA CARIDAD MARTINEZ MARTINEZ",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -793,7 +820,7 @@
         "points": 5
       },
       {
-        "posicion": 29,
+        "posicion": 30,
         "nombre": "NAHIA C. AGRAMONTE MARTINEZ",
         "tag": "PROY EL HUESO",
         "club": "LA HABANA",
@@ -820,7 +847,7 @@
         "points": 5
       },
       {
-        "posicion": 30,
+        "posicion": 31,
         "nombre": "ERIC BRAYAN MESA MONTERREY",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -847,7 +874,7 @@
         "points": 5
       },
       {
-        "posicion": 31,
+        "posicion": 32,
         "nombre": "LEDUAR GONZALEZ HERRERA",
         "tag": "CAMAGÜEY",
         "club": "",
@@ -874,7 +901,7 @@
         "points": 5
       },
       {
-        "posicion": 32,
+        "posicion": 33,
         "nombre": "ANYELO FABIAN BOSQUE SANCHEZ",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -901,7 +928,7 @@
         "points": 5
       },
       {
-        "posicion": 33,
+        "posicion": 34,
         "nombre": "ENMANUEL ABREU VERANES",
         "tag": "CH",
         "club": "LA HABANA",
@@ -928,7 +955,7 @@
         "points": 4
       },
       {
-        "posicion": 34,
+        "posicion": 35,
         "nombre": "ALEXANDER CASTRO QUINTANA",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -950,33 +977,6 @@
         "division_principal": "",
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0175_alexander_castro_quintana.png",
-        "tiene_foto": true,
-        "record": "1-1",
-        "points": 4
-      },
-      {
-        "posicion": 35,
-        "nombre": "BRIAN PERES CORRALES",
-        "tag": "PINAR DEL RÍO",
-        "club": "",
-        "campeon": false,
-        "combates": 2,
-        "victorias": 1,
-        "derrotas": 1,
-        "falls": 0,
-        "techs": 0,
-        "clasif": 4,
-        "pf": 12,
-        "pc": 18,
-        "dif": -6,
-        "estilo": "FS",
-        "peso": "",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|32"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0167_brian_peres_corrales.png",
         "tiene_foto": true,
         "record": "1-1",
         "points": 4
@@ -1095,15 +1095,15 @@
         "tag": "CUB",
         "club": "",
         "campeon": false,
-        "combates": 2,
+        "combates": 3,
         "victorias": 1,
-        "derrotas": 1,
+        "derrotas": 2,
         "falls": 0,
         "techs": 0,
         "clasif": 3,
         "pf": 6,
-        "pc": 4,
-        "dif": 2,
+        "pc": 8,
+        "dif": -2,
         "estilo": "FS",
         "peso": "",
         "divisiones": [
@@ -1113,7 +1113,7 @@
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0075_jose_luis_arias_herdandez.png",
         "tiene_foto": true,
-        "record": "1-1",
+        "record": "1-2",
         "points": 3
       },
       {
