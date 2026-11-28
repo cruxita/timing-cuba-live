@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 1,
+    "finished_bouts": 2,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -2980,7 +2980,7 @@
           "round": 1,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 332,
             "name": "JEISHON ANTUAN MIRANDA GONZALEZ",
@@ -3017,13 +3017,13 @@
             "public_name": "Y. CASTILLO",
             "photo": "/fotos_atletas/atleta_0160_yesander_castillo_borrero.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "winner_id": 332,
+          "winner_name": "JEISHON ANTUAN MIRANDA GONZALEZ",
+          "victory_type": "TECH",
+          "red_score": 14,
+          "blue_score": 4,
+          "criterion": "PTS",
+          "winner_master_id": 50
         }
       ],
       "group_bouts": [],
@@ -4377,9 +4377,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T15:20:25.171100+00:00",
+  "updated_at": "2026-11-28T15:21:05.997866+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T15:20:24.412404+00:00",
+  "athlete_identity_updated_at": "2026-11-28T15:21:05.021799+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T15:20:25.218887+00:00"
+  "publisher_updated_at": "2026-11-28T15:21:06.084733+00:00"
 }
