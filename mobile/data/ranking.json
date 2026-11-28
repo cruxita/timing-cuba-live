@@ -2,20 +2,49 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T15:20:24.723832+00:00",
+  "updated_at": "2026-11-28T15:21:05.388152+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
-    "total_atletas": 2,
+    "total_atletas": 4,
     "conteos": {
       "Timing": 0,
-      "Round Robin": 1,
+      "Round Robin": 2,
       "Champions": 0,
       "Llaves UWW": 0
     },
     "ranking": [
       {
         "posicion": 1,
+        "nombre": "JEISHON ANTUAN MIRANDA GONZALEZ",
+        "tag": "CH",
+        "club": "LA HABANA",
+        "campeon": true,
+        "combates": 1,
+        "victorias": 1,
+        "derrotas": 0,
+        "falls": 0,
+        "techs": 1,
+        "clasif": 4,
+        "pf": 14,
+        "pc": 4,
+        "dif": 10,
+        "estilo": "FS",
+        "peso": "32",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U9/10 32 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [
+          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U9/10 32 kg"
+        ],
+        "foto": "/fotos_atletas/atleta_0050_jeishon_antuan_miranda_gonzalez.png",
+        "tiene_foto": true,
+        "record": "1-0",
+        "points": 4
+      },
+      {
+        "posicion": 2,
         "nombre": "ALES ALEJANDRO RODRIGUEZ MENENDEZ",
         "tag": "CH",
         "club": "LA HABANA",
@@ -44,7 +73,7 @@
         "points": 3
       },
       {
-        "posicion": 2,
+        "posicion": 3,
         "nombre": "DYLAN ALE GONZALEZ CAUSA",
         "tag": "10O",
         "club": "LA HABANA",
@@ -67,6 +96,33 @@
         "campeon_en": [],
         "foto": "",
         "tiene_foto": false,
+        "record": "0-1",
+        "points": 1
+      },
+      {
+        "posicion": 4,
+        "nombre": "YESANDER CASTILLO BORRERO",
+        "tag": "SANTIAGO DE CUBA",
+        "club": "SANTIAGO DE CUBA",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 0,
+        "derrotas": 1,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 1,
+        "pf": 4,
+        "pc": 14,
+        "dif": -10,
+        "estilo": "FS",
+        "peso": "32",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U9/10 32 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0160_yesander_castillo_borrero.png",
+        "tiene_foto": true,
         "record": "0-1",
         "points": 1
       }
