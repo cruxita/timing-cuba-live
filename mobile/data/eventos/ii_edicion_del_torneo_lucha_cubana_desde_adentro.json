@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 3,
+    "finished_bouts": 4,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -2653,7 +2653,7 @@
           "round": 1,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 318,
             "name": "MATTEO ORTIZ ARRIETE",
@@ -2690,13 +2690,13 @@
             "public_name": "L. COCA",
             "photo": "/fotos_atletas/atleta_0077_lesmailie_coca_danger.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 319,
+          "winner_name": "LESMAILIE",
+          "victory_type": "FALL",
           "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "blue_score": 4,
+          "criterion": "DIRECT",
+          "winner_master_id": 77
         }
       ],
       "group_bouts": [],
@@ -4377,9 +4377,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T15:27:48.362466+00:00",
+  "updated_at": "2026-11-28T15:30:09.052736+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T15:27:47.695477+00:00",
+  "athlete_identity_updated_at": "2026-11-28T15:30:08.345160+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T15:27:48.404103+00:00"
+  "publisher_updated_at": "2026-11-28T15:30:09.101571+00:00"
 }
