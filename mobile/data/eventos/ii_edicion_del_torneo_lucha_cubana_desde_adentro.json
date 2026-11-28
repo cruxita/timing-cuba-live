@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 61,
+    "finished_bouts": 62,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -4856,7 +4856,7 @@
           "round": 5,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 343,
             "name": "ARIEDNA LEYVA FROMETA",
@@ -4893,13 +4893,13 @@
             "public_name": "D. ROJA",
             "photo": "/fotos_atletas/atleta_0228_daicelin_roja_rodriguez.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
+          "winner_id": 342,
+          "winner_name": "DAICELIN ROJA RODRIGUEZ",
+          "victory_type": "FALL",
           "red_score": 0,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "DIRECT",
+          "winner_master_id": 228
         }
       ],
       "group_bouts": [],
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T23:33:39.148549+00:00",
+  "updated_at": "2026-11-28T23:35:59.944780+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T23:33:38.050273+00:00",
+  "athlete_identity_updated_at": "2026-11-28T23:35:59.177996+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T23:33:39.214060+00:00"
+  "publisher_updated_at": "2026-11-28T23:36:00.002817+00:00"
 }
