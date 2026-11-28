@@ -3,7 +3,7 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-11-28T20:41:41.419390+00:00",
+  "updated_at": "2026-11-28T20:42:42.093655+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
@@ -159,21 +159,21 @@
           "plata": 0,
           "bronce": 0,
           "ganados": 11,
-          "perdidos": 24
+          "perdidos": 25
         },
         {
           "lugar": 4,
           "equipo_key": "PINAR DEL RIO",
           "equipo": "PINAR DEL RÍO",
-          "puntos_combate": 38,
+          "puntos_combate": 43,
           "puntos_uww_posicion": 0,
           "puntos_infantil_posicion": 0,
-          "total_uww": 38,
-          "total_infantil": 38,
+          "total_uww": 43,
+          "total_infantil": 43,
           "oro": 0,
           "plata": 0,
           "bronce": 0,
-          "ganados": 8,
+          "ganados": 9,
           "perdidos": 13
         },
         {
