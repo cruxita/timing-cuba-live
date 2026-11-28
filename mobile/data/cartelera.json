@@ -5,20 +5,20 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T22:04:31.362615+00:00",
+  "updated_at": "2026-11-28T22:06:16.178310+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
     "MAT A"
   ],
   "total_combates": 98,
-  "pendientes": 18,
+  "pendientes": 17,
   "live_activo": true,
   "live": {
-    "timer": "03:28",
-    "red_pts": 0,
-    "blue_pts": 2,
-    "red_badges": "",
+    "timer": "03:11",
+    "red_pts": 2,
+    "blue_pts": 4,
+    "red_badges": "CH",
     "blue_badges": "",
     "highlight_win": "BLUE",
     "highlight_adv": "",
@@ -26,67 +26,10 @@
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795903468.2660275
+    "updated_at": 1795903575.3564959
   },
   "por_mat": {
     "MAT A": [
-      {
-        "sistema": "Nórdico UWW",
-        "division_key": "nu:20",
-        "bout_key": "group:141",
-        "source_key": "Nórdico UWW|nu:20|group:141",
-        "estilo": "FS",
-        "categoria": "U11/12",
-        "peso": "42",
-        "fase": "Grupo A · Ronda 3",
-        "source_status": "pendiente",
-        "finalizado": false,
-        "activo": true,
-        "red": {
-          "atleta_db_id": 226,
-          "nombre": "R. QUINTANA",
-          "nombre_descanso": "RAIDER QUINTANA PASILLA",
-          "tag": "CAMAGÜEY",
-          "pais": "CUB",
-          "provincia": "CAMAGÜEY",
-          "foto": "fotos_atletas/atleta_0226_raider_quintana_pasilla.png",
-          "descanso_en_curso": false,
-          "descanso_segundos": 0,
-          "descanso_texto": ""
-        },
-        "blue": {
-          "atleta_db_id": 150,
-          "nombre": "H. MASO",
-          "nombre_descanso": "HANSEL MANUEL MASO BELL",
-          "tag": "SANTIAGO DE CUBA",
-          "pais": "CUB",
-          "provincia": "SANTIAGO DE CUBA",
-          "foto": "fotos_atletas/atleta_0150_hansel_manuel_maso_bell.png",
-          "descanso_en_curso": false,
-          "descanso_segundos": 0,
-          "descanso_texto": ""
-        },
-        "stage": 13,
-        "ready": true,
-        "mat": "MAT A",
-        "orden": 83,
-        "public_bout_number": 70,
-        "live": {
-          "timer": "03:28",
-          "red_pts": 0,
-          "blue_pts": 2,
-          "red_badges": "",
-          "blue_badges": "",
-          "highlight_win": "BLUE",
-          "highlight_adv": "",
-          "highlight_tied": false,
-          "activity_side": "",
-          "activity_left": null,
-          "mode": "fight",
-          "updated_at": 1795903468.2660275
-        },
-        "display_status": "EN COLCHON"
-      },
       {
         "sistema": "Nórdico UWW",
         "division_key": "nu:20",
@@ -98,7 +41,7 @@
         "fase": "Grupo B · Ronda 3",
         "source_status": "pendiente",
         "finalizado": false,
-        "activo": false,
+        "activo": true,
         "red": {
           "atleta_db_id": 169,
           "nombre": "L. COLLADO",
@@ -128,7 +71,21 @@
         "mat": "MAT A",
         "orden": 84,
         "public_bout_number": 71,
-        "display_status": "SIGUIENTE"
+        "live": {
+          "timer": "03:11",
+          "red_pts": 2,
+          "blue_pts": 4,
+          "red_badges": "CH",
+          "blue_badges": "",
+          "highlight_win": "BLUE",
+          "highlight_adv": "",
+          "highlight_tied": false,
+          "activity_side": "",
+          "activity_left": null,
+          "mode": "fight",
+          "updated_at": 1795903575.3564959
+        },
+        "display_status": "EN COLCHON"
       },
       {
         "sistema": "Round Robin",
@@ -171,7 +128,7 @@
         "mat": "MAT A",
         "orden": 2,
         "public_bout_number": 96,
-        "display_status": "EN ESPERA"
+        "display_status": "SIGUIENTE"
       },
       {
         "sistema": "Round Robin",
@@ -300,6 +257,49 @@
         "mat": "MAT A",
         "orden": 14,
         "public_bout_number": 31,
+        "display_status": "EN ESPERA"
+      },
+      {
+        "sistema": "Nórdico UWW",
+        "division_key": "nu:21",
+        "bout_key": "playoff:27",
+        "source_key": "Nórdico UWW|nu:21|playoff:27",
+        "estilo": "WW",
+        "categoria": "U11/12",
+        "peso": "31",
+        "fase": "SEMIFINAL",
+        "source_status": "pendiente",
+        "finalizado": false,
+        "activo": false,
+        "red": {
+          "atleta_db_id": 147,
+          "nombre": "D. CASTILLO",
+          "nombre_descanso": "DIANELIS CASTILLO ALVAREZ",
+          "tag": "SANTIAGO DE CUBA",
+          "pais": "CUB",
+          "provincia": "SANTIAGO DE CUBA",
+          "foto": "fotos_atletas/atleta_0147_dianelis_castillo_alvarez.png",
+          "descanso_en_curso": false,
+          "descanso_segundos": 0,
+          "descanso_texto": ""
+        },
+        "blue": {
+          "atleta_db_id": 224,
+          "nombre": "J. MORAZEN",
+          "nombre_descanso": "JEYDI DE LA CARIDAD MORAZEN",
+          "tag": "COTORRO",
+          "pais": "CUB",
+          "provincia": "LA HABANA",
+          "foto": "fotos_atletas/atleta_0224_jeydi_de_la_caidad_morazen.png",
+          "descanso_en_curso": false,
+          "descanso_segundos": 0,
+          "descanso_texto": ""
+        },
+        "stage": 151,
+        "ready": true,
+        "mat": "MAT A",
+        "orden": 34,
+        "public_bout_number": 97,
         "display_status": "EN ESPERA"
       }
     ]
