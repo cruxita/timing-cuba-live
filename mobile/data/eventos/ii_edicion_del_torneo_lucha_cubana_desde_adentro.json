@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 19,
+    "finished_bouts": 20,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -3899,7 +3899,7 @@
           "round": 2,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 341,
             "name": "ARELIS ABIGAIL DUARTE BONNES",
@@ -3936,13 +3936,13 @@
             "public_name": "A. LEYVA",
             "photo": "/fotos_atletas/atleta_0207_ariedna_leyva_frometa.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 341,
+          "winner_name": "ARELIS ABIGAIL DUARTE BONNES",
+          "victory_type": "FALL",
+          "red_score": 6,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "DIRECT",
+          "winner_master_id": 222
         },
         {
           "id": 442,
@@ -4479,9 +4479,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T18:21:14.126452+00:00",
+  "updated_at": "2026-11-28T18:24:17.326851+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T18:21:13.512804+00:00",
+  "athlete_identity_updated_at": "2026-11-28T18:24:16.579963+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T18:21:14.159479+00:00"
+  "publisher_updated_at": "2026-11-28T18:24:17.375662+00:00"
 }
