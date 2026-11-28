@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T18:23:36.268924+00:00",
+  "updated_at": "2026-11-28T18:24:17.156479+00:00",
   "categoria_actual": "U13/15",
   "estilo_actual": "FS",
   "mats": [
@@ -38,8 +38,8 @@
           "provincia": "PINAR DEL RÍO",
           "foto": "fotos_atletas/atleta_0165_merlin_de_la_caridad_chamizo_delgado.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 1035,
-          "descanso_texto": "17:15"
+          "descanso_segundos": 994,
+          "descanso_texto": "16:34"
         },
         "blue": {
           "atleta_db_id": 207,
@@ -50,8 +50,8 @@
           "provincia": "MATANZAS",
           "foto": "fotos_atletas/atleta_0207_ariedna_leyva_frometa.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 1136,
-          "descanso_texto": "18:56"
+          "descanso_segundos": 1095,
+          "descanso_texto": "18:15"
         },
         "stage": 3,
         "ready": true,
@@ -265,8 +265,8 @@
           "provincia": "MATANZAS",
           "foto": "fotos_atletas/atleta_0197_hade_birjen_hernandez_silveira.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 153,
-          "descanso_texto": "02:33"
+          "descanso_segundos": 112,
+          "descanso_texto": "01:52"
         },
         "stage": 3,
         "ready": true,
