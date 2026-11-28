@@ -3,7 +3,7 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-11-28T15:42:39.138316+00:00",
+  "updated_at": "2026-11-28T15:43:43.107774+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
@@ -114,7 +114,7 @@
     },
     "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO": {
       "evento": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO",
-      "total_equipos": 4,
+      "total_equipos": 5,
       "equipos": [
         {
           "lugar": 1,
@@ -129,7 +129,7 @@
           "plata": 0,
           "bronce": 0,
           "ganados": 3,
-          "perdidos": 3
+          "perdidos": 4
         },
         {
           "lugar": 2,
@@ -175,6 +175,21 @@
           "bronce": 0,
           "ganados": 1,
           "perdidos": 3
+        },
+        {
+          "lugar": 5,
+          "equipo_key": "PINAR DEL RIO",
+          "equipo": "PINAR DEL RÍO",
+          "puntos_combate": 5,
+          "puntos_uww_posicion": 0,
+          "puntos_infantil_posicion": 0,
+          "total_uww": 5,
+          "total_infantil": 5,
+          "oro": 0,
+          "plata": 0,
+          "bronce": 0,
+          "ganados": 1,
+          "perdidos": 0
         }
       ]
     }
