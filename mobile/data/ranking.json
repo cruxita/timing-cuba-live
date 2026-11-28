@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T20:31:58.937746+00:00",
+  "updated_at": "2026-11-28T20:33:06.621831+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
@@ -11,7 +11,7 @@
       "Timing": 0,
       "Round Robin": 18,
       "Champions": 0,
-      "Llaves UWW": 21
+      "Llaves UWW": 22
     },
     "ranking": [
       {
@@ -331,6 +331,33 @@
       },
       {
         "posicion": 12,
+        "nombre": "MAICOL YORDAN DESTRADES OLIVA",
+        "tag": "SANTIAGO DE CUBA",
+        "club": "",
+        "campeon": false,
+        "combates": 2,
+        "victorias": 2,
+        "derrotas": 0,
+        "falls": 0,
+        "techs": 2,
+        "clasif": 8,
+        "pf": 20,
+        "pc": 0,
+        "dif": 20,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|35"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0135_maicol_yordan_destrades_oliva.png",
+        "tiene_foto": true,
+        "record": "2-0",
+        "points": 8
+      },
+      {
+        "posicion": 13,
         "nombre": "YORDAN RODRIGUEZ TURRO",
         "tag": "MATANZAS",
         "club": "",
@@ -357,7 +384,7 @@
         "points": 5
       },
       {
-        "posicion": 13,
+        "posicion": 14,
         "nombre": "YOSUAN MICHEL ARTEAGA HERNANDEZ",
         "tag": "MATANZAS",
         "club": "",
@@ -384,7 +411,7 @@
         "points": 5
       },
       {
-        "posicion": 14,
+        "posicion": 15,
         "nombre": "YULEMA SANCHEZ GUTIERREZ",
         "tag": "CAMAGÜEY",
         "club": "CAMAGÜEY",
@@ -411,7 +438,7 @@
         "points": 5
       },
       {
-        "posicion": 15,
+        "posicion": 16,
         "nombre": "ANTHONY BOSQUE SANCHEZ",
         "tag": "CUB",
         "club": "",
@@ -438,7 +465,7 @@
         "points": 5
       },
       {
-        "posicion": 16,
+        "posicion": 17,
         "nombre": "HADE BIRJEN HERNANDEZ SILVEIRA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -465,7 +492,7 @@
         "points": 5
       },
       {
-        "posicion": 17,
+        "posicion": 18,
         "nombre": "LEONID JESUS RODRIGUEZ HERNANDEZ",
         "tag": "CUB",
         "club": "",
@@ -492,20 +519,20 @@
         "points": 5
       },
       {
-        "posicion": 18,
+        "posicion": 19,
         "nombre": "ERIC BRAYAN MESA MONTERREY",
         "tag": "PINAR DEL RÍO",
         "club": "",
         "campeon": false,
-        "combates": 1,
+        "combates": 2,
         "victorias": 1,
-        "derrotas": 0,
+        "derrotas": 1,
         "falls": 1,
         "techs": 0,
         "clasif": 5,
         "pf": 4,
-        "pc": 1,
-        "dif": 3,
+        "pc": 11,
+        "dif": -7,
         "estilo": "FS",
         "peso": "",
         "divisiones": [
@@ -515,11 +542,11 @@
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0177_eric_brayan_mesa_monterrey.png",
         "tiene_foto": true,
-        "record": "1-0",
+        "record": "1-1",
         "points": 5
       },
       {
-        "posicion": 19,
+        "posicion": 20,
         "nombre": "ANTHONY ARAMBURU",
         "tag": "CH",
         "club": "",
@@ -546,7 +573,7 @@
         "points": 5
       },
       {
-        "posicion": 20,
+        "posicion": 21,
         "nombre": "YURIANDRYS JOSUE LOPEZ MESA",
         "tag": "10O",
         "club": "",
@@ -573,7 +600,7 @@
         "points": 5
       },
       {
-        "posicion": 21,
+        "posicion": 22,
         "nombre": "DAICELIN ROJA RODRIGUEZ",
         "tag": "PINAR DEL RÍO",
         "club": "PINAR DEL RÍO",
@@ -600,7 +627,7 @@
         "points": 5
       },
       {
-        "posicion": 22,
+        "posicion": 23,
         "nombre": "LEDUAR GONZALEZ HERRERA",
         "tag": "CAMAGÜEY",
         "club": "",
@@ -627,7 +654,7 @@
         "points": 5
       },
       {
-        "posicion": 23,
+        "posicion": 24,
         "nombre": "ABEL GOVEA GOMEZ",
         "tag": "STGO",
         "club": "",
@@ -654,7 +681,7 @@
         "points": 4
       },
       {
-        "posicion": 24,
+        "posicion": 25,
         "nombre": "ALEXANDER CASTRO QUINTANA",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -681,7 +708,7 @@
         "points": 4
       },
       {
-        "posicion": 25,
+        "posicion": 26,
         "nombre": "ENMANUEL ABREU VERANES",
         "tag": "CH",
         "club": "LA HABANA",
@@ -708,7 +735,7 @@
         "points": 4
       },
       {
-        "posicion": 26,
+        "posicion": 27,
         "nombre": "ANYELO FABIAN BOSQUE SANCHEZ",
         "tag": "SANTIAGO DE CUBA",
         "club": "",
@@ -730,33 +757,6 @@
         "division_principal": "",
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0140_anyelo_fabian_bosque_sanchez.png",
-        "tiene_foto": true,
-        "record": "1-0",
-        "points": 4
-      },
-      {
-        "posicion": 27,
-        "nombre": "MAICOL YORDAN DESTRADES OLIVA",
-        "tag": "SANTIAGO DE CUBA",
-        "club": "",
-        "campeon": false,
-        "combates": 1,
-        "victorias": 1,
-        "derrotas": 0,
-        "falls": 0,
-        "techs": 1,
-        "clasif": 4,
-        "pf": 10,
-        "pc": 0,
-        "dif": 10,
-        "estilo": "FS",
-        "peso": "",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|35"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0135_maicol_yordan_destrades_oliva.png",
         "tiene_foto": true,
         "record": "1-0",
         "points": 4
