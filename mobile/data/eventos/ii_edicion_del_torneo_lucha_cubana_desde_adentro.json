@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 10,
+    "finished_bouts": 11,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -879,7 +879,7 @@
           "round": 0,
           "phase": "QUAL",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10015,
             "name": "JOSE LUIS ARIAS HERDANDEZ",
@@ -916,13 +916,13 @@
             "public_name": "O. MACIAS",
             "photo": "/fotos_atletas/atleta_0230_osniel_macias_arias.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10015,
+          "winner_name": "JOSE LUIS ARIAS HERDANDEZ",
+          "victory_type": "PTS",
+          "red_score": 6,
+          "blue_score": 2,
           "criterion": "QUAL",
-          "winner_master_id": null
+          "winner_master_id": 75
         },
         {
           "id": 2,
@@ -1048,7 +1048,24 @@
             "public_name": "D. LOPEZ",
             "photo": "/fotos_atletas/atleta_0136_david_lopez_lujo.png"
           },
-          "blue": null,
+          "blue": {
+            "id": 10015,
+            "name": "JOSE LUIS ARIAS HERDANDEZ",
+            "full_name": "JOSE LUIS ARIAS HERDANDEZ",
+            "club": "LA HABANA",
+            "tag": "LA HABANA",
+            "draw": 9,
+            "group": "",
+            "athlete_db_id": 75,
+            "country": "CUB",
+            "province": "LA HABANA",
+            "municipality": "10O",
+            "original_event_name": "JOSE LUIS ARIAS HERDANDEZ",
+            "identity_method": "atleta_db_id",
+            "master_id": 75,
+            "public_name": "J. ARIAS",
+            "photo": "/fotos_atletas/atleta_0075_jose_luis_arias_herdandez.png"
+          },
           "winner_id": null,
           "winner_name": "",
           "victory_type": "",
@@ -4411,9 +4428,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T17:17:55.506318+00:00",
+  "updated_at": "2026-11-28T17:18:38.940343+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T17:17:54.804108+00:00",
+  "athlete_identity_updated_at": "2026-11-28T17:18:38.175898+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T17:17:55.545978+00:00"
+  "publisher_updated_at": "2026-11-28T17:18:38.994400+00:00"
 }
