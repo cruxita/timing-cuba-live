@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 14,
+    "finished_bouts": 15,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -1883,7 +1883,7 @@
           "round": 1,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 320,
             "name": "DANIEL",
@@ -1920,13 +1920,13 @@
             "public_name": "E. ABREU",
             "photo": "/fotos_atletas/atleta_0061_enmanuel_abreu_veranes.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "winner_id": 321,
+          "winner_name": "ENMANUEL ABREU VERANES",
+          "victory_type": "TECH",
+          "red_score": 2,
+          "blue_score": 12,
+          "criterion": "PTS",
+          "winner_master_id": 61
         },
         {
           "id": 423,
@@ -4479,9 +4479,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T17:46:02.318280+00:00",
+  "updated_at": "2026-11-28T17:47:25.132372+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T17:46:01.566938+00:00",
+  "athlete_identity_updated_at": "2026-11-28T17:47:24.028750+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T17:46:02.372348+00:00"
+  "publisher_updated_at": "2026-11-28T17:47:25.219773+00:00"
 }
