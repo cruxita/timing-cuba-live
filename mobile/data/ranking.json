@@ -2,14 +2,14 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T19:58:35.103284+00:00",
+  "updated_at": "2026-11-28T19:58:57.761553+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
     "total_atletas": 54,
     "conteos": {
       "Timing": 0,
-      "Round Robin": 16,
+      "Round Robin": 17,
       "Champions": 0,
       "Llaves UWW": 18
     },
@@ -20,15 +20,15 @@
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
         "campeon": true,
-        "combates": 2,
-        "victorias": 2,
+        "combates": 3,
+        "victorias": 3,
         "derrotas": 0,
-        "falls": 2,
+        "falls": 3,
         "techs": 0,
-        "clasif": 10,
-        "pf": 6,
+        "clasif": 15,
+        "pf": 8,
         "pc": 0,
-        "dif": 6,
+        "dif": 8,
         "estilo": "WW",
         "peso": "28",
         "divisiones": [
@@ -40,8 +40,8 @@
         ],
         "foto": "/fotos_atletas/atleta_0148_adnelis_paola_jay_torres.png",
         "tiene_foto": true,
-        "record": "2-0",
-        "points": 10
+        "record": "3-0",
+        "points": 15
       },
       {
         "posicion": 2,
@@ -416,15 +416,15 @@
         "tag": "MATANZAS",
         "club": "MATANZAS",
         "campeon": false,
-        "combates": 2,
+        "combates": 3,
         "victorias": 1,
-        "derrotas": 1,
+        "derrotas": 2,
         "falls": 1,
         "techs": 0,
         "clasif": 5,
         "pf": 6,
-        "pc": 8,
-        "dif": -2,
+        "pc": 10,
+        "dif": -4,
         "estilo": "WW",
         "peso": "28",
         "divisiones": [
@@ -434,7 +434,7 @@
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0197_hade_birjen_hernandez_silveira.png",
         "tiene_foto": true,
-        "record": "1-1",
+        "record": "1-2",
         "points": 5
       },
       {
