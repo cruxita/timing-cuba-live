@@ -2,18 +2,75 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-28T15:10:52.225786+00:00",
+  "updated_at": "2026-11-28T15:16:14.311988+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
-    "total_atletas": 0,
+    "total_atletas": 2,
     "conteos": {
       "Timing": 0,
-      "Round Robin": 0,
+      "Round Robin": 1,
       "Champions": 0,
       "Llaves UWW": 0
     },
-    "ranking": []
+    "ranking": [
+      {
+        "posicion": 1,
+        "nombre": "ALES ALEJANDRO RODRIGUEZ MENENDEZ",
+        "tag": "CH",
+        "club": "LA HABANA",
+        "campeon": true,
+        "combates": 1,
+        "victorias": 1,
+        "derrotas": 0,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 3,
+        "pf": 13,
+        "pc": 7,
+        "dif": 6,
+        "estilo": "FS",
+        "peso": "26",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U9/10 26 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [
+          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U9/10 26 kg"
+        ],
+        "foto": "/fotos_atletas/atleta_0066_ales_alejandro_rodriguez_menendez.png",
+        "tiene_foto": true,
+        "record": "1-0",
+        "points": 3
+      },
+      {
+        "posicion": 2,
+        "nombre": "DYLAN ALE GONZALEZ CAUSA",
+        "tag": "10O",
+        "club": "LA HABANA",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 0,
+        "derrotas": 1,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 1,
+        "pf": 7,
+        "pc": 13,
+        "dif": -6,
+        "estilo": "FS",
+        "peso": "26",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U9/10 26 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "",
+        "tiene_foto": false,
+        "record": "0-1",
+        "points": 1
+      }
+    ]
   },
   "rankings_por_evento": {}
 }
