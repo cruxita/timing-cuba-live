@@ -1371,7 +1371,7 @@
       "public_name": "Y. CASTILLO",
       "sex": "M",
       "age_group": "U11/12",
-      "weight": "38",
+      "weight": "42",
       "style": "FS",
       "country": "CUB",
       "province": "SANTIAGO DE CUBA",
@@ -1476,7 +1476,7 @@
       "public_name": "Y. PRIOR",
       "sex": "M",
       "age_group": "U11/12",
-      "weight": "42",
+      "weight": "46",
       "style": "FS",
       "country": "CUB",
       "province": "SANTIAGO DE CUBA",
@@ -2774,8 +2774,38 @@
       "club": "",
       "tag": "10O",
       "photo": ""
+    },
+    {
+      "id": 232,
+      "full_name": "ANTONI LAZARO RODRIGUEZ GOMEZ",
+      "public_name": "A. RODRIGUEZ",
+      "sex": "M",
+      "age_group": "U13/15",
+      "weight": "35",
+      "style": "FS",
+      "country": "CUB",
+      "province": "LA HABANA",
+      "municipality": "10O",
+      "club": "",
+      "tag": "10O",
+      "photo": ""
+    },
+    {
+      "id": 233,
+      "full_name": "DANIEL",
+      "public_name": "DANIEL",
+      "sex": "M",
+      "age_group": "U11/12",
+      "weight": "38",
+      "style": "FS",
+      "country": "CUB",
+      "province": "SANTIAGO DE CUBA",
+      "municipality": "SANTIAGO DE CUBA",
+      "club": "",
+      "tag": "SANTIAGO DE CUBA",
+      "photo": "/fotos_atletas/atleta_0233_daniel.png"
     }
   ],
-  "count": 185,
-  "updated_at": "2026-11-27T13:15:51.454393+00:00"
+  "count": 187,
+  "updated_at": "2026-11-28T12:26:07.639591+00:00"
 }
