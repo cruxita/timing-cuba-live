@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 12,
+    "finished_bouts": 13,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -1458,7 +1458,7 @@
           "round": 0,
           "phase": "QUAL",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10026,
             "name": "MAIKOL FABIAN GUILLEN AGUERO",
@@ -1495,13 +1495,13 @@
             "public_name": "L. MACHIN",
             "photo": "/fotos_atletas/atleta_0170_leo_kezme_machin_frontera.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10027,
+          "winner_name": "LEO KEZME MACHIN FRONTERA",
+          "victory_type": "PTS",
+          "red_score": 8,
+          "blue_score": 13,
           "criterion": "QUAL",
-          "winner_master_id": null
+          "winner_master_id": 170
         },
         {
           "id": 2,
@@ -1577,7 +1577,24 @@
             "public_name": "M. DESTRADES",
             "photo": "/fotos_atletas/atleta_0135_maicol_yordan_destrades_oliva.png"
           },
-          "blue": null,
+          "blue": {
+            "id": 10027,
+            "name": "LEO KEZME MACHIN FRONTERA",
+            "full_name": "LEO KEZME MACHIN FRONTERA",
+            "club": "PINAR DEL RÍO",
+            "tag": "PINAR DEL RÍO",
+            "draw": 5,
+            "group": "",
+            "athlete_db_id": 170,
+            "country": "CUB",
+            "province": "PINAR DEL RÍO",
+            "municipality": "PINAR DEL RÍO",
+            "original_event_name": "LEO KEZME MACHIN FRONTERA",
+            "identity_method": "atleta_db_id",
+            "master_id": 170,
+            "public_name": "L. MACHIN",
+            "photo": "/fotos_atletas/atleta_0170_leo_kezme_machin_frontera.png"
+          },
           "winner_id": null,
           "winner_name": "",
           "victory_type": "",
@@ -4445,9 +4462,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T17:34:02.126537+00:00",
+  "updated_at": "2026-11-28T17:35:03.004096+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T17:34:00.763835+00:00",
+  "athlete_identity_updated_at": "2026-11-28T17:35:01.959573+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T17:34:02.200574+00:00"
+  "publisher_updated_at": "2026-11-28T17:35:03.071517+00:00"
 }
