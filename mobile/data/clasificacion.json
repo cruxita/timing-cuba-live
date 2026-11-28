@@ -3,7 +3,7 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-11-28T18:06:10.537157+00:00",
+  "updated_at": "2026-11-28T18:06:33.691132+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
@@ -150,16 +150,16 @@
           "lugar": 3,
           "equipo_key": "MATANZAS",
           "equipo": "MATANZAS",
-          "puntos_combate": 18,
+          "puntos_combate": 23,
           "puntos_uww_posicion": 0,
           "puntos_infantil_posicion": 0,
-          "total_uww": 18,
-          "total_infantil": 18,
+          "total_uww": 23,
+          "total_infantil": 23,
           "oro": 0,
           "plata": 0,
           "bronce": 0,
-          "ganados": 4,
-          "perdidos": 9
+          "ganados": 5,
+          "perdidos": 10
         },
         {
           "lugar": 4,
