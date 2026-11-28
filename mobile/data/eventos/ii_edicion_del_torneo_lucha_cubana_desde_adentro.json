@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 64,
-    "finished_bouts": 22,
+    "finished_bouts": 23,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -399,7 +399,7 @@
           "round": 0,
           "phase": "QUAL",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10010,
             "name": "KEISEL PEREZ GRACIAL",
@@ -436,13 +436,13 @@
             "public_name": "A. MARTINEZ",
             "photo": "/fotos_atletas/atleta_0195_anyel_amet_martinez_cordoba.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10010,
+          "winner_name": "KEISEL PEREZ GRACIAL",
+          "victory_type": "PTS",
+          "red_score": 10,
+          "blue_score": 2,
           "criterion": "QUAL",
-          "winner_master_id": null
+          "winner_master_id": 203
         },
         {
           "id": 5,
@@ -600,7 +600,24 @@
           "phase": "1/4",
           "group": "",
           "status": "pendiente",
-          "red": null,
+          "red": {
+            "id": 10010,
+            "name": "KEISEL PEREZ GRACIAL",
+            "full_name": "KEISEL PEREZ GRACIAL",
+            "club": "MATANZAS",
+            "tag": "MATANZAS",
+            "draw": 11,
+            "group": "",
+            "athlete_db_id": 203,
+            "country": "CUB",
+            "province": "MATANZAS",
+            "municipality": "MATANZAS",
+            "original_event_name": "KEISEL PEREZ GRACIAL",
+            "identity_method": "atleta_db_id",
+            "master_id": 203,
+            "public_name": "K. PEREZ",
+            "photo": "/fotos_atletas/atleta_0203_keisel_perez_gracial.png"
+          },
           "blue": {
             "id": 10001,
             "name": "MICHAEL KIM LOPEZ",
@@ -4496,9 +4513,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-28T19:12:53.565277+00:00",
+  "updated_at": "2026-11-28T19:13:35.020978+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-28T19:12:52.293141+00:00",
+  "athlete_identity_updated_at": "2026-11-28T19:13:34.228628+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-28T19:12:53.628539+00:00"
+  "publisher_updated_at": "2026-11-28T19:13:35.076545+00:00"
 }
