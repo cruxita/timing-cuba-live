@@ -5,7 +5,7 @@
     "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   },
   "source": "Timing Cuba Windows - cartelera_uww.json",
-  "updated_at": "2026-11-28T17:07:27.272690+00:00",
+  "updated_at": "2026-11-28T17:08:47.729578+00:00",
   "categoria_actual": "U11/12",
   "estilo_actual": "FS",
   "mats": [
@@ -15,18 +15,18 @@
   "pendientes": 78,
   "live_activo": true,
   "live": {
-    "timer": "02:25",
+    "timer": "7",
     "red_pts": 2,
-    "blue_pts": 1,
+    "blue_pts": 3,
     "red_badges": "",
     "blue_badges": "",
-    "highlight_win": "RED",
+    "highlight_win": "BLUE",
     "highlight_adv": "",
     "highlight_tied": false,
     "activity_side": "",
     "activity_left": null,
     "mode": "fight",
-    "updated_at": 1795885646.6414363
+    "updated_at": 1795885726.4323359
   },
   "por_mat": {
     "MAT A": [
@@ -72,18 +72,18 @@
         "orden": 16,
         "public_bout_number": 33,
         "live": {
-          "timer": "02:25",
+          "timer": "7",
           "red_pts": 2,
-          "blue_pts": 1,
+          "blue_pts": 3,
           "red_badges": "",
           "blue_badges": "",
-          "highlight_win": "RED",
+          "highlight_win": "BLUE",
           "highlight_adv": "",
           "highlight_tied": false,
           "activity_side": "",
           "activity_left": null,
           "mode": "fight",
-          "updated_at": 1795885646.6414363
+          "updated_at": 1795885726.4323359
         },
         "display_status": "EN COLCHON"
       },
@@ -120,8 +120,8 @@
           "provincia": "CAMAGÜEY",
           "foto": "fotos_atletas/atleta_0216_leduar_gonzalez_herrera.png",
           "descanso_en_curso": true,
-          "descanso_segundos": 988,
-          "descanso_texto": "16:28"
+          "descanso_segundos": 908,
+          "descanso_texto": "15:08"
         },
         "stage": 1,
         "ready": true,
