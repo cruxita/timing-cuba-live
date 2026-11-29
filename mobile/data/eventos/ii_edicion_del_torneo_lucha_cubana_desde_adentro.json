@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 64,
+    "finished_bouts": 65,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -1724,7 +1724,7 @@
       "style": "FS",
       "age_group": "U11/12",
       "weight": "35",
-      "status": "abierta",
+      "status": "finalizado",
       "athletes": [
         {
           "id": 10023,
@@ -2313,7 +2313,7 @@
           "round": 3,
           "phase": "FINAL",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10023,
             "name": "MAICOL YORDAN DESTRADES OLIVA",
@@ -2350,13 +2350,13 @@
             "public_name": "A. ARROYO",
             "photo": "/fotos_atletas/atleta_0001_abrahem_arroyo_cruz.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
+          "winner_id": 10023,
+          "winner_name": "MAICOL YORDAN DESTRADES OLIVA",
+          "victory_type": "FALL",
+          "red_score": 2,
+          "blue_score": 2,
           "criterion": "MAIN",
-          "winner_master_id": null
+          "winner_master_id": 135
         },
         {
           "id": 10,
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-29T00:28:50.918470+00:00",
+  "updated_at": "2026-11-29T00:30:34.199352+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-29T00:28:49.442930+00:00",
+  "athlete_identity_updated_at": "2026-11-29T00:30:32.854087+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-29T00:28:51.013570+00:00"
+  "publisher_updated_at": "2026-11-29T00:30:34.340630+00:00"
 }
