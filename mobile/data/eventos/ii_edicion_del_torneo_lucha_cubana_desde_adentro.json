@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 62,
+    "finished_bouts": 63,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -24,7 +24,7 @@
       "style": "FS",
       "age_group": "U11/12",
       "weight": "28",
-      "status": "abierta",
+      "status": "finalizado",
       "athletes": [
         {
           "id": 10000,
@@ -749,7 +749,7 @@
           "round": 3,
           "phase": "FINAL",
           "group": "",
-          "status": "pendiente",
+          "status": "terminado",
           "red": {
             "id": 10003,
             "name": "ANTHONY BOSQUE SANCHEZ",
@@ -786,13 +786,13 @@
             "public_name": "Y. LOPEZ",
             "photo": "/fotos_atletas/atleta_0091_yuriandy_josue_lopez_mesa.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 10003,
+          "winner_name": "ANTHONY BOSQUE SANCHEZ",
+          "victory_type": "PTS",
+          "red_score": 8,
           "blue_score": 0,
           "criterion": "MAIN",
-          "winner_master_id": null
+          "winner_master_id": 139
         },
         {
           "id": 12,
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-29T00:23:43.168830+00:00",
+  "updated_at": "2026-11-29T00:25:09.230967+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-29T00:23:42.444855+00:00",
+  "athlete_identity_updated_at": "2026-11-29T00:25:08.219073+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-29T00:23:43.205110+00:00"
+  "publisher_updated_at": "2026-11-29T00:25:09.293793+00:00"
 }
