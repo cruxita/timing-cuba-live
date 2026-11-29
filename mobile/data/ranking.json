@@ -2,14 +2,14 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-29T00:32:18.463283+00:00",
+  "updated_at": "2026-11-29T00:33:02.414935+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
     "total_atletas": 63,
     "conteos": {
       "Timing": 0,
-      "Round Robin": 29,
+      "Round Robin": 30,
       "Champions": 0,
       "Llaves UWW": 36
     },
@@ -161,6 +161,35 @@
       },
       {
         "posicion": 6,
+        "nombre": "EAAN CARLOS VIÑA",
+        "tag": "CH",
+        "club": "LA HABANA",
+        "campeon": true,
+        "combates": 2,
+        "victorias": 2,
+        "derrotas": 0,
+        "falls": 2,
+        "techs": 0,
+        "clasif": 10,
+        "pf": 8,
+        "pc": 6,
+        "dif": 2,
+        "estilo": "FS",
+        "peso": "38",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U11/12 38 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [
+          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U11/12 38 kg"
+        ],
+        "foto": "/fotos_atletas/atleta_0060_eaan_carlos_vina.png",
+        "tiene_foto": true,
+        "record": "2-0",
+        "points": 10
+      },
+      {
+        "posicion": 7,
         "nombre": "YEFREE R. PRIOR CARMENATE",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -189,7 +218,7 @@
         "points": 9
       },
       {
-        "posicion": 7,
+        "posicion": 8,
         "nombre": "YAN CARLOS CORREA DOMINGUEZ",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -218,7 +247,7 @@
         "points": 5
       },
       {
-        "posicion": 8,
+        "posicion": 9,
         "nombre": "EIMY EMILY PARIS HERNANDEZ",
         "tag": "CUB",
         "club": "LA HABANA",
@@ -244,35 +273,6 @@
         "foto": "",
         "tiene_foto": false,
         "record": "1-1",
-        "points": 5
-      },
-      {
-        "posicion": 9,
-        "nombre": "EAAN CARLOS VIÑA",
-        "tag": "CH",
-        "club": "LA HABANA",
-        "campeon": true,
-        "combates": 1,
-        "victorias": 1,
-        "derrotas": 0,
-        "falls": 1,
-        "techs": 0,
-        "clasif": 5,
-        "pf": 6,
-        "pc": 6,
-        "dif": 0,
-        "estilo": "FS",
-        "peso": "38",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U11/12 38 kg"
-        ],
-        "division_principal": "",
-        "campeon_en": [
-          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U11/12 38 kg"
-        ],
-        "foto": "/fotos_atletas/atleta_0060_eaan_carlos_vina.png",
-        "tiene_foto": true,
-        "record": "1-0",
         "points": 5
       },
       {
@@ -939,15 +939,15 @@
         "tag": "CH",
         "club": "LA HABANA",
         "campeon": false,
-        "combates": 1,
+        "combates": 2,
         "victorias": 1,
-        "derrotas": 0,
+        "derrotas": 1,
         "falls": 0,
         "techs": 1,
         "clasif": 4,
         "pf": 12,
-        "pc": 2,
-        "dif": 10,
+        "pc": 4,
+        "dif": 8,
         "estilo": "FS",
         "peso": "38",
         "divisiones": [
@@ -957,7 +957,7 @@
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0061_enmanuel_abreu_veranes.png",
         "tiene_foto": true,
-        "record": "1-0",
+        "record": "1-1",
         "points": 4
       },
       {
