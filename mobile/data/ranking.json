@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-29T00:24:06.792573+00:00",
+  "updated_at": "2026-11-29T00:25:53.310178+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
@@ -11,7 +11,7 @@
       "Timing": 0,
       "Round Robin": 29,
       "Champions": 0,
-      "Llaves UWW": 33
+      "Llaves UWW": 34
     },
     "ranking": [
       {
@@ -74,6 +74,35 @@
       },
       {
         "posicion": 3,
+        "nombre": "ANTHONY BOSQUE SANCHEZ",
+        "tag": "CUB",
+        "club": "",
+        "campeon": true,
+        "combates": 3,
+        "victorias": 3,
+        "derrotas": 0,
+        "falls": 2,
+        "techs": 0,
+        "clasif": 13,
+        "pf": 20,
+        "pc": 0,
+        "dif": 20,
+        "estilo": "FS",
+        "peso": "",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|28"
+        ],
+        "division_principal": "",
+        "campeon_en": [
+          "Llaves UWW: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|28"
+        ],
+        "foto": "/fotos_atletas/atleta_0139_anthony_bosque_sanchez.png",
+        "tiene_foto": true,
+        "record": "3-0",
+        "points": 13
+      },
+      {
+        "posicion": 4,
         "nombre": "YEFREE R. PRIOR CARMENATE",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -102,7 +131,7 @@
         "points": 9
       },
       {
-        "posicion": 4,
+        "posicion": 5,
         "nombre": "YAN CARLOS CORREA DOMINGUEZ",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -131,7 +160,7 @@
         "points": 5
       },
       {
-        "posicion": 5,
+        "posicion": 6,
         "nombre": "EIMY EMILY PARIS HERNANDEZ",
         "tag": "CUB",
         "club": "LA HABANA",
@@ -160,7 +189,7 @@
         "points": 5
       },
       {
-        "posicion": 6,
+        "posicion": 7,
         "nombre": "EAAN CARLOS VIÑA",
         "tag": "CH",
         "club": "LA HABANA",
@@ -189,7 +218,7 @@
         "points": 5
       },
       {
-        "posicion": 7,
+        "posicion": 8,
         "nombre": "LESMAILIE",
         "tag": "10O",
         "club": "LA HABANA",
@@ -218,7 +247,7 @@
         "points": 5
       },
       {
-        "posicion": 8,
+        "posicion": 9,
         "nombre": "JEISHON ANTUAN MIRANDA GONZALEZ",
         "tag": "CH",
         "club": "LA HABANA",
@@ -247,7 +276,7 @@
         "points": 4
       },
       {
-        "posicion": 9,
+        "posicion": 10,
         "nombre": "ANDERSON OLIVA RAMIREZ",
         "tag": "PINAR DEL RÍO",
         "club": "PINAR DEL RÍO",
@@ -276,7 +305,7 @@
         "points": 4
       },
       {
-        "posicion": 10,
+        "posicion": 11,
         "nombre": "ALES ALEJANDRO RODRIGUEZ MENENDEZ",
         "tag": "CH",
         "club": "LA HABANA",
@@ -305,7 +334,7 @@
         "points": 3
       },
       {
-        "posicion": 11,
+        "posicion": 12,
         "nombre": "ANTONI LAZARO RODRIGUEZ GOMEZ",
         "tag": "10O",
         "club": "LA HABANA",
@@ -334,7 +363,7 @@
         "points": 3
       },
       {
-        "posicion": 12,
+        "posicion": 13,
         "nombre": "DAICELIN ROJA RODRIGUEZ",
         "tag": "PINAR DEL RÍO",
         "club": "PINAR DEL RÍO",
@@ -361,7 +390,7 @@
         "points": 15
       },
       {
-        "posicion": 13,
+        "posicion": 14,
         "nombre": "ERIC BRAYAN MESA MONTERREY",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -385,33 +414,6 @@
         "foto": "/fotos_atletas/atleta_0177_eric_brayan_mesa_monterrey.png",
         "tiene_foto": true,
         "record": "2-1",
-        "points": 10
-      },
-      {
-        "posicion": 14,
-        "nombre": "ANTHONY BOSQUE SANCHEZ",
-        "tag": "CUB",
-        "club": "",
-        "campeon": false,
-        "combates": 2,
-        "victorias": 2,
-        "derrotas": 0,
-        "falls": 2,
-        "techs": 0,
-        "clasif": 10,
-        "pf": 12,
-        "pc": 0,
-        "dif": 12,
-        "estilo": "FS",
-        "peso": "",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS|U11/12|28"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0139_anthony_bosque_sanchez.png",
-        "tiene_foto": true,
-        "record": "2-0",
         "points": 10
       },
       {
@@ -609,15 +611,15 @@
         "tag": "10O",
         "club": "",
         "campeon": false,
-        "combates": 2,
+        "combates": 3,
         "victorias": 2,
-        "derrotas": 0,
+        "derrotas": 1,
         "falls": 1,
         "techs": 0,
         "clasif": 8,
         "pf": 8,
-        "pc": 0,
-        "dif": 8,
+        "pc": 8,
+        "dif": 0,
         "estilo": "FS",
         "peso": "",
         "divisiones": [
@@ -627,7 +629,7 @@
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0091_yuriandy_josue_lopez_mesa.png",
         "tiene_foto": true,
-        "record": "2-0",
+        "record": "2-1",
         "points": 8
       },
       {
