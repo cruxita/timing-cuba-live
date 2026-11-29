@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 66,
+    "finished_bouts": 67,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -2867,7 +2867,7 @@
           "round": 3,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 325,
             "name": "NEYMAR ANDRES",
@@ -2904,13 +2904,13 @@
             "public_name": "A. LOPEZ",
             "photo": "/fotos_atletas/atleta_0152_andriu_disney_lopez_garcia.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
-          "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "winner_id": 325,
+          "winner_name": "NEYMAR ANDRES",
+          "victory_type": "PTS",
+          "red_score": 4,
+          "blue_score": 3,
+          "criterion": "PTS",
+          "winner_master_id": 78
         }
       ],
       "group_bouts": [],
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-29T00:42:48.192784+00:00",
+  "updated_at": "2026-11-29T00:43:53.286239+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-29T00:42:47.369364+00:00",
+  "athlete_identity_updated_at": "2026-11-29T00:43:52.608835+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-29T00:42:48.254737+00:00"
+  "publisher_updated_at": "2026-11-29T00:43:53.320993+00:00"
 }
