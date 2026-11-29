@@ -9,7 +9,7 @@
     "divisions": 17,
     "athlete_registrations": 69,
     "bouts": 70,
-    "finished_bouts": 65,
+    "finished_bouts": 66,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -2640,7 +2640,7 @@
           "round": 3,
           "phase": "",
           "group": "",
-          "status": "pendiente",
+          "status": "finalizado",
           "red": {
             "id": 322,
             "name": "EAAN CARLOS VIÑA",
@@ -2677,13 +2677,13 @@
             "public_name": "E. ABREU",
             "photo": "/fotos_atletas/atleta_0061_enmanuel_abreu_veranes.png"
           },
-          "winner_id": null,
-          "winner_name": "",
-          "victory_type": "",
-          "red_score": 0,
+          "winner_id": 322,
+          "winner_name": "EAAN CARLOS VIÑA",
+          "victory_type": "FALL",
+          "red_score": 2,
           "blue_score": 0,
-          "criterion": "",
-          "winner_master_id": null
+          "criterion": "DIRECT",
+          "winner_master_id": 60
         }
       ],
       "group_bouts": [],
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-29T00:31:36.498971+00:00",
+  "updated_at": "2026-11-29T00:33:03.003900+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-29T00:31:35.530869+00:00",
+  "athlete_identity_updated_at": "2026-11-29T00:33:01.776891+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-29T00:31:36.552291+00:00"
+  "publisher_updated_at": "2026-11-29T00:33:03.058528+00:00"
 }
