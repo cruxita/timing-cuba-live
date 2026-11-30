@@ -3,7 +3,7 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-11-30T07:58:23.644443+00:00",
+  "updated_at": "2026-11-30T14:03:31.992958+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
@@ -74,7 +74,155 @@
           "ganados": 3,
           "perdidos": 2
         }
-      ]
+      ],
+      "por_estilo": {
+        "GENERAL": {
+          "evento": "FESTIVAL ESCOLAR DE LUCHA",
+          "estilo": "GENERAL",
+          "total_equipos": 4,
+          "equipos": [
+            {
+              "lugar": 1,
+              "equipo_key": "10O",
+              "equipo": "10O",
+              "puntos_combate": 70,
+              "puntos_uww_posicion": 152,
+              "puntos_infantil_posicion": 56,
+              "total_uww": 222,
+              "total_infantil": 126,
+              "oro": 2,
+              "plata": 3,
+              "bronce": 2,
+              "ganados": 17,
+              "perdidos": 15
+            },
+            {
+              "lugar": 2,
+              "equipo_key": "CH",
+              "equipo": "CH",
+              "puntos_combate": 64,
+              "puntos_uww_posicion": 150,
+              "puntos_infantil_posicion": 60,
+              "total_uww": 214,
+              "total_infantil": 124,
+              "oro": 4,
+              "plata": 1,
+              "bronce": 2,
+              "ganados": 14,
+              "perdidos": 16
+            },
+            {
+              "lugar": 3,
+              "equipo_key": "CERRO",
+              "equipo": "CERRO",
+              "puntos_combate": 0,
+              "puntos_uww_posicion": 35,
+              "puntos_infantil_posicion": 14,
+              "total_uww": 35,
+              "total_infantil": 14,
+              "oro": 0,
+              "plata": 1,
+              "bronce": 1,
+              "ganados": 0,
+              "perdidos": 1
+            },
+            {
+              "lugar": 4,
+              "equipo_key": "HV",
+              "equipo": "HV",
+              "puntos_combate": 14,
+              "puntos_uww_posicion": 20,
+              "puntos_infantil_posicion": 8,
+              "total_uww": 34,
+              "total_infantil": 22,
+              "oro": 0,
+              "plata": 1,
+              "bronce": 0,
+              "ganados": 3,
+              "perdidos": 2
+            }
+          ]
+        },
+        "FS": {
+          "evento": "FESTIVAL ESCOLAR DE LUCHA",
+          "estilo": "FS",
+          "total_equipos": 4,
+          "equipos": [
+            {
+              "lugar": 1,
+              "equipo_key": "10O",
+              "equipo": "10O",
+              "puntos_combate": 70,
+              "puntos_uww_posicion": 152,
+              "puntos_infantil_posicion": 56,
+              "total_uww": 222,
+              "total_infantil": 126,
+              "oro": 2,
+              "plata": 3,
+              "bronce": 2,
+              "ganados": 17,
+              "perdidos": 15
+            },
+            {
+              "lugar": 2,
+              "equipo_key": "CH",
+              "equipo": "CH",
+              "puntos_combate": 64,
+              "puntos_uww_posicion": 150,
+              "puntos_infantil_posicion": 60,
+              "total_uww": 214,
+              "total_infantil": 124,
+              "oro": 4,
+              "plata": 1,
+              "bronce": 2,
+              "ganados": 14,
+              "perdidos": 16
+            },
+            {
+              "lugar": 3,
+              "equipo_key": "CERRO",
+              "equipo": "CERRO",
+              "puntos_combate": 0,
+              "puntos_uww_posicion": 35,
+              "puntos_infantil_posicion": 14,
+              "total_uww": 35,
+              "total_infantil": 14,
+              "oro": 0,
+              "plata": 1,
+              "bronce": 1,
+              "ganados": 0,
+              "perdidos": 1
+            },
+            {
+              "lugar": 4,
+              "equipo_key": "HV",
+              "equipo": "HV",
+              "puntos_combate": 14,
+              "puntos_uww_posicion": 20,
+              "puntos_infantil_posicion": 8,
+              "total_uww": 34,
+              "total_infantil": 22,
+              "oro": 0,
+              "plata": 1,
+              "bronce": 0,
+              "ganados": 3,
+              "perdidos": 2
+            }
+          ]
+        },
+        "WW": {
+          "evento": "FESTIVAL ESCOLAR DE LUCHA",
+          "estilo": "WW",
+          "total_equipos": 0,
+          "equipos": []
+        },
+        "GR": {
+          "evento": "FESTIVAL ESCOLAR DE LUCHA",
+          "estilo": "GR",
+          "total_equipos": 0,
+          "equipos": []
+        }
+      }
     },
     "TODOS VS TODOS": {
       "evento": "TODOS VS TODOS",
@@ -110,118 +258,430 @@
           "ganados": 4,
           "perdidos": 0
         }
-      ]
+      ],
+      "por_estilo": {
+        "GENERAL": {
+          "evento": "TODOS VS TODOS",
+          "estilo": "GENERAL",
+          "total_equipos": 2,
+          "equipos": [
+            {
+              "lugar": 1,
+              "equipo_key": "CH",
+              "equipo": "CH",
+              "puntos_combate": 53,
+              "puntos_uww_posicion": 60,
+              "puntos_infantil_posicion": 24,
+              "total_uww": 113,
+              "total_infantil": 77,
+              "oro": 1,
+              "plata": 1,
+              "bronce": 1,
+              "ganados": 11,
+              "perdidos": 12
+            },
+            {
+              "lugar": 2,
+              "equipo_key": "10O",
+              "equipo": "10O",
+              "puntos_combate": 18,
+              "puntos_uww_posicion": 50,
+              "puntos_infantil_posicion": 20,
+              "total_uww": 68,
+              "total_infantil": 38,
+              "oro": 2,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 4,
+              "perdidos": 0
+            }
+          ]
+        },
+        "FS": {
+          "evento": "TODOS VS TODOS",
+          "estilo": "FS",
+          "total_equipos": 2,
+          "equipos": [
+            {
+              "lugar": 1,
+              "equipo_key": "CH",
+              "equipo": "CH",
+              "puntos_combate": 53,
+              "puntos_uww_posicion": 60,
+              "puntos_infantil_posicion": 24,
+              "total_uww": 113,
+              "total_infantil": 77,
+              "oro": 1,
+              "plata": 1,
+              "bronce": 1,
+              "ganados": 11,
+              "perdidos": 12
+            },
+            {
+              "lugar": 2,
+              "equipo_key": "10O",
+              "equipo": "10O",
+              "puntos_combate": 18,
+              "puntos_uww_posicion": 50,
+              "puntos_infantil_posicion": 20,
+              "total_uww": 68,
+              "total_infantil": 38,
+              "oro": 2,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 4,
+              "perdidos": 0
+            }
+          ]
+        },
+        "WW": {
+          "evento": "TODOS VS TODOS",
+          "estilo": "WW",
+          "total_equipos": 0,
+          "equipos": []
+        },
+        "GR": {
+          "evento": "TODOS VS TODOS",
+          "estilo": "GR",
+          "total_equipos": 0,
+          "equipos": []
+        }
+      }
     },
     "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO": {
       "evento": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO",
-      "total_equipos": 7,
+      "total_equipos": 5,
       "equipos": [
         {
           "lugar": 1,
-          "equipo_key": "LA HABANA",
-          "equipo": "LA HABANA",
-          "puntos_combate": 185,
-          "puntos_uww_posicion": 0,
-          "puntos_infantil_posicion": 0,
-          "total_uww": 185,
-          "total_infantil": 185,
-          "oro": 0,
-          "plata": 0,
-          "bronce": 0,
-          "ganados": 42,
-          "perdidos": 34
+          "equipo_key": "SANTIAGO DE CUBA",
+          "equipo": "SANTIAGO DE CUBA",
+          "puntos_combate": 191,
+          "puntos_uww_posicion": 390,
+          "puntos_infantil_posicion": 148,
+          "total_uww": 581,
+          "total_infantil": 339,
+          "oro": 8,
+          "plata": 4,
+          "bronce": 6,
+          "ganados": 41,
+          "perdidos": 18
         },
         {
           "lugar": 2,
-          "equipo_key": "SANTIAGO DE CUBA",
-          "equipo": "SANTIAGO DE CUBA",
-          "puntos_combate": 183,
-          "puntos_uww_posicion": 0,
-          "puntos_infantil_posicion": 0,
-          "total_uww": 183,
-          "total_infantil": 183,
-          "oro": 0,
-          "plata": 0,
-          "bronce": 0,
-          "ganados": 38,
-          "perdidos": 16
+          "equipo_key": "LA HABANA",
+          "equipo": "LA HABANA",
+          "puntos_combate": 160,
+          "puntos_uww_posicion": 401,
+          "puntos_infantil_posicion": 130,
+          "total_uww": 561,
+          "total_infantil": 290,
+          "oro": 5,
+          "plata": 7,
+          "bronce": 4,
+          "ganados": 37,
+          "perdidos": 29
         },
         {
           "lugar": 3,
           "equipo_key": "PINAR DEL RIO",
           "equipo": "PINAR DEL RÍO",
-          "puntos_combate": 75,
-          "puntos_uww_posicion": 0,
-          "puntos_infantil_posicion": 0,
-          "total_uww": 75,
-          "total_infantil": 75,
-          "oro": 0,
-          "plata": 0,
-          "bronce": 0,
+          "puntos_combate": 77,
+          "puntos_uww_posicion": 168,
+          "puntos_infantil_posicion": 48,
+          "total_uww": 245,
+          "total_infantil": 125,
+          "oro": 1,
+          "plata": 1,
+          "bronce": 5,
           "ganados": 16,
-          "perdidos": 23
+          "perdidos": 20
         },
         {
           "lugar": 4,
           "equipo_key": "MATANZAS",
           "equipo": "MATANZAS",
-          "puntos_combate": 57,
-          "puntos_uww_posicion": 0,
-          "puntos_infantil_posicion": 0,
-          "total_uww": 57,
-          "total_infantil": 57,
+          "puntos_combate": 59,
+          "puntos_uww_posicion": 164,
+          "puntos_infantil_posicion": 22,
+          "total_uww": 223,
+          "total_infantil": 81,
           "oro": 0,
-          "plata": 0,
-          "bronce": 0,
+          "plata": 2,
+          "bronce": 1,
           "ganados": 12,
-          "perdidos": 33
+          "perdidos": 35
         },
         {
           "lugar": 5,
           "equipo_key": "CAMAGUEY",
           "equipo": "CAMAGÜEY",
           "puntos_combate": 10,
-          "puntos_uww_posicion": 0,
+          "puntos_uww_posicion": 29,
           "puntos_infantil_posicion": 0,
-          "total_uww": 10,
+          "total_uww": 39,
           "total_infantil": 10,
           "oro": 0,
           "plata": 0,
           "bronce": 0,
           "ganados": 2,
           "perdidos": 6
-        },
-        {
-          "lugar": 6,
-          "equipo_key": "10O",
-          "equipo": "10O",
-          "puntos_combate": 8,
-          "puntos_uww_posicion": 0,
-          "puntos_infantil_posicion": 0,
-          "total_uww": 8,
-          "total_infantil": 8,
-          "oro": 0,
-          "plata": 0,
-          "bronce": 0,
-          "ganados": 2,
-          "perdidos": 1
-        },
-        {
-          "lugar": 7,
-          "equipo_key": "CH",
-          "equipo": "CH",
-          "puntos_combate": 3,
-          "puntos_uww_posicion": 0,
-          "puntos_infantil_posicion": 0,
-          "total_uww": 3,
-          "total_infantil": 3,
-          "oro": 0,
-          "plata": 0,
-          "bronce": 0,
-          "ganados": 1,
-          "perdidos": 0
         }
-      ]
+      ],
+      "por_estilo": {
+        "GENERAL": {
+          "evento": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO",
+          "estilo": "GENERAL",
+          "total_equipos": 5,
+          "equipos": [
+            {
+              "lugar": 1,
+              "equipo_key": "SANTIAGO DE CUBA",
+              "equipo": "SANTIAGO DE CUBA",
+              "puntos_combate": 191,
+              "puntos_uww_posicion": 390,
+              "puntos_infantil_posicion": 148,
+              "total_uww": 581,
+              "total_infantil": 339,
+              "oro": 8,
+              "plata": 4,
+              "bronce": 6,
+              "ganados": 41,
+              "perdidos": 18
+            },
+            {
+              "lugar": 2,
+              "equipo_key": "LA HABANA",
+              "equipo": "LA HABANA",
+              "puntos_combate": 160,
+              "puntos_uww_posicion": 401,
+              "puntos_infantil_posicion": 130,
+              "total_uww": 561,
+              "total_infantil": 290,
+              "oro": 5,
+              "plata": 7,
+              "bronce": 4,
+              "ganados": 37,
+              "perdidos": 29
+            },
+            {
+              "lugar": 3,
+              "equipo_key": "PINAR DEL RIO",
+              "equipo": "PINAR DEL RÍO",
+              "puntos_combate": 77,
+              "puntos_uww_posicion": 168,
+              "puntos_infantil_posicion": 48,
+              "total_uww": 245,
+              "total_infantil": 125,
+              "oro": 1,
+              "plata": 1,
+              "bronce": 5,
+              "ganados": 16,
+              "perdidos": 20
+            },
+            {
+              "lugar": 4,
+              "equipo_key": "MATANZAS",
+              "equipo": "MATANZAS",
+              "puntos_combate": 59,
+              "puntos_uww_posicion": 164,
+              "puntos_infantil_posicion": 22,
+              "total_uww": 223,
+              "total_infantil": 81,
+              "oro": 0,
+              "plata": 2,
+              "bronce": 1,
+              "ganados": 12,
+              "perdidos": 35
+            },
+            {
+              "lugar": 5,
+              "equipo_key": "CAMAGUEY",
+              "equipo": "CAMAGÜEY",
+              "puntos_combate": 10,
+              "puntos_uww_posicion": 29,
+              "puntos_infantil_posicion": 0,
+              "total_uww": 39,
+              "total_infantil": 10,
+              "oro": 0,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 2,
+              "perdidos": 6
+            }
+          ]
+        },
+        "FS": {
+          "evento": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO",
+          "estilo": "FS",
+          "total_equipos": 5,
+          "equipos": [
+            {
+              "lugar": 1,
+              "equipo_key": "SANTIAGO DE CUBA",
+              "equipo": "SANTIAGO DE CUBA",
+              "puntos_combate": 104,
+              "puntos_uww_posicion": 248,
+              "puntos_infantil_posicion": 96,
+              "total_uww": 352,
+              "total_infantil": 200,
+              "oro": 5,
+              "plata": 2,
+              "bronce": 5,
+              "ganados": 22,
+              "perdidos": 10
+            },
+            {
+              "lugar": 2,
+              "equipo_key": "LA HABANA",
+              "equipo": "LA HABANA",
+              "puntos_combate": 76,
+              "puntos_uww_posicion": 238,
+              "puntos_infantil_posicion": 80,
+              "total_uww": 314,
+              "total_infantil": 156,
+              "oro": 2,
+              "plata": 6,
+              "bronce": 2,
+              "ganados": 18,
+              "perdidos": 17
+            },
+            {
+              "lugar": 3,
+              "equipo_key": "PINAR DEL RIO",
+              "equipo": "PINAR DEL RÍO",
+              "puntos_combate": 38,
+              "puntos_uww_posicion": 108,
+              "puntos_infantil_posicion": 28,
+              "total_uww": 146,
+              "total_infantil": 66,
+              "oro": 1,
+              "plata": 0,
+              "bronce": 3,
+              "ganados": 8,
+              "perdidos": 13
+            },
+            {
+              "lugar": 4,
+              "equipo_key": "MATANZAS",
+              "equipo": "MATANZAS",
+              "puntos_combate": 18,
+              "puntos_uww_posicion": 38,
+              "puntos_infantil_posicion": 0,
+              "total_uww": 56,
+              "total_infantil": 18,
+              "oro": 0,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 4,
+              "perdidos": 10
+            },
+            {
+              "lugar": 5,
+              "equipo_key": "CAMAGUEY",
+              "equipo": "CAMAGÜEY",
+              "puntos_combate": 5,
+              "puntos_uww_posicion": 17,
+              "puntos_infantil_posicion": 0,
+              "total_uww": 22,
+              "total_infantil": 5,
+              "oro": 0,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 1,
+              "perdidos": 3
+            }
+          ]
+        },
+        "WW": {
+          "evento": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO",
+          "estilo": "WW",
+          "total_equipos": 5,
+          "equipos": [
+            {
+              "lugar": 1,
+              "equipo_key": "LA HABANA",
+              "equipo": "LA HABANA",
+              "puntos_combate": 84,
+              "puntos_uww_posicion": 163,
+              "puntos_infantil_posicion": 50,
+              "total_uww": 247,
+              "total_infantil": 134,
+              "oro": 3,
+              "plata": 1,
+              "bronce": 2,
+              "ganados": 19,
+              "perdidos": 12
+            },
+            {
+              "lugar": 2,
+              "equipo_key": "SANTIAGO DE CUBA",
+              "equipo": "SANTIAGO DE CUBA",
+              "puntos_combate": 87,
+              "puntos_uww_posicion": 142,
+              "puntos_infantil_posicion": 52,
+              "total_uww": 229,
+              "total_infantil": 139,
+              "oro": 3,
+              "plata": 2,
+              "bronce": 1,
+              "ganados": 19,
+              "perdidos": 8
+            },
+            {
+              "lugar": 3,
+              "equipo_key": "MATANZAS",
+              "equipo": "MATANZAS",
+              "puntos_combate": 41,
+              "puntos_uww_posicion": 126,
+              "puntos_infantil_posicion": 22,
+              "total_uww": 167,
+              "total_infantil": 63,
+              "oro": 0,
+              "plata": 2,
+              "bronce": 1,
+              "ganados": 8,
+              "perdidos": 25
+            },
+            {
+              "lugar": 4,
+              "equipo_key": "PINAR DEL RIO",
+              "equipo": "PINAR DEL RÍO",
+              "puntos_combate": 39,
+              "puntos_uww_posicion": 60,
+              "puntos_infantil_posicion": 20,
+              "total_uww": 99,
+              "total_infantil": 59,
+              "oro": 0,
+              "plata": 1,
+              "bronce": 2,
+              "ganados": 8,
+              "perdidos": 7
+            },
+            {
+              "lugar": 5,
+              "equipo_key": "CAMAGUEY",
+              "equipo": "CAMAGÜEY",
+              "puntos_combate": 5,
+              "puntos_uww_posicion": 12,
+              "puntos_infantil_posicion": 0,
+              "total_uww": 17,
+              "total_infantil": 5,
+              "oro": 0,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 1,
+              "perdidos": 3
+            }
+          ]
+        },
+        "GR": {
+          "evento": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO",
+          "estilo": "GR",
+          "total_equipos": 0,
+          "equipos": []
+        }
+      }
     }
   }
 }
