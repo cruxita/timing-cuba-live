@@ -6,7 +6,7 @@
       "public_name": "A. ARROYO",
       "sex": "M",
       "age_group": "U11/12",
-      "weight": "32",
+      "weight": "35",
       "style": "FS",
       "country": "CUB",
       "province": "LA HABANA",
@@ -1450,9 +1450,9 @@
       "style": "FS",
       "country": "CUB",
       "province": "SANTIAGO DE CUBA",
-      "municipality": "",
+      "municipality": "SANTIAGO DE CUBA",
       "club": "",
-      "tag": "CUB",
+      "tag": "SANTIAGO DE CUBA",
       "photo": "/fotos_atletas/atleta_0142_leonid_jesus_rodriguez_hernandez.png"
     },
     {
@@ -2461,21 +2461,6 @@
       "photo": ""
     },
     {
-      "id": 211,
-      "full_name": "DELIANIS SOULET FERMIN",
-      "public_name": "D. SOULET",
-      "sex": "F",
-      "age_group": "U11/12",
-      "weight": "31",
-      "style": "WW",
-      "country": "CUB",
-      "province": "MATANZAS",
-      "municipality": "MATANZAS",
-      "club": "",
-      "tag": "MATANZAS",
-      "photo": ""
-    },
-    {
       "id": 212,
       "full_name": "EVANGELINE RODRIGUEZ LEYVA",
       "public_name": "E. RODRIGUEZ",
@@ -2881,6 +2866,6 @@
       "photo": ""
     }
   ],
-  "count": 192,
-  "updated_at": "2026-11-29T10:49:07.242614+00:00"
+  "count": 191,
+  "updated_at": "2026-11-30T03:47:52.464587+00:00"
 }
