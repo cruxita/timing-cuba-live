@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-29T10:49:46.961946+00:00",
+  "updated_at": "2026-11-30T03:47:53.596100+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
@@ -161,6 +161,35 @@
       },
       {
         "posicion": 6,
+        "nombre": "NAHIA C. AGRAMONTE MARTINEZ",
+        "tag": "PROY EL HUESO",
+        "club": "LA HABANA",
+        "campeon": true,
+        "combates": 2,
+        "victorias": 2,
+        "derrotas": 0,
+        "falls": 2,
+        "techs": 0,
+        "clasif": 10,
+        "pf": 12,
+        "pc": 0,
+        "dif": 12,
+        "estilo": "WW",
+        "peso": "46",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 46 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [
+          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 46 kg"
+        ],
+        "foto": "/fotos_atletas/atleta_0190_nahia_c_agramonte_martinez.png",
+        "tiene_foto": true,
+        "record": "2-0",
+        "points": 10
+      },
+      {
+        "posicion": 7,
         "nombre": "EAAN CARLOS VIÑA",
         "tag": "CH",
         "club": "LA HABANA",
@@ -189,7 +218,7 @@
         "points": 10
       },
       {
-        "posicion": 7,
+        "posicion": 8,
         "nombre": "YEFREE R. PRIOR CARMENATE",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -218,7 +247,7 @@
         "points": 9
       },
       {
-        "posicion": 8,
+        "posicion": 9,
         "nombre": "YAN CARLOS CORREA DOMINGUEZ",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -244,35 +273,6 @@
         "foto": "/fotos_atletas/atleta_0131_yan_carlos_correa_dominguez.png",
         "tiene_foto": true,
         "record": "1-0",
-        "points": 5
-      },
-      {
-        "posicion": 9,
-        "nombre": "EIMY EMILY PARIS HERNANDEZ",
-        "tag": "CUB",
-        "club": "LA HABANA",
-        "campeon": true,
-        "combates": 2,
-        "victorias": 1,
-        "derrotas": 1,
-        "falls": 1,
-        "techs": 0,
-        "clasif": 5,
-        "pf": 8,
-        "pc": 4,
-        "dif": 4,
-        "estilo": "WW",
-        "peso": "46",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 46 kg"
-        ],
-        "division_principal": "",
-        "campeon_en": [
-          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 46 kg"
-        ],
-        "foto": "",
-        "tiene_foto": false,
-        "record": "1-1",
         "points": 5
       },
       {
@@ -531,7 +531,7 @@
       {
         "posicion": 19,
         "nombre": "LEONID JESUS RODRIGUEZ HERNANDEZ",
-        "tag": "CUB",
+        "tag": "SANTIAGO DE CUBA",
         "club": "",
         "campeon": false,
         "combates": 3,
@@ -881,33 +881,6 @@
       },
       {
         "posicion": 32,
-        "nombre": "NAHIA C. AGRAMONTE MARTINEZ",
-        "tag": "PROY EL HUESO",
-        "club": "LA HABANA",
-        "campeon": false,
-        "combates": 2,
-        "victorias": 1,
-        "derrotas": 1,
-        "falls": 1,
-        "techs": 0,
-        "clasif": 5,
-        "pf": 4,
-        "pc": 8,
-        "dif": -4,
-        "estilo": "WW",
-        "peso": "46",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 46 kg"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0190_nahia_c_agramonte_martinez.png",
-        "tiene_foto": true,
-        "record": "1-1",
-        "points": 5
-      },
-      {
-        "posicion": 33,
         "nombre": "LEDUAR GONZALEZ HERRERA",
         "tag": "CAMAGÜEY",
         "club": "",
@@ -934,7 +907,7 @@
         "points": 5
       },
       {
-        "posicion": 34,
+        "posicion": 33,
         "nombre": "ENMANUEL ABREU VERANES",
         "tag": "CH",
         "club": "LA HABANA",
@@ -961,7 +934,7 @@
         "points": 4
       },
       {
-        "posicion": 35,
+        "posicion": 34,
         "nombre": "ALEXANDER CASTRO QUINTANA",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -988,7 +961,7 @@
         "points": 4
       },
       {
-        "posicion": 36,
+        "posicion": 35,
         "nombre": "LEO KEZME MACHIN FRONTERA",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -1015,7 +988,7 @@
         "points": 3
       },
       {
-        "posicion": 37,
+        "posicion": 36,
         "nombre": "JHON EDI MATOS JORGE",
         "tag": "MATANZAS",
         "club": "",
@@ -1042,7 +1015,7 @@
         "points": 3
       },
       {
-        "posicion": 38,
+        "posicion": 37,
         "nombre": "KEISEL PEREZ GRACIAL",
         "tag": "MATANZAS",
         "club": "",
@@ -1069,7 +1042,7 @@
         "points": 3
       },
       {
-        "posicion": 39,
+        "posicion": 38,
         "nombre": "JHOSTIN DIAZ PORTU",
         "tag": "CERRO",
         "club": "",
@@ -1096,7 +1069,7 @@
         "points": 3
       },
       {
-        "posicion": 40,
+        "posicion": 39,
         "nombre": "JOSE LUIS ARIAS HERDANDEZ",
         "tag": "CUB",
         "club": "",
@@ -1123,7 +1096,7 @@
         "points": 3
       },
       {
-        "posicion": 41,
+        "posicion": 40,
         "nombre": "NEYMAR ANDRES TAMARIT GONZALEZ",
         "tag": "10O",
         "club": "LA HABANA",
@@ -1150,7 +1123,7 @@
         "points": 3
       },
       {
-        "posicion": 42,
+        "posicion": 41,
         "nombre": "RONMY PANIS HERNANDEZ",
         "tag": "CUB",
         "club": "",
@@ -1177,7 +1150,7 @@
         "points": 1
       },
       {
-        "posicion": 43,
+        "posicion": 42,
         "nombre": "MAIKOL FABIAN GUILLEN AGUERO",
         "tag": "CUB",
         "club": "",
@@ -1204,7 +1177,7 @@
         "points": 1
       },
       {
-        "posicion": 44,
+        "posicion": 43,
         "nombre": "DANIEL",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -1231,7 +1204,7 @@
         "points": 1
       },
       {
-        "posicion": 45,
+        "posicion": 44,
         "nombre": "DYLAN ALE GONZALEZ CAUSA",
         "tag": "10O",
         "club": "LA HABANA",
@@ -1258,7 +1231,7 @@
         "points": 1
       },
       {
-        "posicion": 46,
+        "posicion": 45,
         "nombre": "ALAIN PEREZ PITA",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -1285,7 +1258,7 @@
         "points": 1
       },
       {
-        "posicion": 47,
+        "posicion": 46,
         "nombre": "YESANDER CASTILLO BORRERO",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -1312,7 +1285,7 @@
         "points": 1
       },
       {
-        "posicion": 48,
+        "posicion": 47,
         "nombre": "ANDRIU DISNEY LOPEZ GARCIA",
         "tag": "CH",
         "club": "LA HABANA",
@@ -1339,7 +1312,7 @@
         "points": 1
       },
       {
-        "posicion": 49,
+        "posicion": 48,
         "nombre": "LEOSBEL BLANCO ALVAREZ",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -1366,7 +1339,7 @@
         "points": 1
       },
       {
-        "posicion": 50,
+        "posicion": 49,
         "nombre": "FRANK MARTINEZ LABRADA",
         "tag": "CH",
         "club": "LA HABANA",
@@ -1393,7 +1366,7 @@
         "points": 1
       },
       {
-        "posicion": 51,
+        "posicion": 50,
         "nombre": "OSNIEL MACIAS ARIAS",
         "tag": "MATANZAS",
         "club": "",
@@ -1420,7 +1393,7 @@
         "points": 1
       },
       {
-        "posicion": 52,
+        "posicion": 51,
         "nombre": "ANYEL AMET MARTINEZ CORDOBA",
         "tag": "MATANZAS",
         "club": "",
@@ -1447,7 +1420,7 @@
         "points": 1
       },
       {
-        "posicion": 53,
+        "posicion": 52,
         "nombre": "AMAURY PEREZ PITA",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -1474,7 +1447,7 @@
         "points": 1
       },
       {
-        "posicion": 54,
+        "posicion": 53,
         "nombre": "DAVIS RAMON MONTERO HERNANDEZ",
         "tag": "MATANZAS",
         "club": "",
@@ -1501,7 +1474,7 @@
         "points": 0
       },
       {
-        "posicion": 55,
+        "posicion": 54,
         "nombre": "YEREN ELIAS COLL",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -1528,7 +1501,7 @@
         "points": 0
       },
       {
-        "posicion": 56,
+        "posicion": 55,
         "nombre": "DIOSBEL PEREZ HERRERA",
         "tag": "MATANZAS",
         "club": "",
@@ -1555,7 +1528,7 @@
         "points": 0
       },
       {
-        "posicion": 57,
+        "posicion": 56,
         "nombre": "ARIEDNA LEYVA FROMETA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -1582,7 +1555,7 @@
         "points": 0
       },
       {
-        "posicion": 58,
+        "posicion": 57,
         "nombre": "BALDIEL ERNESTO IZQUIERDO PITERS",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -1609,7 +1582,7 @@
         "points": 0
       },
       {
-        "posicion": 59,
+        "posicion": 58,
         "nombre": "ARIEL AMAURY GARCIA MARCHENA",
         "tag": "CH",
         "club": "",
@@ -1636,7 +1609,7 @@
         "points": 0
       },
       {
-        "posicion": 60,
+        "posicion": 59,
         "nombre": "MATTEO ORTIZ ARRIETE",
         "tag": "CH",
         "club": "LA HABANA",
@@ -1663,7 +1636,7 @@
         "points": 0
       },
       {
-        "posicion": 61,
+        "posicion": 60,
         "nombre": "ANGELO VERANES KASESE",
         "tag": "SANTIAGO DE CUBA",
         "club": "SANTIAGO DE CUBA",
@@ -1690,7 +1663,7 @@
         "points": 0
       },
       {
-        "posicion": 62,
+        "posicion": 61,
         "nombre": "MAYKOL MACHADO ZUÑIGA",
         "tag": "CH",
         "club": "LA HABANA",
@@ -1714,6 +1687,33 @@
         "foto": "/fotos_atletas/atleta_0067_maykol_machado_zuniga.png",
         "tiene_foto": true,
         "record": "0-1",
+        "points": 0
+      },
+      {
+        "posicion": 62,
+        "nombre": "EIMY EMILY PARIS HERNANDEZ",
+        "tag": "CUB",
+        "club": "LA HABANA",
+        "campeon": false,
+        "combates": 2,
+        "victorias": 0,
+        "derrotas": 2,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 0,
+        "pf": 0,
+        "pc": 12,
+        "dif": -12,
+        "estilo": "WW",
+        "peso": "46",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | WW U11/12 46 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "",
+        "tiene_foto": false,
+        "record": "0-2",
         "points": 0
       },
       {
