@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-11-30T03:47:53.596100+00:00",
+  "updated_at": "2026-11-30T04:50:04.602733+00:00",
   "eventos": [],
   "ranking_general": {
     "filtro": "TODOS LOS EVENTOS",
@@ -393,8 +393,8 @@
       },
       {
         "posicion": 14,
-        "nombre": "ANTONI LAZARO RODRIGUEZ GOMEZ",
-        "tag": "10O",
+        "nombre": "MAYKOL LEDSUY",
+        "tag": "CH",
         "club": "LA HABANA",
         "campeon": true,
         "combates": 1,
@@ -404,16 +404,16 @@
         "techs": 0,
         "clasif": 3,
         "pf": 6,
-        "pc": 2,
-        "dif": 4,
+        "pc": 0,
+        "dif": 6,
         "estilo": "FS",
-        "peso": "35",
+        "peso": "53",
         "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U13/15 35 kg"
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U13/15 53 kg"
         ],
         "division_principal": "",
         "campeon_en": [
-          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U13/15 35 kg"
+          "Round Robin: II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U13/15 53 kg"
         ],
         "foto": "",
         "tiene_foto": false,
@@ -1340,33 +1340,6 @@
       },
       {
         "posicion": 49,
-        "nombre": "FRANK MARTINEZ LABRADA",
-        "tag": "CH",
-        "club": "LA HABANA",
-        "campeon": false,
-        "combates": 1,
-        "victorias": 0,
-        "derrotas": 1,
-        "falls": 0,
-        "techs": 0,
-        "clasif": 1,
-        "pf": 2,
-        "pc": 6,
-        "dif": -4,
-        "estilo": "FS",
-        "peso": "35",
-        "divisiones": [
-          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U13/15 35 kg"
-        ],
-        "division_principal": "",
-        "campeon_en": [],
-        "foto": "/fotos_atletas/atleta_0053_frank_martinez_labrada.png",
-        "tiene_foto": true,
-        "record": "0-1",
-        "points": 1
-      },
-      {
-        "posicion": 50,
         "nombre": "OSNIEL MACIAS ARIAS",
         "tag": "MATANZAS",
         "club": "",
@@ -1393,7 +1366,7 @@
         "points": 1
       },
       {
-        "posicion": 51,
+        "posicion": 50,
         "nombre": "ANYEL AMET MARTINEZ CORDOBA",
         "tag": "MATANZAS",
         "club": "",
@@ -1420,7 +1393,7 @@
         "points": 1
       },
       {
-        "posicion": 52,
+        "posicion": 51,
         "nombre": "AMAURY PEREZ PITA",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -1447,7 +1420,7 @@
         "points": 1
       },
       {
-        "posicion": 53,
+        "posicion": 52,
         "nombre": "DAVIS RAMON MONTERO HERNANDEZ",
         "tag": "MATANZAS",
         "club": "",
@@ -1474,7 +1447,7 @@
         "points": 0
       },
       {
-        "posicion": 54,
+        "posicion": 53,
         "nombre": "YEREN ELIAS COLL",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -1501,7 +1474,7 @@
         "points": 0
       },
       {
-        "posicion": 55,
+        "posicion": 54,
         "nombre": "DIOSBEL PEREZ HERRERA",
         "tag": "MATANZAS",
         "club": "",
@@ -1528,7 +1501,7 @@
         "points": 0
       },
       {
-        "posicion": 56,
+        "posicion": 55,
         "nombre": "ARIEDNA LEYVA FROMETA",
         "tag": "MATANZAS",
         "club": "MATANZAS",
@@ -1555,7 +1528,7 @@
         "points": 0
       },
       {
-        "posicion": 57,
+        "posicion": 56,
         "nombre": "BALDIEL ERNESTO IZQUIERDO PITERS",
         "tag": "PINAR DEL RÍO",
         "club": "",
@@ -1582,7 +1555,7 @@
         "points": 0
       },
       {
-        "posicion": 58,
+        "posicion": 57,
         "nombre": "ARIEL AMAURY GARCIA MARCHENA",
         "tag": "CH",
         "club": "",
@@ -1609,7 +1582,7 @@
         "points": 0
       },
       {
-        "posicion": 59,
+        "posicion": 58,
         "nombre": "MATTEO ORTIZ ARRIETE",
         "tag": "CH",
         "club": "LA HABANA",
@@ -1631,6 +1604,33 @@
         "division_principal": "",
         "campeon_en": [],
         "foto": "/fotos_atletas/atleta_0052_matteo_ortiz_arriete.png",
+        "tiene_foto": true,
+        "record": "0-1",
+        "points": 0
+      },
+      {
+        "posicion": 59,
+        "nombre": "JORGE ERICK ACOSTA PEÑA",
+        "tag": "CUB",
+        "club": "LA HABANA",
+        "campeon": false,
+        "combates": 1,
+        "victorias": 0,
+        "derrotas": 1,
+        "falls": 0,
+        "techs": 0,
+        "clasif": 0,
+        "pf": 0,
+        "pc": 6,
+        "dif": -6,
+        "estilo": "FS",
+        "peso": "53",
+        "divisiones": [
+          "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO | FS U13/15 53 kg"
+        ],
+        "division_principal": "",
+        "campeon_en": [],
+        "foto": "/fotos_atletas/atleta_0115_jorge_erick_acosta_pena.png",
         "tiene_foto": true,
         "record": "0-1",
         "points": 0
