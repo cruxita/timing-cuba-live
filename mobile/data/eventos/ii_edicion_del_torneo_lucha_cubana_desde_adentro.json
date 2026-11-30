@@ -6,10 +6,10 @@
     "real": true
   },
   "summary": {
-    "divisions": 15,
-    "athlete_registrations": 65,
-    "bouts": 68,
-    "finished_bouts": 67,
+    "divisions": 14,
+    "athlete_registrations": 63,
+    "bouts": 67,
+    "finished_bouts": 66,
     "systems": [
       "llaves_uww",
       "round_robin"
@@ -3028,115 +3028,6 @@
       "bout_count": 1
     },
     {
-      "id": "rr-102",
-      "database_id": 102,
-      "system": "round_robin",
-      "system_label": "Round Robin",
-      "style": "FS",
-      "age_group": "U11/12",
-      "weight": "53",
-      "status": "abierta",
-      "athletes": [
-        {
-          "id": 328,
-          "name": "ANDERSON OLIVA RAMIREZ",
-          "full_name": "ANDERSON OLIVA RAMIREZ",
-          "club": "PINAR DEL RÍO",
-          "tag": "PINAR DEL RÍO",
-          "draw": 1,
-          "group": "",
-          "athlete_db_id": 176,
-          "country": "CUB",
-          "province": "PINAR DEL RÍO",
-          "municipality": "PINAR DEL RÍO",
-          "original_event_name": "ANDERSON OLIVA RAMIREZ",
-          "identity_method": "atleta_db_id",
-          "master_id": 176,
-          "public_name": "A. OLIVA",
-          "photo": "/fotos_atletas/atleta_0176_anderson_oliva_ramirez.png"
-        },
-        {
-          "id": 329,
-          "name": "ANGELO VERANES KASESE",
-          "full_name": "ANGELO VERANES KASESE",
-          "club": "SANTIAGO DE CUBA",
-          "tag": "SANTIAGO DE CUBA",
-          "draw": 2,
-          "group": "",
-          "athlete_db_id": 149,
-          "country": "CUB",
-          "province": "SANTIAGO DE CUBA",
-          "municipality": "SANTIAGO DE CUBA",
-          "original_event_name": "ANGELO VERANES KASESE",
-          "identity_method": "atleta_db_id",
-          "master_id": 149,
-          "public_name": "A. VERANES",
-          "photo": "/fotos_atletas/atleta_0149_angelo_veranes_kasese.png"
-        }
-      ],
-      "podium": {
-        "gold": [],
-        "silver": [],
-        "bronze": []
-      },
-      "bouts": [
-        {
-          "id": 429,
-          "round": 1,
-          "phase": "",
-          "group": "",
-          "status": "finalizado",
-          "red": {
-            "id": 328,
-            "name": "ANDERSON OLIVA RAMIREZ",
-            "full_name": "ANDERSON OLIVA RAMIREZ",
-            "club": "PINAR DEL RÍO",
-            "tag": "PINAR DEL RÍO",
-            "draw": 1,
-            "group": "",
-            "athlete_db_id": 176,
-            "country": "CUB",
-            "province": "PINAR DEL RÍO",
-            "municipality": "PINAR DEL RÍO",
-            "original_event_name": "ANDERSON OLIVA RAMIREZ",
-            "identity_method": "atleta_db_id",
-            "master_id": 176,
-            "public_name": "A. OLIVA",
-            "photo": "/fotos_atletas/atleta_0176_anderson_oliva_ramirez.png"
-          },
-          "blue": {
-            "id": 329,
-            "name": "ANGELO VERANES KASESE",
-            "full_name": "ANGELO VERANES KASESE",
-            "club": "SANTIAGO DE CUBA",
-            "tag": "SANTIAGO DE CUBA",
-            "draw": 2,
-            "group": "",
-            "athlete_db_id": 149,
-            "country": "CUB",
-            "province": "SANTIAGO DE CUBA",
-            "municipality": "SANTIAGO DE CUBA",
-            "original_event_name": "ANGELO VERANES KASESE",
-            "identity_method": "atleta_db_id",
-            "master_id": 149,
-            "public_name": "A. VERANES",
-            "photo": "/fotos_atletas/atleta_0149_angelo_veranes_kasese.png"
-          },
-          "winner_id": 328,
-          "winner_name": "ANDERSON OLIVA RAMIREZ",
-          "victory_type": "TECH",
-          "red_score": 10,
-          "blue_score": 0,
-          "criterion": "PTS",
-          "winner_master_id": 176
-        }
-      ],
-      "group_bouts": [],
-      "playoffs": [],
-      "athlete_count": 2,
-      "bout_count": 1
-    },
-    {
       "id": "rr-98",
       "database_id": 98,
       "system": "round_robin",
@@ -4918,9 +4809,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-30T06:03:36.425210+00:00",
+  "updated_at": "2026-11-30T06:04:27.505520+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-30T06:03:35.515168+00:00",
+  "athlete_identity_updated_at": "2026-11-30T06:04:26.709626+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-30T06:03:36.489741+00:00"
+  "publisher_updated_at": "2026-11-30T06:04:27.547216+00:00"
 }
