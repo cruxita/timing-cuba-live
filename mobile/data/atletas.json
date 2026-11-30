@@ -2551,21 +2551,6 @@
       "photo": "/fotos_atletas/atleta_0217_julio_enrique_lores_albernis.png"
     },
     {
-      "id": 218,
-      "full_name": "DANIEL",
-      "public_name": "DANIEL",
-      "sex": "M",
-      "age_group": "U11/12",
-      "weight": "38",
-      "style": "FS",
-      "country": "CUB",
-      "province": "SANTIAGO DE CUBA",
-      "municipality": "SANTIAGO DE CUBA",
-      "club": "",
-      "tag": "SANTIAGO DE CUBA",
-      "photo": "/fotos_atletas/atleta_0218_daniel.png"
-    },
-    {
       "id": 219,
       "full_name": "KATERINE PEREZ VALDES",
       "public_name": "K. PEREZ",
@@ -2866,6 +2851,6 @@
       "photo": ""
     }
   ],
-  "count": 191,
-  "updated_at": "2026-11-30T06:11:13.509725+00:00"
+  "count": 190,
+  "updated_at": "2026-11-30T06:56:04.430768+00:00"
 }
