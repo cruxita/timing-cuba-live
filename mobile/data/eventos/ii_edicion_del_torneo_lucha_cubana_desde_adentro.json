@@ -1773,7 +1773,7 @@
           "athlete_db_id": 142,
           "country": "CUB",
           "province": "SANTIAGO DE CUBA",
-          "municipality": "",
+          "municipality": "SANTIAGO DE CUBA",
           "original_event_name": "LEONID JESUS RODRIGUEZ HERNANDEZ",
           "identity_method": "atleta_db_id",
           "master_id": 142,
@@ -2125,7 +2125,7 @@
             "athlete_db_id": 142,
             "country": "CUB",
             "province": "SANTIAGO DE CUBA",
-            "municipality": "",
+            "municipality": "SANTIAGO DE CUBA",
             "original_event_name": "LEONID JESUS RODRIGUEZ HERNANDEZ",
             "identity_method": "atleta_db_id",
             "master_id": 142,
@@ -2275,7 +2275,7 @@
             "athlete_db_id": 142,
             "country": "CUB",
             "province": "SANTIAGO DE CUBA",
-            "municipality": "",
+            "municipality": "SANTIAGO DE CUBA",
             "original_event_name": "LEONID JESUS RODRIGUEZ HERNANDEZ",
             "identity_method": "atleta_db_id",
             "master_id": 142,
@@ -2443,7 +2443,7 @@
             "athlete_db_id": 142,
             "country": "CUB",
             "province": "SANTIAGO DE CUBA",
-            "municipality": "",
+            "municipality": "SANTIAGO DE CUBA",
             "original_event_name": "LEONID JESUS RODRIGUEZ HERNANDEZ",
             "identity_method": "atleta_db_id",
             "master_id": 142,
@@ -5120,13 +5120,13 @@
             "public_name": "E. PARIS",
             "photo": ""
           },
-          "winner_id": 346,
-          "winner_name": "EIMY EMILY PARIS HERNANDEZ",
+          "winner_id": 347,
+          "winner_name": "NAHIA C. AGRAMONTE MARTINEZ",
           "victory_type": "FALL",
-          "red_score": 0,
-          "blue_score": 8,
+          "red_score": 8,
+          "blue_score": 0,
           "criterion": "DIRECT",
-          "winner_master_id": 235
+          "winner_master_id": 190
         }
       ],
       "group_bouts": [],
@@ -5136,9 +5136,9 @@
     }
   ],
   "source": "Timing Cuba Windows EXE",
-  "updated_at": "2026-11-29T10:49:47.679040+00:00",
+  "updated_at": "2026-11-30T03:47:03.492532+00:00",
   "athlete_identity_version": 1,
-  "athlete_identity_updated_at": "2026-11-29T10:49:46.266863+00:00",
+  "athlete_identity_updated_at": "2026-11-30T03:46:59.564394+00:00",
   "_timing_cuba_dynamic_event_v1": true,
-  "publisher_updated_at": "2026-11-29T10:49:47.776744+00:00"
+  "publisher_updated_at": "2026-11-30T03:47:03.978259+00:00"
 }
