@@ -1,17 +1,9 @@
 {
   "version": 4,
-  "has_public_event": true,
-  "event": {
-    "id": 44,
-    "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO",
-    "event_type": "ranking",
-    "ranking_multiplier": 1.5
-  },
-  "windows_event": {
-    "id": 44,
-    "name": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
-  },
-  "reason": "",
+  "has_public_event": false,
+  "event": null,
+  "windows_event": null,
+  "reason": "No hay evento oficial activo para Mobile.",
   "source": "Timing Cuba Windows - Panel de Eventos",
-  "updated_at": "2026-12-02T06:59:09.489478+00:00"
+  "updated_at": "2026-12-02T07:00:35.035593+00:00"
 }
