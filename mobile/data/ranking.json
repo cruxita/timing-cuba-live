@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Timing Cuba Windows",
   "logic": "ranking_atletas.py",
-  "updated_at": "2026-12-10T22:29:01.371808+00:00",
+  "updated_at": "2026-12-10T22:29:36.592133+00:00",
   "eventos": [
     "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
   ],
@@ -317,7 +317,7 @@
       {
         "posicion": 10,
         "nombre": "NAHIA C. AGRAMONTE MARTINEZ",
-        "tag": "PROY EL HUESO",
+        "tag": "CHOCO ACADEMY",
         "club": "LA HABANA",
         "campeon": true,
         "combates": 2,
@@ -2870,7 +2870,7 @@
         {
           "posicion": 10,
           "nombre": "NAHIA C. AGRAMONTE MARTINEZ",
-          "tag": "PROY EL HUESO",
+          "tag": "CHOCO ACADEMY",
           "club": "LA HABANA",
           "campeon": true,
           "combates": 2,
