@@ -2026,21 +2026,6 @@
       "photo": "/fotos_atletas/atleta_0180_lisneilbis_caminero_almenares.png"
     },
     {
-      "id": 181,
-      "full_name": "YOANNIA C. POLL GIBET",
-      "public_name": "Y. POLL",
-      "sex": "F",
-      "age_group": "U13/15",
-      "weight": "39",
-      "style": "WW",
-      "country": "CUB",
-      "province": "LA HABANA",
-      "municipality": "",
-      "club": "",
-      "tag": "PROY EL HUESO",
-      "photo": "/fotos_atletas/atleta_0181_yoannia_c_poll_gibet.png"
-    },
-    {
       "id": 182,
       "full_name": "YOANIEL ROMERO POLL",
       "public_name": "Y. ROMERO",
@@ -2082,7 +2067,7 @@
       "province": "LA HABANA",
       "municipality": "",
       "club": "",
-      "tag": "PROY EL HUESO",
+      "tag": "CHOCO ACADEMY",
       "photo": "/fotos_atletas/atleta_0184_neikol_yordan_gobe_soroa.png"
     },
     {
@@ -2172,7 +2157,7 @@
       "province": "LA HABANA",
       "municipality": "",
       "club": "",
-      "tag": "PROY EL HUESO",
+      "tag": "CHOCO ACADEMY",
       "photo": "/fotos_atletas/atleta_0190_nahia_c_agramonte_martinez.png"
     },
     {
@@ -2851,6 +2836,6 @@
       "photo": ""
     }
   ],
-  "count": 190,
-  "updated_at": "2026-12-10T22:29:00.174804+00:00"
+  "count": 189,
+  "updated_at": "2026-12-10T22:29:35.502816+00:00"
 }
