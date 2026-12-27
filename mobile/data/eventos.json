@@ -6,11 +6,8 @@
     "oficial": true,
     "prueba": false
   },
-  "updated_at": "2026-12-27T22:35:27.334383+00:00",
-  "current_event": {
-    "id": 59,
-    "name": "III EDICION CANDIDO MESA IN MEMORIAM"
-  },
+  "updated_at": "2026-12-27T22:35:53.968337+00:00",
+  "current_event": null,
   "count": 4,
   "events": [
     {
@@ -77,11 +74,11 @@
       "name": "III EDICION CANDIDO MESA IN MEMORIAM",
       "date": "27/12/2026",
       "venue": "SALA POLIVALENTE RAMON FONTS",
-      "status": "en competencia",
+      "status": "finalizado",
       "event_type": "oficial",
       "ranking_multiplier": 1.0,
       "legacy": false,
-      "active": true,
+      "active": false,
       "systems": [
         "panel"
       ],
