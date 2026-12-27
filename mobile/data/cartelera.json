@@ -1,14 +1,21 @@
 {
   "version": 1,
-  "has_public_event": false,
-  "event": null,
-  "reason": "La cartelera de Windows no corresponde al evento publico activo.",
-  "source": "Timing Cuba Windows",
-  "updated_at": "2026-12-27T01:03:58.831547+00:00",
-  "mats": [],
-  "total_combates": 0,
+  "has_public_event": true,
+  "event": {
+    "name": "III EDICION CANDDO MESA IN MEMORIAN"
+  },
+  "source": "Timing Cuba Windows - cartelera provisional sin live",
+  "updated_at": "2026-12-27T20:36:02.971400+00:00",
+  "categoria_actual": "",
+  "estilo_actual": "",
+  "mats": [
+    "MAT A"
+  ],
+  "total_combates": 30,
   "pendientes": 0,
   "live_activo": false,
   "live": {},
-  "por_mat": {}
+  "por_mat": {
+    "MAT A": []
+  }
 }
