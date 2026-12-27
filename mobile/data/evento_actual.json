@@ -3,15 +3,15 @@
   "has_public_event": true,
   "event": {
     "id": 59,
-    "name": "III EDICION CANDDO MESA IN MEMORIAN",
+    "name": "III EDICION CANDIDO MESA IN MEMORIAM",
     "event_type": "oficial",
     "ranking_multiplier": 1.0
   },
   "windows_event": {
     "id": 59,
-    "name": "III EDICION CANDDO MESA IN MEMORIAN"
+    "name": "III EDICION CANDIDO MESA IN MEMORIAM"
   },
   "reason": "",
   "source": "Timing Cuba Windows - Panel de Eventos",
-  "updated_at": "2026-12-27T21:37:02.957028+00:00"
+  "updated_at": "2026-12-27T21:43:04.072135+00:00"
 }
