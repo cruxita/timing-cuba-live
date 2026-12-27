@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "event": {
+    "name": "III EDICION CANDDO MESA IN MEMORIAN",
+    "legacy": false,
+    "real": true
+  },
+  "summary": {
+    "divisions": 0,
+    "athlete_registrations": 0,
+    "bouts": 0,
+    "finished_bouts": 0,
+    "systems": []
+  },
+  "divisions": [],
+  "source": "Timing Cuba Windows EXE",
+  "updated_at": "2026-12-27T01:03:08.353529+00:00",
+  "athlete_identity_version": 1,
+  "athlete_identity_updated_at": "2026-12-27T01:03:07.234491+00:00",
+  "_timing_cuba_dynamic_event_v1": true,
+  "publisher_updated_at": "2026-12-27T01:03:08.400561+00:00"
+}
