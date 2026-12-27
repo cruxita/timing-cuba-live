@@ -6,7 +6,7 @@
     "oficial": true,
     "prueba": false
   },
-  "updated_at": "2026-12-27T01:03:57.767068+00:00",
+  "updated_at": "2026-12-27T20:36:02.332839+00:00",
   "current_event": {
     "id": 59,
     "name": "III EDICION CANDDO MESA IN MEMORIAN"
@@ -77,7 +77,7 @@
       "name": "III EDICION CANDDO MESA IN MEMORIAN",
       "date": "27/12/2026",
       "venue": "SALA POLIVALENTE RAMON FONTS",
-      "status": "preparando",
+      "status": "en competencia",
       "event_type": "oficial",
       "ranking_multiplier": 1.0,
       "legacy": false,
