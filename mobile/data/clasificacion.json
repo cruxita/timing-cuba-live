@@ -3,11 +3,12 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-12-27T01:02:13.103773+00:00",
+  "updated_at": "2026-12-27T01:03:08.084991+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
-    "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO"
+    "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO",
+    "III EDICION CANDDO MESA IN MEMORIAN"
   ],
   "clasificaciones_por_evento": {
     "FESTIVAL ESCOLAR DE LUCHA": {
@@ -677,6 +678,37 @@
         },
         "GR": {
           "evento": "II EDICION DEL TORNEO LUCHA CUBANA DESDE ADENTRO",
+          "estilo": "GR",
+          "total_equipos": 0,
+          "equipos": []
+        }
+      }
+    },
+    "III EDICION CANDDO MESA IN MEMORIAN": {
+      "evento": "III EDICION CANDDO MESA IN MEMORIAN",
+      "total_equipos": 0,
+      "equipos": [],
+      "por_estilo": {
+        "GENERAL": {
+          "evento": "III EDICION CANDDO MESA IN MEMORIAN",
+          "estilo": "GENERAL",
+          "total_equipos": 0,
+          "equipos": []
+        },
+        "FS": {
+          "evento": "III EDICION CANDDO MESA IN MEMORIAN",
+          "estilo": "FS",
+          "total_equipos": 0,
+          "equipos": []
+        },
+        "WW": {
+          "evento": "III EDICION CANDDO MESA IN MEMORIAN",
+          "estilo": "WW",
+          "total_equipos": 0,
+          "equipos": []
+        },
+        "GR": {
+          "evento": "III EDICION CANDDO MESA IN MEMORIAN",
           "estilo": "GR",
           "total_equipos": 0,
           "equipos": []
