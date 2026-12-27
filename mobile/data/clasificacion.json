@@ -3,7 +3,7 @@
   "source": "Timing Cuba Windows",
   "logic": "clasificacion_equipos.py::resumen_total",
   "database": "C:\\Users\\ARROYOS\\AppData\\Local\\Timing Cuba\\data\\bd\\clasificacion_equipos.db",
-  "updated_at": "2026-12-27T01:03:08.084991+00:00",
+  "updated_at": "2026-12-27T20:36:02.719723+00:00",
   "eventos": [
     "FESTIVAL ESCOLAR DE LUCHA",
     "TODOS VS TODOS",
@@ -686,26 +686,225 @@
     },
     "III EDICION CANDDO MESA IN MEMORIAN": {
       "evento": "III EDICION CANDDO MESA IN MEMORIAN",
-      "total_equipos": 0,
-      "equipos": [],
+      "total_equipos": 4,
+      "equipos": [
+        {
+          "lugar": 1,
+          "equipo_key": "10O",
+          "equipo": "10O",
+          "puntos_combate": 68,
+          "puntos_uww_posicion": 125,
+          "puntos_infantil_posicion": 50,
+          "total_uww": 193,
+          "total_infantil": 118,
+          "oro": 5,
+          "plata": 0,
+          "bronce": 0,
+          "ganados": 15,
+          "perdidos": 15
+        },
+        {
+          "lugar": 2,
+          "equipo_key": "CH",
+          "equipo": "CH",
+          "puntos_combate": 68,
+          "puntos_uww_posicion": 0,
+          "puntos_infantil_posicion": 0,
+          "total_uww": 68,
+          "total_infantil": 68,
+          "oro": 0,
+          "plata": 0,
+          "bronce": 0,
+          "ganados": 14,
+          "perdidos": 12
+        },
+        {
+          "lugar": 3,
+          "equipo_key": "HV",
+          "equipo": "HV",
+          "puntos_combate": 5,
+          "puntos_uww_posicion": 0,
+          "puntos_infantil_posicion": 0,
+          "total_uww": 5,
+          "total_infantil": 5,
+          "oro": 0,
+          "plata": 0,
+          "bronce": 0,
+          "ganados": 1,
+          "perdidos": 2
+        },
+        {
+          "lugar": 4,
+          "equipo_key": "LCDA",
+          "equipo": "LCDA",
+          "puntos_combate": 0,
+          "puntos_uww_posicion": 0,
+          "puntos_infantil_posicion": 0,
+          "total_uww": 0,
+          "total_infantil": 0,
+          "oro": 0,
+          "plata": 0,
+          "bronce": 0,
+          "ganados": 0,
+          "perdidos": 1
+        }
+      ],
       "por_estilo": {
         "GENERAL": {
           "evento": "III EDICION CANDDO MESA IN MEMORIAN",
           "estilo": "GENERAL",
-          "total_equipos": 0,
-          "equipos": []
+          "total_equipos": 4,
+          "equipos": [
+            {
+              "lugar": 1,
+              "equipo_key": "10O",
+              "equipo": "10O",
+              "puntos_combate": 68,
+              "puntos_uww_posicion": 125,
+              "puntos_infantil_posicion": 50,
+              "total_uww": 193,
+              "total_infantil": 118,
+              "oro": 5,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 15,
+              "perdidos": 15
+            },
+            {
+              "lugar": 2,
+              "equipo_key": "CH",
+              "equipo": "CH",
+              "puntos_combate": 68,
+              "puntos_uww_posicion": 0,
+              "puntos_infantil_posicion": 0,
+              "total_uww": 68,
+              "total_infantil": 68,
+              "oro": 0,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 14,
+              "perdidos": 12
+            },
+            {
+              "lugar": 3,
+              "equipo_key": "HV",
+              "equipo": "HV",
+              "puntos_combate": 5,
+              "puntos_uww_posicion": 0,
+              "puntos_infantil_posicion": 0,
+              "total_uww": 5,
+              "total_infantil": 5,
+              "oro": 0,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 1,
+              "perdidos": 2
+            },
+            {
+              "lugar": 4,
+              "equipo_key": "LCDA",
+              "equipo": "LCDA",
+              "puntos_combate": 0,
+              "puntos_uww_posicion": 0,
+              "puntos_infantil_posicion": 0,
+              "total_uww": 0,
+              "total_infantil": 0,
+              "oro": 0,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 0,
+              "perdidos": 1
+            }
+          ]
         },
         "FS": {
           "evento": "III EDICION CANDDO MESA IN MEMORIAN",
           "estilo": "FS",
-          "total_equipos": 0,
-          "equipos": []
+          "total_equipos": 3,
+          "equipos": [
+            {
+              "lugar": 1,
+              "equipo_key": "10O",
+              "equipo": "10O",
+              "puntos_combate": 63,
+              "puntos_uww_posicion": 100,
+              "puntos_infantil_posicion": 40,
+              "total_uww": 163,
+              "total_infantil": 103,
+              "oro": 4,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 14,
+              "perdidos": 15
+            },
+            {
+              "lugar": 2,
+              "equipo_key": "CH",
+              "equipo": "CH",
+              "puntos_combate": 68,
+              "puntos_uww_posicion": 0,
+              "puntos_infantil_posicion": 0,
+              "total_uww": 68,
+              "total_infantil": 68,
+              "oro": 0,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 14,
+              "perdidos": 12
+            },
+            {
+              "lugar": 3,
+              "equipo_key": "HV",
+              "equipo": "HV",
+              "puntos_combate": 5,
+              "puntos_uww_posicion": 0,
+              "puntos_infantil_posicion": 0,
+              "total_uww": 5,
+              "total_infantil": 5,
+              "oro": 0,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 1,
+              "perdidos": 2
+            }
+          ]
         },
         "WW": {
           "evento": "III EDICION CANDDO MESA IN MEMORIAN",
           "estilo": "WW",
-          "total_equipos": 0,
-          "equipos": []
+          "total_equipos": 2,
+          "equipos": [
+            {
+              "lugar": 1,
+              "equipo_key": "10O",
+              "equipo": "10O",
+              "puntos_combate": 5,
+              "puntos_uww_posicion": 25,
+              "puntos_infantil_posicion": 10,
+              "total_uww": 30,
+              "total_infantil": 15,
+              "oro": 1,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 1,
+              "perdidos": 0
+            },
+            {
+              "lugar": 2,
+              "equipo_key": "LCDA",
+              "equipo": "LCDA",
+              "puntos_combate": 0,
+              "puntos_uww_posicion": 0,
+              "puntos_infantil_posicion": 0,
+              "total_uww": 0,
+              "total_infantil": 0,
+              "oro": 0,
+              "plata": 0,
+              "bronce": 0,
+              "ganados": 0,
+              "perdidos": 1
+            }
+          ]
         },
         "GR": {
           "evento": "III EDICION CANDDO MESA IN MEMORIAN",
